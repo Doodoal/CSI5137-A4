@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,tp,fp,fn,tn,total
+0.4,0.25,1.0,0.4,1,3,0,1,5

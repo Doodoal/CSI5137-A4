@@ -1,0 +1,11 @@
+passed,predicted,actual,index,raw_response,requirement
+True,True,True,616,Answer: <TRUE>,Web-based displays defined by the ASPERA-3 team shall be provided where any available ASPERA-3 data (as opposed to just the most current) can be used for science analysis.
+True,True,True,891,Answer: <TRUE>,NPAC SMS shall allow the NPAC SMS Administrator to modify the LSMS NPA-NXX-X Indicator on the NPAC Customer record. (Previously NC-30)
+False,True,False,4080,Answer: <TRUE>,"The first objective is to develop and release a small open source platform to provide a service agnostic facade API bundling common operations in widely used services (e.g., Facebook, Flickr, Twitter, Wordpress, or YouTube). T"
+True,True,True,2123,Answer: <TRUE>,"That should include: Backups - How will backups be done, what data the backups are to include, where the backup media will be stored, and for how long that media will be maintained, Disaster Recovery and Business Continuity Plan - How the system will be recovered, the timeframe for recovery, and the fallback procedures to allow business to continue including offline capabilities."
+True,True,True,2468,Answer: <TRUE>,The system is configurable to e-mail warnings about multiple failed login attempts from the same user.  
+True,True,True,1598,Answer: <TRUE>,NPAC SMS shall ensure that the generated sequence of passwords have the property of randomness.
+True,True,True,1684,Answer: <TRUE>,NPAC SMS NMS shall notify the NPAC personnel immediately when security event thresholds are exceeded through the SNMP agent.
+True,True,True,200,<TRUE>,The system will employ on demand asynchronous loading for faster execution of pages.
+True,True,True,1914,Answer: <TRUE>,"When an item is flagged for e-Blast, the system should verify that a stocking location has been set for the item."
+False,True,False,4463,Answer: <TRUE>,"The NPAC takes the time range in the requested criteria, and compares the number to the current tunable value."

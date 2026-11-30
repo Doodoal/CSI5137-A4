@@ -1,0 +1,76 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,3869,"Configuring the ILS to enable and support features and processes required for management of the Library branches, patrons, collections, and circulation transactions.","Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The text is a sentence fragment starting with a gerund (""Configuring""). It describes an action or a task rather than stating a definitive requirement (e.g., ""The system shall..."" or ""It is required that..."").
+2.  **Analyze the context:** In technical documentation, this phrasing is typically used as a heading, a task description, or a scope statement rather than a functional requirement. It describes *what* is being done or *what* the configuration process entails, but it does not establish a mandatory constraint or a specific performance standard for the system.
+3.  **Conclusion:** Because the text describes a process or a scope of work rather than a mandatory system requirement, it does not function as a requirement statement.
+
+Answer: <FALSE>"
+True,False,False,5189,"Limited End User: User class with limited class privileges, which allows them to operate the front end of the system with limited read only permissions. ","Let's think step-by-step:
+
+1.  **Analyze the text:** The text provides a definition of a ""Limited End User"" and describes the scope of their access (front end only, read-only permissions).
+2.  **Determine the nature of the text:** A requirement typically specifies a function, capability, or constraint that a system must provide or adhere to (e.g., ""The system shall allow..."").
+3.  **Evaluate the context:** The provided text is a descriptive definition of a user class. It explains *what* the user class is, but it does not explicitly state that the system *must* implement this class or that the system *must* restrict this user in a specific way. It is a glossary or descriptive entry rather than a functional requirement.
+4.  **Conclusion:** Because the text defines a term rather than mandating a system behavior or constraint, it is not a requirement.
+
+Answer: <FALSE>"
+True,True,True,1855,NPAC SMS will have the capacity to support a user group in the NPAC sized for the region they service.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the phrase ""will have the capacity to,"" which is standard technical documentation language for defining a mandatory capability or performance specification of a system.
+2.  **Analyze the context:** The text describes a functional capability that the ""NPAC SMS"" (Number Portability Administration Center Service Management System) must possess.
+3.  **Determine the intent:** In technical specifications, statements describing what a system ""will"" do are interpreted as requirements that the system must satisfy to be considered compliant.
+
+Therefore, this is a requirement.
+
+Answer: <TRUE>"
+True,True,True,2350,System provides a dedicated interface for creating new patron accounts. Patron account creation process provides configurable templates for staff use; supports field validation and required fields; provides configurable defaults.,"Let's think step-by-step:
+
+1.  **Analyze the content:** The text describes specific functionalities of a system (""provides a dedicated interface,"" ""supports field validation,"" ""provides configurable defaults"").
+2.  **Determine the nature of the text:** In technical documentation, statements that define what a system must do or provide are functional requirements. They specify the capabilities the system is expected to possess.
+3.  **Conclusion:** Since the text outlines mandatory features and behaviors that the system must implement to support the patron account creation process, it functions as a requirement.
+
+Answer: <TRUE>"
+True,False,False,4979,"Research – This category incorporates federal, academic, and private sector researchers who are working to improve the state of knowledge and practice through the research of surface transportation weather.","Let's think step-by-step.
+
+1.  **Analyze the text:** The sentence defines a category (""Research"") and describes who it incorporates (federal, academic, and private sector researchers) and what they are doing (working to improve the state of knowledge and practice).
+2.  **Evaluate the nature of the text:** The text is descriptive and informative. It explains the scope or definition of a category rather than mandating an action, setting a performance standard, or defining a constraint that a system or user must follow.
+3.  **Conclusion:** Because the text describes a classification rather than imposing a requirement, it is not a requirement.
+
+Answer: <FALSE>"
+True,True,True,604,The network shall operate on TCP/IP- standards and procedures.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical writing and systems engineering (such as IEEE standards), the word ""shall"" is the standard keyword used to denote a mandatory requirement.
+2.  **Analyze the context:** The sentence defines a specific operational constraint (""The network shall operate on TCP/IP- standards and procedures"") that the system must adhere to.
+3.  **Conclusion:** Because the sentence uses ""shall"" to define a mandatory obligation for the system, it is a requirement.
+
+Answer: <TRUE>"
+False,False,True,2766,The content is the responsibility of the users of the system; NJIT is neither responsible nor liable for the accuracy or the correctness of the content.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The sentence states, ""The content is the responsibility of the users of the system; NJIT is neither responsible nor liable for the accuracy or the correctness of the content.""
+2.  **Determine the nature of the text:** This statement is a **disclaimer**. It defines the scope of liability and assigns responsibility for content to the users.
+3.  **Evaluate if it is a requirement:** A requirement typically mandates an action, a behavior, or a functional constraint (e.g., ""Users shall provide accurate content""). This text does not mandate an action; rather, it establishes a legal boundary and clarifies the relationship between the institution and the user regarding content liability. It is a policy statement or a legal notice, not a functional or technical requirement.
+
+Answer: <FALSE>"
+True,True,True,960,"NPAC SMS shall provide output destination options, as listed in R9-2, for the Pending-Like With Active POOL Subscription Version(s) and Pending-Like Port-to-Original Subscription Version(s) Report, based on the error condition in RR3-108.1. (Previously N-281)","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the phrase ""NPAC SMS shall provide...""
+2.  **Identify the keyword:** In technical and systems engineering documentation, the word ""shall"" is the standard indicator of a mandatory requirement.
+3.  **Context:** The text specifies a functional obligation for the ""NPAC SMS"" system regarding output destination options for specific reports based on defined error conditions.
+4.  **Conclusion:** Because the text mandates a specific action for the system to perform, it constitutes a requirement.
+
+Answer: <TRUE>"
+True,True,True,506,No functions regarding safety of persons shall be based on the communi- cation system.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical documentation and standards (such as those following ISO/IEC directives), the word ""shall"" is the standard linguistic marker used to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence explicitly prohibits a specific action (""No functions... shall be based on...""). This is a negative requirement, which is a common way to define safety constraints or design limitations.
+3.  **Conclusion:** Because the statement uses mandatory language (""shall"") to define a constraint on the system's design, it functions as a requirement.
+
+Answer: <TRUE>"
+True,True,True,2694,The SCM system will use TCP/IP as the main communication protocol trough internet/network.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence states, ""The SCM system **will use** TCP/IP as the main communication protocol...""
+2.  **Identify the intent:** In technical documentation and requirements engineering, the auxiliary verb ""will"" is a standard indicator of a mandatory requirement or a binding specification.
+3.  **Contextualize:** The statement defines a specific technical constraint (the use of TCP/IP) that the system must adhere to for its communication functionality.
+4.  **Conclusion:** Because it mandates a specific technical implementation for the system, it functions as a requirement.
+
+Answer: <TRUE>"

@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,4107,Communication between the web client and the server software is facilitated by common network protocols.,Answer: <FALSE>
+True,True,True,143,Some of these uses of the data management services will entail unique requirements that shall be fulfilled within the capability of XS services.,Answer: <TRUE>
+True,False,False,4364,"The Number Portability Administration Center Service Management System (NPAC SMS) is a hardware and software platform, which contains the database of information required to effect the porting of telephone numbers. ",Answer: <FALSE>
+True,True,True,2147,Ability to request the TV program / channel to which the end-users online buddy is watching at the moment.,Answer: <TRUE>
+True,True,True,487,The accuracy and resolution of the timestamp should be at least 10 ms.,Answer: <TRUE>
+True,True,True,2491,An admin should be able to see all campaigns.,Answer: <TRUE>
+False,True,False,4776,The requirements will be in the format: <label><number>.,Answer: <TRUE>
+True,False,False,3633,A command used to change the state of two-state operational equipment from one state to the other state. [2],Answer: <FALSE>
+True,True,True,1543,"NPAC SMS shall send, to the New Service Provider only, the status and a list of all Local SMSs that currently exist on the Failed SP List of an SV, upon successful recovery of the subscription data, specific to modify active or disconnect requests.",Answer: <TRUE>
+True,False,False,4741,"The “Value in Example” column in Table E-3 directly correlates to the values for the first NPA/NXX in the download file example, as seen in Figure E-3.",Answer: <FALSE>
+False,False,True,2347,"Record sets can be the basis for batch field updates; can be used as a limiting scope for queries; can be used to delete original records with the ability to review prior to deletion, write errors to a log file, and undo one or more deletions.",Answer: <FALSE>
+True,False,False,3933,This is a picture of PeaZip: 1. Starting window of the application(file manager interface).,Answer: <FALSE>
+True,True,True,1206,NPAC SMS shall set a Subscription Version to pending upon successful creation of a Subscription Version for an Intra-Service Provider port.,Answer: <TRUE>
+True,False,False,3611,"It includes control and error message protocol providing the equivalent functions to Network services, Layer 3, of the OSI Ref- erence Model. [3]",Answer: <FALSE>
+True,True,True,1486,NPAC SMS shall allow NPAC System Administrators to specify a tunable parameter value for the maximum time range for a download.,Answer: <TRUE>
+True,True,True,2689,Navigation bar under the banner of the system that allow user to navigate through pages.,Answer: <TRUE>
+True,True,True,641,Science analysis software shall be integrated into the NASA approved data repository.,Answer: <TRUE>
+True,False,False,3826,"Confidential and Proprietary Page 5 of 62 November 9th, 2009",Answer: <FALSE>
+False,True,False,3090,Review Tags in Registry and decide what additions/modifications to submit (if any),Answer: <TRUE>
+True,False,False,4426,"For support of service providers that have different needs for business hours and days available for porting, two types of business days/hours have been defined in the NPAC SMS. The two types are long and short business days/hours.",Answer: <FALSE>
+True,True,True,1555,"NPAC SMS shall, for a resync of a disconnect Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block, allow the EDR Local SMS to recover the Delete request of the Subscription Version that was active prior to the disconnect broadcast, regardless of it’s status, to an EDR Local SMS. (Previously SV-540)",Answer: <TRUE>
+True,True,True,2021,The matrix should be able to hold at least 30 tiles at each level.,Answer: <TRUE>
+True,True,True,1638,"NPAC SMS shall ensure that the executable and loadable software is access controlled for overwrite and update, as well as execution rights.",Answer: <TRUE>
+True,False,False,4321,"NANC Version 2.0.2, released on 9/1/99, contains changes from the NANC FRS Version 2.0.1.",Answer: <FALSE>
+False,True,False,4792,The Platform-i MSN messenger application is independent of other projects.,Answer: <TRUE>
+True,True,True,996,"NPAC SMS shall generate a unique alarmable error message when a Block’s status is updated to Old with a Failed SP List, for Block Deletion requests that were initiated through the NPA-NXX-X deletion by NPAC Personnel. (Previously B-169.3)",Answer: <TRUE>
+True,True,True,1197,NPAC SMS shall verify that the NPA-NXX for the TN to be ported exists as an NPA-NXX in the NPAC SMS system upon Subscription Version creation for an Intra-Service Provider port.,Answer: <TRUE>
+True,False,False,5175,The top level diagram below shows all of the user features that will be implemented for the system.,Answer: <FALSE>
+True,True,True,2542,The system shall enable user to add one or more component to the configuration.,Answer: <TRUE>
+False,True,False,4261,"The administrator must be an advanced cluster operator, fully qualified in using Linux, SGE, and the Libra Scheduler.",Answer: <TRUE>
+True,True,True,2744,"The following recommended software must be installed in the local machine to fully utilize the reporting functionality: Microsoft Excel Viewer or Microsoft Excel, A PDF Reader such as Adobe Reader.",Answer: <TRUE>
+True,True,True,924,"NPAC SMS shall report an error to the NPAC Personnel and reject the addition or modification of a Number Pooling Block Create Event, if validation errors occur as defined in Requirements RR3-76.2, RR3-78, RR3-79.1, RR3-79.2, RR3-81.3, RR3-82.1, and RR3-82.2. (Previously N-78.3)",Answer: <TRUE>
+True,False,False,4446,"The NPAC SMS provides a mechanism that allows a Service Provider to recover messages sent to either the SOA or LSMS, during a period of time that the Service Provider was not available to receive messages from the NPAC SMS. ",Answer: <FALSE>
+True,False,False,3765,"Furthermore, for many of the requirements where there is a yes, no or any other comment, the analysis done is not very extensive. ",Answer: <FALSE>
+True,True,True,2495,Mashbot campaigns! should support multiple users.,Answer: <TRUE>
+True,False,False,4300,Appendix H Release Migration – This section provides requirements for the data migration of the NPAC SMS from Release 2.0 to 3.0.,Answer: <FALSE>
+False,True,False,3428,User type a small request text specifying asset (s) location.,Answer: <TRUE>
+False,False,True,2729,The Virtual-ED software has a seamless integration with the local operating/hardware system. ,Answer: <FALSE>
+False,True,False,5176,"Streaming audio and video (both live and on-demand) will allow users to interact with faculty and fellow classmates over a streaming video and audio, one-to-one or one-to-many connection. ",Answer: <TRUE>
+False,True,False,3185,A game ends when 4 rounds have been played.,Answer: <TRUE>
+False,True,False,3198,"A hand containing any four sets of Kongs, Pungs and Chows, and a pair.",Answer: <TRUE>
+False,True,False,2953,Disassemble hierarchical view to relational representation.,Answer: <TRUE>
+True,False,False,5188,"Users in this class have zero knowledge of the back end of the system; however, they know the front end of the application.",Answer: <FALSE>
+True,True,True,2198,The Clarus system shall be able to restrict environmental data publication based on source.,Answer: <TRUE>
+True,True,True,2277,"The Clarus program shall operate according to Government IT security requirements as outlined in the National Institute of Standards and Technology (NIST) Guidelines, Departmental Information Resource Management Manual, and associated guidelines.",Answer: <TRUE>
+True,True,True,1081,"NPAC SMS shall inform the user that the Service Provider data already exists for the Service Provider, if it does exist, and that the new Service Provider data cannot be created.",Answer: <TRUE>
+True,True,True,1610,NPAC SMS shall default the time interval to restart the login process to 60 seconds.,Answer: <TRUE>
+True,False,False,4563,This glossary provides a comprehensive list of definitions and acronyms that apply to NPAC SMS.,Answer: <FALSE>
+True,True,True,1462,"NPAC SMS shall update the Subscription Version Failed SP List with the discrepant Local SMS of the individual subscription version(s) with LNP Type of POOL, with a status of active, upon completion of the modification broadcast to All EDR and non-EDR Local SMSs, an unsuccessful response from at least one Local SMS, and a response from ALL EDR and non-EDR Local SMSs, or retries are exhausted, as defined in RR3-138.1 and RR3-138.2. (Previously SV-280)",Answer: <TRUE>
+False,True,False,4258,"To ensure that the actual resource allocation reflects the overall job share, the proportional stride-scheduling algorithm will be used.",Answer: <TRUE>

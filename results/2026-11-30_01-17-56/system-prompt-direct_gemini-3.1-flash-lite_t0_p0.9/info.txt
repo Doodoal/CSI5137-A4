@@ -1,0 +1,7 @@
+Name: system-prompt-direct_gemini-3.1-flash-lite_t0_p0.9
+Prompt: ../prompts\system-prompt-direct.txt
+Model: gemini/gemini-3.1-flash-lite
+Temperature: 0
+Top-p: 0.9
+Evaluated: 10
+Skipped rows: []

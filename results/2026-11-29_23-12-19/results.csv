@@ -1,0 +1,38 @@
+passed,predicted,actual,index,requirement,raw_response
+False,True,False,2926,"Each Information Resource will have its own web page to allow the user to view all pertinent information, according to its information resource type.","Let's think step-by-step.
+
+1.  **Analyze the sentence structure:** The sentence uses the phrase ""Each Information Resource will have...""
+2.  **Identify the intent:** In technical documentation and requirements engineering, the word ""will"" is a standard modal verb used to denote a mandatory obligation or a functional requirement.
+3.  **Evaluate the context:** The statement defines a specific behavior/feature that the system must provide for every ""Information Resource."" It is not a descriptive statement of an existing state, but rather a directive for how the system must be designed.
+4.  **Conclusion:** Because it mandates a specific functionality for the system, it qualifies as a requirement.
+
+Answer: <TRUE>"
+True,False,False,4232,Central processing unit of a computer.,"Let's think step-by-step:
+
+1.  **Analyze the text:** ""Central processing unit of a computer.""
+2.  **Evaluate the nature of the text:** This is a definition or a descriptive noun phrase. It identifies an object (the CPU) but does not specify a function, a performance constraint, a capability, or a mandatory action that the system must perform.
+3.  **Determine if it is a requirement:** A requirement typically follows a structure like ""The system shall..."" or specifies a condition that must be met. This text lacks any imperative language or criteria for compliance. It is informational, not prescriptive.
+
+Answer: <FALSE>"
+True,True,True,722,The Libra scheduler will be a sub-component of SGE.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""The Libra scheduler will be a sub-component of SGE.""
+2.  **Identify the intent:** The sentence uses the auxiliary verb ""will,"" which is standard technical documentation terminology for expressing a mandatory design specification or a future state that must be achieved.
+3.  **Determine the nature:** In the context of software engineering and technical specifications, a statement defining the architectural relationship or structural composition of a system (""will be a sub-component"") constitutes a design requirement.
+
+Answer: <TRUE>"
+True,False,False,3720,Connection to ”other” parties (e.g. vendor) is established through gateways to the communication protocol and media of their choice. ,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence states that a connection ""is established"" through gateways.
+2.  **Determine the intent:** In technical documentation, statements using the present tense (""is established"") to describe how a system functions or how a process is handled typically describe an architectural fact or a design implementation rather than a mandatory constraint or a performance obligation.
+3.  **Check for requirement language:** Standard requirements usually employ modal verbs like ""shall,"" ""must,"" or ""is required to."" The provided text describes a factual implementation strategy (how the system currently connects to other parties) rather than mandating that a connection *must* be established or that a specific process *must* be followed.
+4.  **Conclusion:** This is a descriptive statement explaining the system's design/architecture, not a requirement.
+
+Answer: <FALSE>"
+True,False,False,3942,3. Settings window (Settings interface).,"Let's think step-by-step:
+
+1.  **Analyze the text:** The text ""3. Settings window (Settings interface)"" appears to be a heading or a label within a table of contents or a descriptive list of features in the document.
+2.  **Evaluate for ""requirement"" criteria:** A requirement typically uses imperative language (e.g., ""must,"" ""shall,"" ""should"") or describes a mandatory function or constraint that the system must fulfill.
+3.  **Determine the nature of the text:** This text is a noun phrase identifying a component of the software. It does not specify a condition, an action, or a performance standard that the software is required to meet. It is purely informational/descriptive.
+
+Answer: <FALSE>"

@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1020,"NPAC SMS shall update the Modify Broadcast Complete Timestamp of the Block upon completion of the broadcast, and the FIRST successful response, for either an EDR or non-EDR Local SMS. (Previously B-355)",Answer: <TRUE>
+True,True,True,2596,The system shall allow user to view detailed sitemap.,Answer: <TRUE>
+True,True,True,388,Output presentation is determined by the system and the user has no direct influence in this case.,<TRUE>
+True,True,True,1981,The system should also record information about various sensitive inventory management operations such as deleting items and changing the price of items.,<TRUE>
+True,True,True,1479,The interface specified shall be capable of extension to account for evolution of the interface requirements.,Answer: <TRUE>
+True,True,True,899,NPAC SMS shall validate that the NPA-NXX-X specified in the addition of Number Pooling NPA-NXX-X Holder Information is not a duplicate for another entry in the Number Pooling NPA-NXX-X Holder Information. (Previously N-50),Answer: <TRUE>
+True,True,True,1090,NPAC SMS shall allow Service Provider data to be modified or added to the Service Provider data with the exception of the data listed in REF _Ref377264767 \h Table 3‑2 NPAC Customer Data Model.,Answer: <TRUE>
+True,False,False,4818,Surface transportation-based weather observations integrated with existing observation data will permit broader support for the enhancement and creation of models that make better predictions in the atmospheric boundary layer and near the Earth’s surface to support more accurate forecasts.,<FALSE>
+True,False,False,4637,The number of business hours after the subscription version is put into conflict that the NPAC SMS will prevent it from being removed from conflict by the new Service Provider using long timers.,<FALSE>
+True,False,False,4209,"As part of the project, the Libra Scheduler will only manage sequential and embarrassingly parallel batch jobs to be run on a homogenous Linux cluster, although its functionality can be adapted to schedule resources other than CPU time, even on a heterogeneous cluster.",<FALSE>
+True,True,True,2603,The system shall provide use of icons and toolbars.,Answer: <TRUE>
+True,False,False,3870,"Monitoring, troubleshooting, and controlling server performance.",Answer: <FALSE>
+True,False,False,4979,"Research – This category incorporates federal, academic, and private sector researchers who are working to improve the state of knowledge and practice through the research of surface transportation weather.",<FALSE>
+True,False,False,5255,Reports Working Group Mission:,Answer: <FALSE>
+True,False,False,3285,This is the Software Requirements Specification for GAMMA-J’s Web Store. ,<FALSE>
+True,True,True,1739,"NPAC SMS shall, upon determination that its key list has been compromised, change its own private key.",Answer: <TRUE>
+True,False,False,3037,Storage system vendors may provide additional enhancements to RAID level implementations to improve performance and reliability.,<FALSE>
+True,True,True,1629,NPAC SMS shall only allow the NPAC Security Administrator to authorize users.,Answer: <TRUE>
+True,True,True,600,Transfer of data in the buffer shall be carried out without synchronism with real-time.,<TRUE>
+True,False,False,3138,They do not describe the functions of the MultiMahjongClient and MultiMahjongServer programs as the processes are shared between both programs. ,Answer: <FALSE>
+False,False,True,711,"Updated Cluster Information - CPU Load, Node Status, Remaining Time of Pending Jobs, Available Memory",<FALSE>
+True,False,False,2891,"A qualification method that is carried out by operation of the item/component/I/F (or some part of the computer S/W configuration item, etc.), and that relies on observable functional operation not requiring the use of elaborate instrumentation or special test equipment.",<FALSE>
+True,True,True,276,Users who create a new game will be able to change the ability level of any CO involved in the game. ,Answer: <TRUE>
+True,False,False,3062,COE Chief Engineer's Role.,Answer: <FALSE>
+False,True,False,5181,This page will only be accessible to students and faculty enrolled in the same class. ,Answer: <TRUE>
+True,False,False,5268,The current specification presupposes the general functionality of an ILS and specifies only those requirements that directly or indirectly relate to management activities. ,<FALSE>
+False,True,False,4378,"If it still does not receive a notification and if it is the old Service Provider that failed to respond, the NPAC SMS will log the failure to respond and allow the new Service Provider to proceed with activation when the new Service Provider due date is reached. ",<TRUE>
+True,False,False,2859,XML Services provide infrastructure services for mission and support applications using XML technology. ,<FALSE>
+True,True,True,2211,"The Clarus system shall acquire, process, and disseminate environmental sensor station metadata.",Answer: <TRUE>
+True,True,True,367,The graphical and speech user interface need to complement each other. ,Answer: <TRUE>
+True,True,True,182,The system shall be able to retrieve 200 products per second.,Answer: <TRUE>
+True,True,True,2098,"Clicking the Clone button on a row adds a new item row with the same item values as the original, except for the item number, which is left blank.",Answer: <TRUE>
+True,False,False,3639,"A term specifying some quality description of a communication network, e.g. bit error rate, availability of a dedicated channel, probability of bit error bursts, signal to noise ratio, amplitude and phase distortion, non-linearities, inter-channel interference. [2] ",<FALSE>
+True,True,True,2356,"Macros are centrally managed on server, can be imported from and exported to individual users, and can be restricted for use and/or editting through centrally- managed permissions.",<TRUE>
+True,True,True,1718,NPAC SMS shall be responsible for access control on the SOA to NPAC SMS interface and the NPAC SMS to Local SMS interface.,<TRUE>
+True,False,False,3342,"Documentation Writers: Writers are able to take technical complexities and turn them into simple, understandable text. They will expertly produce the documentation products needed such as user manuals, Installation guides.",Answer: <FALSE>
+True,True,True,1665,NPAC SMS shall write a record to the security audit log for logins of NPAC users.,Answer: <TRUE>
+True,False,False,4291,Section 10 Performance and Reliability - This section contains the functional requirements for NPAC SMS system performance and reliability.,Answer: <FALSE>
+True,False,False,5281,Local System Administrators - Local System Administrators include management staff who oversee Library processes.,Answer: <FALSE>
+True,True,True,1893,"Pickup and Decon crews may also use this function to initiate the process of receiving items while in the truck, on their way to the receiving dock.",Answer: <TRUE>
+False,False,True,428,This start menu is the root item for the complete UI-menu tree.,<FALSE>
+True,True,True,2712,"The system have only three roles for coordinators, suppliers and customers only that make our system secure access online and these authentications will prevent and illegal access.",<TRUE>
+True,True,True,1798,NPAC SMS shall allow NPAC personnel to create customized reports through an ad‑hoc facility.,Answer: <TRUE>
+True,False,False,3338,Context diagram: An analysis model that depicts a system at a high level of abstraction.,Answer: <FALSE>
+True,True,True,2024,"For categories with subcategories, the category name is a hyperlink to the view of the subcategories.",Answer: <TRUE>
+True,False,False,4191,Refer to section 1.5 of this document for further information.,Answer: <FALSE>
+False,False,True,517,It is essential for the proper design of the communication system to select methods that minimise such properties.,<FALSE>
+False,True,False,4451,"Once the recovery is finished, the SOA sends a recovery complete message to the NPAC SMS, which in turn triggers the NPAC SMS to send the previously queued messages to the SOA, at the next normally scheduled retry interval. ",<TRUE>
+True,True,True,1316,NPAC SMS shall set the status of the Subscription Version to failed if the Subscription Version fails activation resulting from an subscription version activation request in all the Local SMSs to which it was sent.,Answer: <TRUE>
+True,True,True,2230,The Clarus system shall use software that implements industry accepted standard interfaces.,Answer: <TRUE>

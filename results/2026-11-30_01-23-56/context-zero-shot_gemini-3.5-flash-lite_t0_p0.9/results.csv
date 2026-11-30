@@ -1,0 +1,156 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1020,"NPAC SMS shall update the Modify Broadcast Complete Timestamp of the Block upon completion of the broadcast, and the FIRST successful response, for either an EDR or non-EDR Local SMS. (Previously B-355)",<TRUE>
+True,True,True,2596,The system shall allow user to view detailed sitemap.,<TRUE>
+False,False,True,388,Output presentation is determined by the system and the user has no direct influence in this case.,<FALSE>
+True,True,True,1981,The system should also record information about various sensitive inventory management operations such as deleting items and changing the price of items.,<TRUE>
+True,True,True,1479,The interface specified shall be capable of extension to account for evolution of the interface requirements.,"To determine if the text is a requirement, we can look for mandatory language such as ""shall,"" which is standard in technical and engineering specifications to denote a mandatory provision. 
+
+<TRUE>"
+True,True,True,899,NPAC SMS shall validate that the NPA-NXX-X specified in the addition of Number Pooling NPA-NXX-X Holder Information is not a duplicate for another entry in the Number Pooling NPA-NXX-X Holder Information. (Previously N-50),<TRUE>
+True,True,True,1090,NPAC SMS shall allow Service Provider data to be modified or added to the Service Provider data with the exception of the data listed in REF _Ref377264767 \h Table 3‑2 NPAC Customer Data Model.,"To determine if the text is a requirement, we can look at the phrasing used. The text states that the ""NPAC SMS shall allow Service Provider data to be modified or added..."", utilizing the modal verb ""shall,"" which is the standard industry and legal terminology used to denote a mandatory requirement in technical specifications and standards.
+
+<TRUE>"
+True,False,False,4818,Surface transportation-based weather observations integrated with existing observation data will permit broader support for the enhancement and creation of models that make better predictions in the atmospheric boundary layer and near the Earth’s surface to support more accurate forecasts.,<FALSE>
+False,True,False,4637,The number of business hours after the subscription version is put into conflict that the NPAC SMS will prevent it from being removed from conflict by the new Service Provider using long timers.,"To determine if the text is a requirement, we can look at the language used and the context of technical specifications (such as number portability administration center/service management system [NPAC SMS] specifications). 
+
+The text defines a specific parameter, rule, or configuration setting (often referred to as a ""timer"" or ""window"") that the system must enforce regarding subscription versions in conflict. In technical requirements documents, descriptive statements that dictate system behavior, timing, or constraints function as functional requirements.
+
+<TRUE>"
+False,True,False,4209,"As part of the project, the Libra Scheduler will only manage sequential and embarrassingly parallel batch jobs to be run on a homogenous Linux cluster, although its functionality can be adapted to schedule resources other than CPU time, even on a heterogeneous cluster.","To determine if the text is a requirement, let's analyze the phrasing: ""the Libra Scheduler will only manage sequential and embarrassingly parallel batch jobs..."". 
+
+In technical specifications and project documents, the word ""will"" establishes a mandatory constraint, limitation, or functional specification for the system being built. Therefore, this defines a boundary condition and scope constraint for the Libra Scheduler in the context of this project.
+
+<TRUE>"
+True,True,True,2603,The system shall provide use of icons and toolbars.,<TRUE>
+True,False,False,3870,"Monitoring, troubleshooting, and controlling server performance.","To determine if the text is a requirement, we can look at its grammatical structure and intent. 
+
+The phrase ""Monitoring, troubleshooting, and controlling server performance"" is a fragment (specifically, a gerund phrase) describing a set of functions, tasks, or features, rather than a mandatory obligation directed at a system or user (which typically would use modal verbs like ""shall,"" ""must,"" or ""should""). In technical documents, this style is usually descriptive (e.g., listing module capabilities or documentation topics) rather than normative (stating a formal requirement).
+
+<FALSE>"
+True,False,False,4979,"Research – This category incorporates federal, academic, and private sector researchers who are working to improve the state of knowledge and practice through the research of surface transportation weather.",<FALSE>
+True,False,False,5255,Reports Working Group Mission:,<FALSE>
+True,False,False,3285,This is the Software Requirements Specification for GAMMA-J’s Web Store. ,<FALSE>
+True,True,True,1739,"NPAC SMS shall, upon determination that its key list has been compromised, change its own private key.","To determine if the text is a requirement, we look for modal verbs or obligatory language that mandates an action by a system or entity. The use of ""shall"" in technical specifications and standards universally denotes a mandatory requirement.
+
+<TRUE>"
+True,False,False,3037,Storage system vendors may provide additional enhancements to RAID level implementations to improve performance and reliability.,<FALSE>
+True,True,True,1629,NPAC SMS shall only allow the NPAC Security Administrator to authorize users.,<TRUE>
+True,True,True,600,Transfer of data in the buffer shall be carried out without synchronism with real-time.,"To determine if the text is a requirement, we can look for mandatory language. The use of the word ""shall"" in technical specifications and standards universally indicates a mandatory provision (a requirement), as opposed to ""should"" (a recommendation) or ""may"" (an option).
+
+<TRUE>"
+True,False,False,3138,They do not describe the functions of the MultiMahjongClient and MultiMahjongServer programs as the processes are shared between both programs. ,"To determine if the text is a requirement, we can analyze its function. 
+
+A requirement typically specifies a mandatory function, capability, or constraint (often using words like ""shall,"" ""must,"" or describing a necessary behavior of a system). The given text simply explains a descriptive fact or limitation about what the document does or does not cover (""They do not describe...""). It does not mandate any action or system behavior.
+
+<FALSE>"
+False,False,True,711,"Updated Cluster Information - CPU Load, Node Status, Remaining Time of Pending Jobs, Available Memory",<FALSE>
+True,False,False,2891,"A qualification method that is carried out by operation of the item/component/I/F (or some part of the computer S/W configuration item, etc.), and that relies on observable functional operation not requiring the use of elaborate instrumentation or special test equipment.","To determine if the text is a requirement, we can analyze its function within a technical document. 
+
+The text provides a precise definition and description of a specific type of ""qualification method"" (typically corresponding to the definition of ""Demonstration"" in systems engineering and testing standards). It describes *what* the method is and *how* it is characterized, rather than imposing an obligation, constraint, or mandatory action on a system or developer (which would typically use words like ""shall,"" ""must,"" or ""will""). 
+
+Therefore, it is a definition or descriptive statement, not a requirement.
+
+<FALSE>"
+True,True,True,276,Users who create a new game will be able to change the ability level of any CO involved in the game. ,<TRUE>
+True,False,False,3062,COE Chief Engineer's Role.,"To determine if the text is a requirement, let's analyze it:
+
+The text ""COE Chief Engineer's Role"" is a heading or a title. It introduces a section or topic regarding the responsibilities of a COE (Center of Excellence) Chief Engineer, but it does not mandate any action, behavior, or constraint (which would typically be indicated by words like ""shall,"" ""must,"" ""will,"" or ""should""). 
+
+Therefore, it is a descriptive heading, not a requirement.
+
+<FALSE>"
+False,True,False,5181,This page will only be accessible to students and faculty enrolled in the same class. ,<TRUE>
+True,False,False,5268,The current specification presupposes the general functionality of an ILS and specifies only those requirements that directly or indirectly relate to management activities. ,"To determine if the text is a requirement, let's analyze its purpose and phrasing:
+
+- The sentence states: ""The current specification presupposes the general functionality of an ILS and specifies only those requirements that directly or indirectly relate to management activities.""
+- This statement describes the *scope* and *assumptions* of the document (what it assumes as a given and what it chooses to specify), rather than mandating a specific function, behavior, or constraint that a system or user must implement or satisfy. 
+
+Therefore, it is a declarative statement of fact about the document itself, not a requirement.
+
+Answer: <FALSE>"
+False,True,False,4378,"If it still does not receive a notification and if it is the old Service Provider that failed to respond, the NPAC SMS will log the failure to respond and allow the new Service Provider to proceed with activation when the new Service Provider due date is reached. ",<TRUE>
+True,False,False,2859,XML Services provide infrastructure services for mission and support applications using XML technology. ,<FALSE>
+True,True,True,2211,"The Clarus system shall acquire, process, and disseminate environmental sensor station metadata.",<TRUE>
+True,True,True,367,The graphical and speech user interface need to complement each other. ,"To determine if the text is a requirement, we look for modal verbs or definitive language that establishes a mandatory function, constraint, or condition (such as ""shall,"" ""must,"" or ""need to""). 
+
+The phrase ""need to"" indicates an obligation or a mandatory design constraint for the system being described.
+
+<TRUE>"
+True,True,True,182,The system shall be able to retrieve 200 products per second.,<TRUE>
+True,True,True,2098,"Clicking the Clone button on a row adds a new item row with the same item values as the original, except for the item number, which is left blank.",<TRUE>
+True,False,False,3639,"A term specifying some quality description of a communication network, e.g. bit error rate, availability of a dedicated channel, probability of bit error bursts, signal to noise ratio, amplitude and phase distortion, non-linearities, inter-channel interference. [2] ",<FALSE>
+False,False,True,2356,"Macros are centrally managed on server, can be imported from and exported to individual users, and can be restricted for use and/or editting through centrally- managed permissions.","To determine whether the text is a requirement, let's analyze its phrasing and context. 
+
+The statement describes system capabilities and administrative controls (""Macros are centrally managed..."", ""can be imported..."", ""can be restricted...""). While it describes what the system *does* or *is able to do*, it lacks mandatory modal verbs (such as ""shall"", ""must"", or ""will"" in a normative context) that typically define a strict system requirement in technical specifications. Instead, it reads as a descriptive feature summary or system capability overview.
+
+<FALSE>"
+True,True,True,1718,NPAC SMS shall be responsible for access control on the SOA to NPAC SMS interface and the NPAC SMS to Local SMS interface.,"To determine if the text is a requirement, we look for modal verbs or definitive language that establishes an obligation, such as ""shall,"" ""must,"" or ""will."" 
+
+The text uses the word ""shall"" (""NPAC SMS shall be responsible...""), which is the standard normative term used in technical and engineering specifications to denote a mandatory requirement.
+
+<TRUE>"
+True,False,False,3342,"Documentation Writers: Writers are able to take technical complexities and turn them into simple, understandable text. They will expertly produce the documentation products needed such as user manuals, Installation guides.",<FALSE>
+True,True,True,1665,NPAC SMS shall write a record to the security audit log for logins of NPAC users.,"To determine if the text is a requirement, we can look at the phrasing used: ""NPAC SMS shall write a record..."" 
+
+In technical specifications and requirements engineering, the modal verb **""shall""** is universally used to denote a mandatory, binding requirement that the system must fulfill.
+
+<TRUE>"
+True,False,False,4291,Section 10 Performance and Reliability - This section contains the functional requirements for NPAC SMS system performance and reliability.,"To determine if the text is a requirement, let's analyze its purpose. 
+
+The text states: ""Section 10 Performance and Reliability - This section contains the functional requirements for NPAC SMS system performance and reliability."" 
+
+This is a descriptive introductory sentence or heading description. It describes *what* the section contains (i.e., it points to where the requirements are), rather than mandating a specific function, behavior, or constraint of the system itself. 
+
+Therefore, it is not a requirement.
+
+<FALSE>"
+True,False,False,5281,Local System Administrators - Local System Administrators include management staff who oversee Library processes.,<FALSE>
+False,False,True,1893,"Pickup and Decon crews may also use this function to initiate the process of receiving items while in the truck, on their way to the receiving dock.","To determine if the text is a requirement, we look at the modal verb used: **""may""**. 
+
+In technical and requirements writing, ""shall"" or ""must"" indicates a mandatory requirement, whereas ""may"" indicates an optional capability, permission, or a discretionary action (""allowed to, but not required"").
+
+Therefore, this text describes a permissive feature or use case rather than a mandatory requirement.
+
+<FALSE>"
+False,False,True,428,This start menu is the root item for the complete UI-menu tree.,"To determine if the text is a requirement, let's analyze its function. 
+
+The sentence, ""This start menu is the root item for the complete UI-menu tree,"" describes the architectural role and current state of the start menu within the system's user interface. It is a declarative statement of fact or a structural description, rather than a mandatory obligation, constraint, or function that the system ""shall"" or ""must"" perform (which are typical characteristics of technical requirements).
+
+Therefore, it is a descriptive statement rather than a requirement.
+
+Answer: <FALSE>"
+True,True,True,2712,"The system have only three roles for coordinators, suppliers and customers only that make our system secure access online and these authentications will prevent and illegal access.","To determine if the text is a requirement, let's analyze its content and intent. 
+
+The text specifies a mandatory constraint or feature of the system: ""The system have only three roles... and these authentications will prevent and illegal access."" In requirements engineering, statements that define access control, user roles, and security constraints to prevent unauthorized access are classified as functional and security requirements. 
+
+Therefore, it functions as a system requirement (even though the grammar and phrasing could be improved).
+
+<TRUE>"
+True,True,True,1798,NPAC SMS shall allow NPAC personnel to create customized reports through an ad‑hoc facility.,<TRUE>
+True,False,False,3338,Context diagram: An analysis model that depicts a system at a high level of abstraction.,<FALSE>
+True,True,True,2024,"For categories with subcategories, the category name is a hyperlink to the view of the subcategories.","To determine if the text is a requirement, we can look at its phrasing and intent. The sentence describes the functional behavior of a user interface (""the category name is a hyperlink...""), acting as a specification or descriptive statement of how the system works rather than a mandate using modal verbs like ""shall,"" ""should,"" or ""must"" that typically define a requirement in technical documentation. 
+
+However, in many technical contexts (such as functional specifications), descriptive statements of intended behavior function as system requirements. Let's evaluate it strictly: does it mandate a feature? It defines a design rule for the UI. But standard binary classification usually categorizes descriptive functional behaviors in specs as requirements. 
+
+Wait, let's look closer: ""the category name is a hyperlink..."" is a declarative statement of fact regarding the system's design. 
+
+Let's output the standard classification for this type of specification sentence.
+
+<TRUE>"
+True,False,False,4191,Refer to section 1.5 of this document for further information.,"To determine if the text is a requirement, we need to look at its function. A requirement typically mandates an action (often indicated by words like ""shall,"" ""must,"" or ""will""). 
+
+The phrase ""Refer to section 1.5 of this document for further information"" is a cross-reference or an informational directive pointing the reader to another part of the document for details. It does not impose a mandatory technical obligation or constraint on the system or process being described.
+
+Answer: <FALSE>"
+True,True,True,517,It is essential for the proper design of the communication system to select methods that minimise such properties.,<TRUE>
+False,True,False,4451,"Once the recovery is finished, the SOA sends a recovery complete message to the NPAC SMS, which in turn triggers the NPAC SMS to send the previously queued messages to the SOA, at the next normally scheduled retry interval. ","To determine if the text is a requirement, we can look at the language used (""sends"", ""triggers"") and the context of the statement, which describes the mandatory behavior and sequence of operations in a telecommunications or software system specification (typically indicated by the functional description of a protocol or process). 
+
+However, standard requirements engineering usually looks for modal verbs like ""shall"" or ""must"" to denote strict requirements. In the context of technical documentation and interface specifications (such as industry standards like the Number Portability Administration Center / Service Order Administration interface specifications), descriptive statements detailing the exact protocol workflow are defining system requirements/behavior. 
+
+Strictly speaking, strictly conditional and descriptive text without ""shall"" is often classified as a functional description rather than a normative requirement, but in many compliance contexts, this action sequence is mandated. Let's evaluate standard classification for such technical texts: it describes how the system *must* behave in this scenario.
+
+<TRUE>"
+True,True,True,1316,NPAC SMS shall set the status of the Subscription Version to failed if the Subscription Version fails activation resulting from an subscription version activation request in all the Local SMSs to which it was sent.,"To determine if the text is a requirement, we look for modal verbs or imperative language that mandate a system's behavior. The use of ""shall"" in technical specifications unequivocally denotes a mandatory requirement (as opposed to ""may"" for optional features or ""will"" for statements of fact).
+
+<TRUE>"
+True,True,True,2230,The Clarus system shall use software that implements industry accepted standard interfaces.,<TRUE>

@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,tp,fp,fn,tn,total,skipped
+0.8,0.8461538461538461,0.7857142857142857,0.8148148148148148,22,4,6,18,50,0

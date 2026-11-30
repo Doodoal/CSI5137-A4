@@ -1,0 +1,11 @@
+passed,predicted,actual,index,requirement,raw_response
+False,True,False,3869,"Configuring the ILS to enable and support features and processes required for management of the Library branches, patrons, collections, and circulation transactions.",Answer: <TRUE>
+False,True,False,5189,"Limited End User: User class with limited class privileges, which allows them to operate the front end of the system with limited read only permissions. ",Answer: <TRUE>
+True,True,True,1855,NPAC SMS will have the capacity to support a user group in the NPAC sized for the region they service.,<TRUE>
+True,True,True,2350,System provides a dedicated interface for creating new patron accounts. Patron account creation process provides configurable templates for staff use; supports field validation and required fields; provides configurable defaults.,Answer: <TRUE>
+True,False,False,4979,"Research – This category incorporates federal, academic, and private sector researchers who are working to improve the state of knowledge and practice through the research of surface transportation weather.",Answer: <FALSE>
+True,True,True,604,The network shall operate on TCP/IP- standards and procedures.,Answer: <TRUE>
+False,False,True,2766,The content is the responsibility of the users of the system; NJIT is neither responsible nor liable for the accuracy or the correctness of the content.,Answer: <FALSE>
+True,True,True,960,"NPAC SMS shall provide output destination options, as listed in R9-2, for the Pending-Like With Active POOL Subscription Version(s) and Pending-Like Port-to-Original Subscription Version(s) Report, based on the error condition in RR3-108.1. (Previously N-281)",Answer: <TRUE>
+True,True,True,506,No functions regarding safety of persons shall be based on the communi- cation system.,Answer: <TRUE>
+True,True,True,2694,The SCM system will use TCP/IP as the main communication protocol trough internet/network.,Answer: <TRUE>

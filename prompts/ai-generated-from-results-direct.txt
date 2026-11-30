@@ -1,0 +1,86 @@
+You are an expert requirements engineer. Your task is to decide whether a piece of text from a technical document is a requirement.
+
+<definition>
+A requirement is a statement that specifies a capability, behavior, structure, constraint, or quality that the system being specified must have or provide, or an obligation on the organization that builds or operates it. Requirements may be phrased in several ways:
+- With an obligation word or phrase: "shall", "must", "will", "should", "is required to", "needs to", "it is essential/necessary that", including negative forms ("shall not", "must not")
+- As a present-tense capability of the system: "the system supports...", "the system provides...", "the system allows..."
+- As something users are able to do through the system: "X can be done by...", "users can/may...", "the operator will be able to..."
+- As a plain description of how the system behaves in response to an action: "Clicking the Clone button adds a new row...", "When a category is moved, it keeps its assigned details"
+- As a description of how the system or its user interface is organized: "The category name is a hyperlink to...", "This menu is the root item of the menu tree"
+- As a list of data or information the system must display, output, or store (e.g., "Updated Cluster Information - CPU Load, Node Status, Available Memory")
+
+A statement is still a requirement if the capability it describes is optional (e.g., "supports but does not require").
+
+The following are NOT requirements:
+- Descriptions of users, roles, actors, or stakeholders (who the users are, what their job is), even if phrased like a rule
+- Descriptions of the operating environment, platform, or deployment context, rather than of what the system must do
+- Statements about what third parties, vendors, or external/existing systems do or may do, rather than the system being specified
+- Statements that only apply if an undecided design choice is made (e.g., "If web-browser based, ...")
+- Scope statements that bound the project rather than specify behavior (e.g., "As part of the project, X will only manage...")
+- Benefits, goals, or expected outcomes (e.g., "will permit broader support for better forecasts")
+- Narrative walkthroughs of a multi-step scenario or message flow between systems (e.g., "Once recovery is finished, A sends a message to B, which in turn triggers B to...")
+- Assumptions and premises (e.g., "We suppose that...", "The specification presupposes...")
+- Predictions or expectations hedged with "likely", "probably", "expected to"
+- Labels for parameters or activities with no statement of what the system must do (e.g., "The number of hours after which...", "Monitoring, troubleshooting, and controlling server performance.")
+- Definitions, glossary entries, or acronym expansions
+- Background, context, or descriptions of the current state of things
+- Descriptions of the document itself: its purpose, structure, sections, or cross-references
+- Rationale or justification for a requirement
+- Notes, examples, or informative (non-binding) text
+- Headings, titles, captions, or table of contents entries
+</definition>
+
+<guidelines>
+- Judge by meaning, not keywords. The test is: does this text commit the system being specified (or the organization operating it) to doing, providing, supporting, or being structured in a certain way? A sentence without "shall" can be a requirement, and a sentence with "shall" may not be one.
+- "Will" is a requirement when it states a capability or behavior of the system ("will be able to", "will display"), and NOT a requirement when it is hedged, predicts, or describes a benefit ("will likely include", "will permit better forecasts").
+- Treat "should" statements as requirements.
+- Treat "can"/"may" statements as requirements when they describe a capability the system gives users; treat them as NOT requirements when they describe people, roles, the domain, or third parties.
+- If the text contains at least one requirement, classify it as a requirement.
+- The text was extracted automatically and may be a sentence fragment, start mid-sentence, include requirement IDs or legacy references (e.g., "OE-4:", "(Previously B-355)"), field codes (e.g., "REF _Ref377264767 \h"), garbled characters (e.g., "ï‚·"), or grammar errors. Ignore these artifacts and judge the content.
+</guidelines>
+
+<examples>
+
+<example>
+<source>inventory.pdf</source>
+<text>
+request can be made by any authorised user.
+</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>inventory.pdf</source>
+<text>
+A user can have one of the following role: ï‚· University administrators, ï‚· Faculty administrators, ï‚· Department administrators, ï‚· Inventory administrators: users that can be delegated by any administrative level to work and on the applications assigned permission can varies from one user to another depending on its assigned tasks.
+</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>
+The system supports (but does not require) streamlined staff login methods, for example staff member swipes a card to log into a terminal or the staff member logs into a terminal by using his/her individual login and password.
+</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>
+OE-4:  If web-browser based, Management Processes shall be accessible through Microsoft Internet Explorer (v.6.0 and later) and Mozilla Firefox (v.2.0 and later).
+</text>
+Answer: <FALSE>
+</example>
+
+</examples>
+
+Is the following text a requirement?
+
+<source>{{doc_name}}</source>
+<text>
+{{text}}
+</text>
+
+Respond with exactly one of <TRUE> or <FALSE>.
+Answer:

@@ -1,0 +1,75 @@
+passed,predicted,actual,index,requirement,raw_response
+False,False,True,1883,This is called adding an item in donation processing.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""This is called adding an item in donation processing.""
+2.  **Evaluate the intent:** The sentence is a descriptive statement or a definition. It explains the terminology used for a specific action (""adding an item"") within a specific context (""donation processing"").
+3.  **Check for requirement markers:** Requirements typically use imperative language (e.g., ""The system shall...""), define a mandatory condition, or specify a functional behavior that must be implemented. This sentence does not mandate any action, nor does it define a system constraint or capability.
+4.  **Conclusion:** It is an informational statement, not a requirement.
+
+Answer: <FALSE>"
+True,True,True,215,The system should be able to run test credit card transactions.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""The system should be able to run test credit card transactions.""
+2.  **Identify the key components:** The sentence uses the verb ""should,"" which is standard terminology in technical documentation to denote a functional requirement or a desired capability of the system.
+3.  **Evaluate the intent:** The statement defines a specific capability that the system must possess to be considered functional or compliant with the project goals.
+4.  **Conclusion:** Because it specifies a mandatory or expected function of the system, it qualifies as a requirement.
+
+Answer: <TRUE>"
+True,False,False,3763,For instance the IEC 61850 suite is not described.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""For instance the IEC 61850 suite is not described.""
+2.  **Determine the nature of the statement:** The sentence is a descriptive, factual statement about the scope or content of the document (i.e., it informs the reader that a specific topic is omitted).
+3.  **Evaluate against the definition of a requirement:** A requirement typically mandates a specific action, functionality, or constraint (e.g., ""The system shall...""). This sentence does not impose an obligation or define a functional requirement; it simply clarifies what is not included in the document.
+
+Answer: <FALSE>"
+True,True,True,561,"A handshake procedure is required for all commands that start or stop a mechanical compo- nent, influence the status or operation mode of the wind turbine or change the software. ","Let's think step-by-step:
+
+1.  **Analyze the text:** The sentence states, ""A handshake procedure is required for all commands that [perform specific actions].""
+2.  **Analyze the language:** The use of the word ""required"" explicitly establishes a mandatory condition or obligation for the system's operation.
+3.  **Determine the nature of the text:** In technical documentation, a statement that mandates a specific procedure to be followed for certain actions is a functional or operational requirement.
+
+Answer: <TRUE>"
+True,False,False,4868,This document describes each requirement and the basis for inclusion of that requirement.,"Let's think step-by-step:
+
+1.  **Analyze the definition of a requirement:** A requirement typically specifies a function, capability, or constraint that a system must provide or adhere to.
+2.  **Analyze the provided text:** ""This document describes each requirement and the basis for inclusion of that requirement.""
+3.  **Evaluate the purpose:** This sentence is descriptive; it explains the purpose and contents of the document itself. It is a statement of fact about the document's scope, rather than a technical specification, performance goal, or constraint for the system being developed.
+4.  **Conclusion:** Because the sentence describes the document rather than defining a functional or non-functional requirement for the system, it is not a requirement.
+
+Answer: <FALSE>"
+True,False,False,2977,DISA- Defense Information Systems Agency.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The text ""DISA- Defense Information Systems Agency"" is a definition or an expansion of an acronym.
+2.  **Evaluate for requirement characteristics:** A requirement typically specifies a capability, condition, or constraint that a system must meet (e.g., ""The system shall..."").
+3.  **Determine the nature of the text:** This text is purely informational/descriptive. It provides the meaning of the acronym ""DISA"" but does not mandate any action, performance level, or design constraint.
+
+Answer: <FALSE>"
+False,True,False,4109,The use of these protocols requires the ability for the systems to communicate using TCP/IP network stacks. ,"Let's think step-by-step.
+
+1.  The sentence states: ""The use of these protocols **requires** the ability for the systems to communicate using TCP/IP network stacks.""
+2.  The word ""requires"" explicitly identifies a condition that must be met for the protocols to function.
+3.  Therefore, the statement establishes a mandatory condition or requirement for the system.
+
+Answer: <TRUE>"
+False,True,False,3422,User enter asset serial number and location.,"Let's think step-by-step.
+
+1.  **Analyze the context:** The text is taken from a document titled ""inventory.pdf,"" which suggests it describes the functionality or operational procedures of an inventory system.
+2.  **Analyze the content:** The sentence ""User enter asset serial number and location"" describes an action that a user is expected to perform within the system.
+3.  **Evaluate against the definition of a requirement:** In software and systems engineering, a requirement specifies a function that a system must be able to perform or a behavior the system must support. By stating that the user must enter specific data, the document is defining a mandatory input process for the system to function correctly.
+4.  **Conclusion:** This is a functional requirement specifying the input data necessary for the inventory process.
+
+Answer: <TRUE>"
+True,False,False,2983,GOTS- Government Off-The-Shelf.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The text ""GOTS- Government Off-The-Shelf"" is a definition or an expansion of an acronym.
+2.  **Evaluate for requirement characteristics:** A requirement typically mandates a specific action, capability, performance level, or constraint (e.g., ""The system shall...""). 
+3.  **Determine the nature of the statement:** This text is purely informational or descriptive. It defines a term rather than imposing an obligation or a technical constraint on a system or process.
+
+Answer: <FALSE>"
+True,False,False,3736,"Functionality for IEC 60870-5-101 is related to layers 1,2, and 7 in the OSI model. ","Let's think step-by-step:
+
+1.  **Analyze the text:** The sentence ""Functionality for IEC 60870-5-101 is related to layers 1, 2, and 7 in the OSI model"" describes a technical characteristic or a factual relationship between the protocol and the OSI model.
+2.  **Evaluate for ""Requirement"" criteria:** A requirement typically mandates that a system ""shall"" perform an action, meet a specific performance metric, or adhere to a constraint. This sentence is a descriptive statement of fact regarding how the protocol is implemented or categorized. It does not impose a duty or an obligation on the system or the developer.
+3.  **Conclusion:** Since the statement is purely descriptive and lacks normative language (like ""shall,"" ""must,"" or ""is required to""), it is not a requirement.
+
+Answer: <FALSE>"

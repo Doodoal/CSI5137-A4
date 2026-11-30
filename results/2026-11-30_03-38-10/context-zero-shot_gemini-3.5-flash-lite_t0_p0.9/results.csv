@@ -1,0 +1,147 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,5199,Design and Implementation Constraints,"To determine if the text ""Design and Implementation Constraints"" is a requirement, we need to analyze its nature. 
+
+This text is a section heading or a title typically found in technical documents, specifications, or software design documents. While it *introduces* a section that will contain requirements or limitations, the heading itself is not a requirement; it is a category label. 
+
+Answer: <FALSE>"
+True,True,True,1176,"NPAC SMS shall set a Subscription Version directly to conflict and set the cause code, if the Subscription Version passed validations, but this is a create request from the Old Service Provider and the Old Service Provider did not authorize transfer of service for an Inter-Service Provider port and specified a cause code.",<TRUE>
+True,True,True,878,NPAC SMS shall provide a mechanism that allows a Service Provider to recover network data and subscription data in file format.,<TRUE>
+True,True,True,2732,"By default the reports will be saved to the “C: Program files/Virtual-ED/Bin/My reports folder”, (Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher).",<TRUE>
+True,True,True,2575,The system shall allow user to add/remove products in the shopping cart.,<TRUE>
+True,True,True,3,"The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert",<TRUE>
+False,True,False,4165,− Mix alternate pages taken from two pdf documents in straight or reverse order into a single document.,"To determine if the text is a requirement, we can look at its structure and intent. It describes a specific functional capability or feature of a software/system (the ability to mix alternate pages from two PDF documents in straight or reverse order). In technical specifications and documentation, this type of statement defines what the system must be able to do.
+
+<TRUE>"
+True,False,False,3727,The layered architectural guidelines of the International Standardisation Organisation (ISO) Open Systems Interconnect (OSI) reference model is here used. The model includes 7 layers as described in Figure A4.,"To determine if the text is a requirement, let's analyze its function: 
+
+The text states that the ISO OSI reference model ""is here used"" and describes what the model includes. This is a statement of fact, design choice, or methodology used in the document, rather than a mandatory constraint, obligation, or condition that a system or user must fulfill (which would typically use words like ""shall"", ""must"", or ""should""). 
+
+Therefore, it is descriptive, not a requirement.
+
+<FALSE>"
+True,True,True,1763,NPAC SMS shall record all audit results in an audit log.,"To determine if the text is a requirement, we look for modal verbs that express obligation, such as ""shall,"" ""must,"" or ""will"" in a normative context. 
+
+The statement uses the word **""shall,""** which is standard industry terminology in technical specifications and requirements engineering to denote a mandatory provision.
+
+<TRUE>"
+True,True,True,2282,Traffic management personnel shall be able to use the Clarus system to obtain environmental conditions.,"To determine if the text is a requirement, we look for modal verbs that indicate obligation or mandate, such as ""shall,"" ""must,"" or ""will."" 
+
+The presence of the word **""shall""** indicates a mandatory obligation in technical and engineering specifications.
+
+<TRUE>"
+False,False,True,1955,This puts the item back into inventory and affects customer store credit accounts.,<FALSE>
+False,True,False,4088,They will also be allowed to schedule campaign events at certain times. ,<TRUE>
+True,True,True,1323,"The NPAC SMS shall broadcast a Subscription Version Delete to an EDR Local SMS, upon activating a port-to-original Subscription Version, where the TN is within the range of a 1K Block, once the Block exists in the NPAC SMS. (Previously SV-220)",<TRUE>
+True,True,True,1934,The system should be able to print the donor‟s current credit amount on the donation receipt. ,<TRUE>
+True,True,True,2411,"So, you need a cd/dvd burning suite compatible with your operating system.","To determine if the text is a requirement, we can look at the phrasing: ""you need a cd/dvd burning suite compatible with your operating system."" 
+
+The word ""need"" indicates a necessary condition or prerequisite for achieving a goal, which aligns with the definition of a requirement in a technical context.
+
+<TRUE>"
+True,True,True,1991,Customer‟s sales history must be synchronized to QuickBooks POS and roll up in a similar fashion as donation statistics.,<TRUE>
+True,False,False,3075,Model - a representation using a formalism such as IDEF1x or Object Modeling.,"To determine if the text is a requirement, let's analyze its function:
+
+The text states: *""Model - a representation using a formalism such as IDEF1x or Object Modeling.""*
+
+This sentence is providing a definition or a glossary entry for the term ""Model,"" not mandating a specific action, constraint, or function that a system or process must fulfill (which is the hallmark of a requirement). 
+
+Answer: <FALSE>"
+True,True,True,2047,A Department cannot be deleted if it contains categories and/or items.,<TRUE>
+True,False,False,3465,1. We assume that use Knows the results of each operation.,"To determine if the text is a requirement, let's analyze its phrasing and context:
+
+""1. We assume that use Knows the results of each operation.""
+
+The phrase **""We assume that""** indicates an assumption or a precondition rather than a mandatory mandate or a system requirement imposed on the software or the user. Requirements typically use modal verbs like ""shall,"" ""must,"" or ""should"" to express obligations. 
+
+Therefore, this statement represents an assumption, not a requirement.
+
+Answer: <FALSE>"
+True,True,True,2560,The system shall display the detailed information about the selected order.,<TRUE>
+True,False,False,3551,It catches the eye that several projects envisage architectural changes to accomodate the desired extensions.,<FALSE>
+False,False,True,1901,"Pick Up and Decon crews may also initiate the receiving process, entering as much detailed information about the donated items as desired, and generating a donation receipt. ","To determine if the text is a requirement, let's analyze the phrasing:
+
+The sentence uses the modal verb ""**may**"" (""Pick Up and Decon crews **may** also initiate...""). In technical and requirements engineering contexts, ""may"" denotes an **optional** feature or capability, rather than a mandatory obligation (which would typically use ""shall"" or ""must""). 
+
+Since it describes an optional capability rather than a strict requirement, the answer is:
+
+<FALSE>"
+True,False,False,3699,"The properties and functions of the wind turbine(s), being rather simple compared to a wind farm.",<FALSE>
+True,True,True,1781,"NPAC SMS shall process an audit request of an Active-Like Subscription Version(s), by performing the following steps: (Previously A-2) Validate that the audit request is valid (existing FRS functionality), Validate that the Block associated with the TN contained in the Subscription Version(s), exists in the NPAC SMS,  Send queries of TN Range, or TN Range with Activation Timestamp, to non-EDR Local SMSs that are accepting downloads for the given NPA-NXX, Send queries of Block(s) AND TN Range or TN Range with Activation Timestamp, to EDR Local SMSs that are accepting downloads for the given NPA-NXX, Process non-EDR Local SMS responses using same functionality as audits for LSPP and LISP Subscription Versions, Process EDR Local SMS responses for the Block(s) by doing a comparison. If a discrepancy exists, the NPAC SMS data is considered “correct”, and a correction should be sent to the EDR Local SMS.",<TRUE>
+False,False,True,512,Periodic on-line operational data is essen- tial for the optimisation of the operation.,"To determine if the text is a requirement, let's analyze its phrasing:
+
+The sentence states: ""Periodic on-line operational data is essential for the optimisation of the operation."" 
+
+Words like ""is essential"" express a strong recommendation, necessity, or need for achieving a specific goal (optimization), but in formal technical and requirements engineering contexts, true requirements are typically mandated using modal verbs such as **""shall""**, **""must""**, or **""required""**. Statements expressing general truths, technical necessities, or background facts (using ""is essential"" or ""is important"") are generally classified as descriptive statements, rationale, or goals rather than strict normative requirements. 
+
+Therefore, strictly speaking in the context of requirements engineering:
+
+<FALSE>"
+True,True,True,2280,Public agency maintenance and construction personnel shall be able to use the Clarus system to obtain environmental conditions.,"To determine if the text is a requirement, we look for modal verbs that indicate obligation or mandate, such as ""shall,"" ""must,"" or ""will."" 
+
+The text uses the word ""shall,"" which is standard terminology in technical specifications and standards to denote a mandatory requirement.
+
+<TRUE>"
+True,False,False,3596,Monitored information on the change of state of operational equipment. [2],<FALSE>
+True,False,False,3247,Honour Tiles - These are special tiles in Mahjong. ,<FALSE>
+True,True,True,1379,NPAC SMS shall set the subscription version status to cancel upon receiving a cancellation from the new Service Provider on a subscription in conflict that was previously in cancel pending and for which only the old service provider has sent a cancellation acknowledgment.,<TRUE>
+True,False,False,3785,"OA Software Design Document: OA-SDD-15-03561, Version 1.0 to be released September 1, 2002 APAF System Design Document: APAF-SDD-15-03561, Version 1.0 to be released December 4, 2002 APAF Operations Procedures: APAF-OPD-15-03561, Version 1.0 to be released May 23, 2003",<FALSE>
+False,False,True,2099,Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected for the new item.,"To determine if the text is a requirement, we need to analyze its function. 
+
+A requirement typically specifies a mandatory capability, function, or constraint of a system (often using words like ""shall,"" ""must,"" or describing a necessary system behavior). The provided text, *""Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected for the new item,""* is descriptive text explaining how the current user interface and navigation flow operate. It describes a feature's behavior rather than prescribing a mandatory rule or constraint for development.
+
+Therefore, it is a description of functionality, not a formal requirement.
+
+Answer: <FALSE>"
+True,False,False,5040,"Table 2 shows the general layout of the requirements tables, and explains the purpose or content of each column of the requirements table. ",<FALSE>
+True,False,False,3480,No results are found message is displayed,"To determine if the text ""No results are found message is displayed"" is a requirement, let's analyze its phrasing and context in technical documentation. 
+
+In software specifications and requirements engineering, requirements dictate what the system must do, often using modal verbs like ""shall"" or ""should,"" or stating functional behaviors (e.g., ""The system shall display a 'No results are found' message""). The phrase provided is a descriptive statement of a system behavior or a test condition, rather than a formally stated requirement. However, in agile user stories or acceptance criteria shorthand, such phrases are frequently used to define expected behavior.
+
+Strictly speaking, as a standalone fragment, it lacks the prescriptive language of a formal requirement (like ""shall""). 
+
+<FALSE>"
+True,True,True,1283,RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status,"To determine if the text is a requirement, let's analyze it:
+
+""RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status""
+
+This text has a specific identifier format typical of requirements management tools (""RR5-12.1"") and a clear imperative statement outlining a function or action to be performed (""Inform Both Service Providers of Pending Status""). In technical specifications and requirements documents, this style denotes a mandatory obligation or requirement.
+
+<TRUE>"
+True,True,True,966,"NPAC SMS shall provide to NPAC Personnel only, an indicator on the NPAC Administrative Interface, only after completing a query, if an associated Block Create Scheduled Event, that has not been executed, exists in the NPAC SMS. (Previously N-365)",<TRUE>
+True,True,True,2710,The system has to be available 100% of the time. ,<TRUE>
+True,False,False,4727,The following tables describe each field of the network download files.,<FALSE>
+False,False,True,2427,An average or casual user should not find any problem using the program to perform at least its main functions.,"To determine if the text is a requirement, let's analyze its meaning and phrasing. 
+
+A requirement in a technical document or specification typically states a mandatory function, constraint, or quality attribute that the system *must* or *shall* fulfill (e.g., ""The system shall allow users to...""). 
+
+The given text—""An average or casual user should not find any problem using the program to perform at least its main functions""—uses the word ""should"" and describes an expected usability outcome or an evaluation of the software's ease of use, rather than a strict, verifiable functional requirement. In software engineering terminology, statements using ""should"" are generally classified as goals, recommendations, or usability guidelines rather than mandatory requirements.
+
+Therefore, it is not a strict requirement.
+
+Answer: <FALSE>"
+True,True,True,1421,"NPAC SMS shall examine a Service Provider's EDR Indicator, at the time of re-send, to determine the message to re-send, for a disconnect or a Port-To-Original Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block. (Previously SV-518)","To determine if the text is a requirement, we can look at the phrasing used in the technical document. The use of the modal verb **""shall""** indicates a mandatory obligation or requirement placed upon the system (NPAC SMS).
+
+<TRUE>"
+True,False,False,3549,"Between the alternatives we find extremes such as performing a second iteration with different points of attention, or looking for alternative solutions for the same research questions as asked earlier in the project.",<FALSE>
+True,True,True,1064,"NPAC SMS shall provide a bulk data download file, based on the selection criteria, that contains all Blocks in the NPAC SMS, regardless of the value in the Service Provider’s EDR Indicator. (Previously B-660)",<TRUE>
+True,False,False,3452,Inventory Admin select request that he want to reject.,<FALSE>
+True,False,False,4811,These requirements will be further refined and expanded as the project progresses and will form the basis for the design verification and validation of the system. ,<FALSE>
+True,True,True,343,The CO must respond within 1 minute in both single and multi player modes.,<TRUE>
+True,True,True,1356,"The NPAC SMS shall reinstate the Block default routing, block holder Service Provider Id and the LNP Type to POOL for a subscription version upon a disconnect for a ported TN, or an activate for a Port-To-Original TN, belonging to the 1K Block, once the Block exists in the NPAC SMS, except for a status of Old, with or without a Block Failed SP List. (Previously SV-390)","To determine if the text is a requirement, we can look at the modal verb used (""shall"") and the context of the technical document, which typically specifies mandatory system behaviors. In telecommunications and software specifications, ""shall"" denotes a mandatory requirement. 
+
+Answer: <TRUE>"
+True,False,False,3595,The cryptographic transformation of data to produce ciphertext. [2] ,<FALSE>
+True,False,False,5070,"It defines how our client, team and audience see the product and its functionality. ","To determine if the text is a requirement, let's analyze its meaning and intent. 
+
+A requirement in a technical document typically specifies a function, constraint, or capability that a system or product *must* fulfill (often using words like ""shall,"" ""must,"" or ""will""). 
+
+The sentence provided—*""It defines how our client, team and audience see the product and its functionality.""*—is a descriptive statement explaining the purpose or effect of something (such as a brand, design system, or documentation), rather than a mandatory rule or a system specification that must be implemented.
+
+Therefore, it is not a requirement.
+
+<FALSE>"
+True,False,False,4682,The length of time usage logs will be retained.,<FALSE>
+True,True,True,236,Inventory is updated when user receive requested asset.,<TRUE>
+True,True,True,1434,"NPAC SMS shall allow authorized NPAC personnel, SOA to NPAC SMS interface users, or NPAC SMS to Local SMS interface users to submit query requests for Subscription Version data based on a single ported TN only.","To determine if the text is a requirement, we can look at the modal verb used. The word ""shall"" in technical and standards documents is universally used to denote a mandatory requirement (as opposed to ""should"" for recommendations or ""may"" for optional features). 
+
+<TRUE>"

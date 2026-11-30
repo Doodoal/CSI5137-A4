@@ -1,0 +1,2 @@
+Prompt: ../prompts/naive-zero-shot.txt
+Model: gemini/gemini-3.1-flash-lite

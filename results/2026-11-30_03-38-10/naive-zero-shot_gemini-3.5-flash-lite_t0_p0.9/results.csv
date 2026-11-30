@@ -1,0 +1,91 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,5199,Design and Implementation Constraints,"To determine if the text ""Design and Implementation Constraints"" is a requirement, we must look at its nature. 
+
+""Design and Implementation Constraints"" is a **section heading or a category title** typically found in Software Requirements Specifications (SRS) or system design documents. While the *contents* underneath this heading will contain specific constraints (which are requirements), the heading itself is merely a structural label, not a requirement statement.
+
+Answer: <FALSE>"
+True,True,True,1176,"NPAC SMS shall set a Subscription Version directly to conflict and set the cause code, if the Subscription Version passed validations, but this is a create request from the Old Service Provider and the Old Service Provider did not authorize transfer of service for an Inter-Service Provider port and specified a cause code.",<TRUE>
+True,True,True,878,NPAC SMS shall provide a mechanism that allows a Service Provider to recover network data and subscription data in file format.,<TRUE>
+True,True,True,2732,"By default the reports will be saved to the “C: Program files/Virtual-ED/Bin/My reports folder”, (Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher).",<TRUE>
+True,True,True,2575,The system shall allow user to add/remove products in the shopping cart.,Answer: <TRUE>
+True,True,True,3,"The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert",<TRUE>
+False,True,False,4165,− Mix alternate pages taken from two pdf documents in straight or reverse order into a single document.,<TRUE>
+True,False,False,3727,The layered architectural guidelines of the International Standardisation Organisation (ISO) Open Systems Interconnect (OSI) reference model is here used. The model includes 7 layers as described in Figure A4.,<FALSE>
+True,True,True,1763,NPAC SMS shall record all audit results in an audit log.,<TRUE>
+True,True,True,2282,Traffic management personnel shall be able to use the Clarus system to obtain environmental conditions.,<TRUE>
+False,False,True,1955,This puts the item back into inventory and affects customer store credit accounts.,<FALSE>
+True,False,False,4088,They will also be allowed to schedule campaign events at certain times. ,"To determine if the text is a requirement, let's analyze the phrasing:
+
+""They will also be **allowed to** schedule campaign events at certain times.""
+
+The phrase ""allowed to"" indicates permission, privilege, or an option, rather than an obligation, mandate, or requirement (which would typically use words like *shall*, *must*, or *is required to*). 
+
+Therefore, it is granting permission, not stating a requirement.
+
+<FALSE>"
+True,True,True,1323,"The NPAC SMS shall broadcast a Subscription Version Delete to an EDR Local SMS, upon activating a port-to-original Subscription Version, where the TN is within the range of a 1K Block, once the Block exists in the NPAC SMS. (Previously SV-220)",<TRUE>
+True,True,True,1934,The system should be able to print the donor‟s current credit amount on the donation receipt. ,<TRUE>
+True,True,True,2411,"So, you need a cd/dvd burning suite compatible with your operating system.",<TRUE>
+True,True,True,1991,Customer‟s sales history must be synchronized to QuickBooks POS and roll up in a similar fashion as donation statistics.,<TRUE>
+True,False,False,3075,Model - a representation using a formalism such as IDEF1x or Object Modeling.,<FALSE>
+True,True,True,2047,A Department cannot be deleted if it contains categories and/or items.,<TRUE>
+True,False,False,3465,1. We assume that use Knows the results of each operation.,<FALSE>
+True,True,True,2560,The system shall display the detailed information about the selected order.,<TRUE>
+True,False,False,3551,It catches the eye that several projects envisage architectural changes to accomodate the desired extensions.,<FALSE>
+False,False,True,1901,"Pick Up and Decon crews may also initiate the receiving process, entering as much detailed information about the donated items as desired, and generating a donation receipt. ","To determine if the text is a requirement, let's analyze its phrasing and context. 
+
+The statement uses the modal verb **""may""** (""Pick Up and Decon crews *may* also initiate...""). In requirements engineering and technical writing, ""may"" indicates an optional feature, permission, or a capability, rather than a mandatory obligation (which is typically denoted by ""shall"" or ""must""). Because it describes an optional action that users are allowed to perform rather than something they are strictly required to do, it is generally classified as a design option, capability, or permissive statement rather than a strict requirement.
+
+<FALSE>"
+True,False,False,3699,"The properties and functions of the wind turbine(s), being rather simple compared to a wind farm.",<FALSE>
+True,True,True,1781,"NPAC SMS shall process an audit request of an Active-Like Subscription Version(s), by performing the following steps: (Previously A-2) Validate that the audit request is valid (existing FRS functionality), Validate that the Block associated with the TN contained in the Subscription Version(s), exists in the NPAC SMS,  Send queries of TN Range, or TN Range with Activation Timestamp, to non-EDR Local SMSs that are accepting downloads for the given NPA-NXX, Send queries of Block(s) AND TN Range or TN Range with Activation Timestamp, to EDR Local SMSs that are accepting downloads for the given NPA-NXX, Process non-EDR Local SMS responses using same functionality as audits for LSPP and LISP Subscription Versions, Process EDR Local SMS responses for the Block(s) by doing a comparison. If a discrepancy exists, the NPAC SMS data is considered “correct”, and a correction should be sent to the EDR Local SMS.",<TRUE>
+False,False,True,512,Periodic on-line operational data is essen- tial for the optimisation of the operation.,"To determine if the text is a requirement, let's analyze its phrasing:
+
+""Periodic on-line operational data is essential for the optimisation of the operation.""
+
+This statement expresses a general fact, belief, or necessity (""is essential"") rather than imposing a strict obligation or mandate on a specific actor (typically indicated by modal verbs like ""shall"", ""must"", or ""should""). In requirements engineering, statements that describe general needs or background information without a mandatory trigger are generally classified as non-requirements (or descriptive statements).
+
+<FALSE>"
+True,True,True,2280,Public agency maintenance and construction personnel shall be able to use the Clarus system to obtain environmental conditions.,<TRUE>
+True,False,False,3596,Monitored information on the change of state of operational equipment. [2],"To determine if the text is a requirement, let's analyze its grammatical structure and context. 
+
+The phrase *""Monitored information on the change of state of operational equipment. [2]""* lacks a modal verb (such as ""shall"", ""should"", ""must"") or an imperative command structure typical of explicit system requirements. Instead, it reads like a noun phrase, a table entry, a reference, or a descriptive statement (e.g., a description of a data item, metric, or audit log) rather than a mandate of what the system *shall* do. 
+
+Therefore, it is treated as descriptive text rather than a binding requirement.
+
+<FALSE>"
+True,False,False,3247,Honour Tiles - These are special tiles in Mahjong. ,<FALSE>
+True,True,True,1379,NPAC SMS shall set the subscription version status to cancel upon receiving a cancellation from the new Service Provider on a subscription in conflict that was previously in cancel pending and for which only the old service provider has sent a cancellation acknowledgment.,<TRUE>
+False,True,False,3785,"OA Software Design Document: OA-SDD-15-03561, Version 1.0 to be released September 1, 2002 APAF System Design Document: APAF-SDD-15-03561, Version 1.0 to be released December 4, 2002 APAF Operations Procedures: APAF-OPD-15-03561, Version 1.0 to be released May 23, 2003",<TRUE>
+True,True,True,2099,Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected for the new item.,<TRUE>
+True,False,False,5040,"Table 2 shows the general layout of the requirements tables, and explains the purpose or content of each column of the requirements table. ",<FALSE>
+False,True,False,3480,No results are found message is displayed,<TRUE>
+True,True,True,1283,RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status,<TRUE>
+True,True,True,966,"NPAC SMS shall provide to NPAC Personnel only, an indicator on the NPAC Administrative Interface, only after completing a query, if an associated Block Create Scheduled Event, that has not been executed, exists in the NPAC SMS. (Previously N-365)",<TRUE>
+True,True,True,2710,The system has to be available 100% of the time. ,<TRUE>
+True,False,False,4727,The following tables describe each field of the network download files.,"To determine if the text is a requirement, let's analyze its function. 
+
+The sentence, ""The following tables describe each field of the network download files,"" is an introductory or descriptive statement. It tells the reader what information the subsequent tables contain, rather than dictating a mandatory action, constraint, or specification that a system or user must fulfill (which is typically indicated by words like ""shall,"" ""must,"" or ""should"").
+
+Therefore, it is not a requirement.
+
+<FALSE>"
+True,True,True,2427,An average or casual user should not find any problem using the program to perform at least its main functions.,<TRUE>
+True,True,True,1421,"NPAC SMS shall examine a Service Provider's EDR Indicator, at the time of re-send, to determine the message to re-send, for a disconnect or a Port-To-Original Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block. (Previously SV-518)",<TRUE>
+True,False,False,3549,"Between the alternatives we find extremes such as performing a second iteration with different points of attention, or looking for alternative solutions for the same research questions as asked earlier in the project.",<FALSE>
+True,True,True,1064,"NPAC SMS shall provide a bulk data download file, based on the selection criteria, that contains all Blocks in the NPAC SMS, regardless of the value in the Service Provider’s EDR Indicator. (Previously B-660)",<TRUE>
+False,True,False,3452,Inventory Admin select request that he want to reject.,<TRUE>
+True,False,False,4811,These requirements will be further refined and expanded as the project progresses and will form the basis for the design verification and validation of the system. ,<FALSE>
+True,True,True,343,The CO must respond within 1 minute in both single and multi player modes.,<TRUE>
+True,True,True,1356,"The NPAC SMS shall reinstate the Block default routing, block holder Service Provider Id and the LNP Type to POOL for a subscription version upon a disconnect for a ported TN, or an activate for a Port-To-Original TN, belonging to the 1K Block, once the Block exists in the NPAC SMS, except for a status of Old, with or without a Block Failed SP List. (Previously SV-390)",<TRUE>
+True,False,False,3595,The cryptographic transformation of data to produce ciphertext. [2] ,<FALSE>
+True,False,False,5070,"It defines how our client, team and audience see the product and its functionality. ",<FALSE>
+True,False,False,4682,The length of time usage logs will be retained.,"To determine if the text is a requirement, let's analyze its grammatical structure and intent:
+
+""The length of time usage logs will be retained.""
+
+This is a noun phrase fragment. It lacks a clear modal verb (such as *shall*, *must*, or *will* in a fully formed normative context) or a defined rule structure that dictates an action or constraint. Instead, it reads like a heading, a table of contents entry, or a topic description (""The retention period of usage logs"" or ""We need to specify the length of time...""). Because it is incomplete and merely states a subject rather than a mandatory obligation, it is not a properly formatted requirement.
+
+Answer: <FALSE>"
+True,True,True,236,Inventory is updated when user receive requested asset.,<TRUE>
+True,True,True,1434,"NPAC SMS shall allow authorized NPAC personnel, SOA to NPAC SMS interface users, or NPAC SMS to Local SMS interface users to submit query requests for Subscription Version data based on a single ported TN only.",<TRUE>

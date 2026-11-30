@@ -1,0 +1,6 @@
+name,prompt,model,temperature,top_p,accuracy,precision,recall,f1_score,tp,fp,fn,tn,total,skipped
+context-zero-shot-cot_gemini-3.1-flash-lite_t0_p0.9,../prompts\context-zero-shot-cot.txt,gemini/gemini-3.1-flash-lite,0,0.9,0.9,0.8333333333333334,1.0,0.9090909090909091,5,1,0,4,10,0
+context-zero-shot_gemini-3.1-flash-lite_t0_p0.9,../prompts\context-zero-shot.txt,gemini/gemini-3.1-flash-lite,0,0.9,0.9,0.8333333333333334,1.0,0.9090909090909091,5,1,0,4,10,0
+naive-zero-shot_gemini-3.1-flash-lite_t0_p0.9,../prompts\naive-zero-shot.txt,gemini/gemini-3.1-flash-lite,0,0.9,0.9,0.8333333333333334,1.0,0.9090909090909091,5,1,0,4,10,0
+system-prompt-cot_gemini-3.1-flash-lite_t0_p0.9,../prompts\system-prompt-cot.txt,gemini/gemini-3.1-flash-lite,0,0.9,1.0,1.0,1.0,1.0,5,0,0,5,10,0
+system-prompt-direct_gemini-3.1-flash-lite_t0_p0.9,../prompts\system-prompt-direct.txt,gemini/gemini-3.1-flash-lite,0,0.9,1.0,1.0,1.0,1.0,5,0,0,5,10,0

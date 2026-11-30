@@ -1,0 +1,7 @@
+The following text is from the technical document {{doc_name}}:
+"{{text}}"
+
+Is this text a requirement?
+
+Answer using <TRUE> if it is a requirement, <FALSE> if it not a requirement.
+Answer: Let's think step-by-step.

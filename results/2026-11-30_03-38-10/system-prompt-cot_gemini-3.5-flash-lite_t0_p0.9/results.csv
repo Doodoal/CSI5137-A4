@@ -1,0 +1,383 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,5199,Design and Implementation Constraints,"Step 1: Analyze the text. The text is ""Design and Implementation Constraints"".
+Step 2: Compare against the definitions and guidelines. The text is a heading or title (specifically, a section heading for constraints). Headings, titles, captions, references, or table of contents entries are explicitly classified as NOT requirements.
+Step 3: Determine whether it specifies a system capability, behavior, constraint, or quality that the system must provide. It does not; it merely names a category or section of a document.
+
+Answer: <FALSE>"
+True,True,True,1176,"NPAC SMS shall set a Subscription Version directly to conflict and set the cause code, if the Subscription Version passed validations, but this is a create request from the Old Service Provider and the Old Service Provider did not authorize transfer of service for an Inter-Service Provider port and specified a cause code.","Step 1: Analyze the text for obligation words or system capabilities. The text uses the obligation word ""shall"" (""NPAC SMS shall set a Subscription Version..."").
+Step 2: Determine if the text specifies a behavior, capability, or constraint of the system. It specifies a conditional action that the system (NPAC SMS) must perform under specific circumstances regarding validation, create requests, and authorization.
+Step 3: Check against the exclusion criteria. It is not a user description, operating environment description (it describes system processing logic), conditional design choice (it is a functional rule based on runtime data states), definition, background, rationale, note, heading, or statement of purpose.
+Step 4: Conclude whether it meets the definition of a requirement.
+
+<TRUE>"
+True,True,True,878,NPAC SMS shall provide a mechanism that allows a Service Provider to recover network data and subscription data in file format.,"Step 1: Analyze the text. The text states that ""NPAC SMS shall provide a mechanism that allows a Service Provider to recover network data and subscription data in file format.""
+Step 2: Check for obligation words. The text uses the mandatory obligation word ""shall"".
+Step 3: Check the subject and action. It specifies a behavior and capability that the system (NPAC SMS) must provide.
+Step 4: Verify against exclusion criteria. It is not merely a description of users, an environment, a definition, background context, or a conditional design choice; it is a direct behavioral obligation for the system.
+
+<TRUE>"
+True,True,True,2732,"By default the reports will be saved to the “C: Program files/Virtual-ED/Bin/My reports folder”, (Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher).","Step 1: Analyze the text. The text states: ""By default the reports will be saved to the 'C: Program files/Virtual-ED/Bin/My reports folder', (Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher).""
+
+Step 2: Check for obligation words or system behaviors. The statement uses the obligation word ""will"" (""will be saved"") to specify default system behavior regarding where reports are stored, and it specifies prerequisites (""Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher"") which act as system constraints or dependencies. 
+
+Step 3: Evaluate against exclusions. It is not merely describing a user role, an operating environment condition without a system constraint, a definition, background information, or a conditional design choice. It specifies a concrete default behavior and a constraint of the system/product.
+
+Step 4: Determine if it is a requirement. Since it specifies a mandatory default behavior (""will be saved to..."") and technical prerequisites, it qualifies as a requirement.
+
+<TRUE>"
+True,True,True,2575,The system shall allow user to add/remove products in the shopping cart.,"Step 1: Analyze the text for obligation words, system behaviors, or capabilities. The text uses the explicit obligation word ""shall"" (""The system shall allow..."").
+Step 2: Evaluate the content against the definition. It specifies a mandatory behavior and capability that the system must provide (allowing users to add/remove products in the shopping cart).
+Step 3: Check exclusion criteria. It is not a role description, operating environment constraint dependent on an undecided choice, definition, background context, rationale, note, heading, or statement of purpose. It is a direct, verifiable functional requirement.
+
+<TRUE>"
+True,True,True,3,"The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert","- The text specifies a desired behavior of the system (""The solution should send alerts..."").
+- It uses the obligation word ""should"", which is explicitly classified as a requirement in the guidelines.
+- It describes a conditional capability provided to the user (""if the user chooses to"") regarding alerts and actions taken.
+- It is a binding statement on the system's functionality rather than background, context, a definition, or a description of users/roles.
+
+<TRUE>"
+False,True,False,4165,− Mix alternate pages taken from two pdf documents in straight or reverse order into a single document.,"Step 1: Analyze the text.
+The text describes a capability: ""Mix alternate pages taken from two pdf documents in straight or reverse order into a single document."" 
+This describes a function or capability that the system (a PDF utility performing split/merge operations) provides or supports. 
+Even though it is phrased as an action item or bullet point describing what the tool can do, it specifies a required feature/behavior of the software.
+
+Step 2: Compare against the guidelines.
+- It describes something the system must do, provide, or support.
+- It is not a user description, operating environment constraint, conditional design choice, definition, background, rationale, note, heading, or statement of purpose.
+
+Step 3: Determine classification.
+Since it describes a functional capability provided by the system, it is a requirement.
+
+<TRUE>"
+True,False,False,3727,The layered architectural guidelines of the International Standardisation Organisation (ISO) Open Systems Interconnect (OSI) reference model is here used. The model includes 7 layers as described in Figure A4.,"Step-by-step analysis:
+1. The text states: ""The layered architectural guidelines of the International Standardisation Organisation (ISO) Open Systems Interconnect (OSI) reference model is here used. The model includes 7 layers as described in Figure A4.""
+2. This text describes background information, context, and the current design choices/standards being utilized (""is here used"") rather than a specific capability, behavior, constraint, or quality that the system must provide.
+3. According to the definition, statements that provide background, context, or descriptions of the current state of things are NOT requirements.
+
+<FALSE>"
+True,True,True,1763,NPAC SMS shall record all audit results in an audit log.,"Step-by-step analysis:
+1. **Analyze the text**: The statement is ""NPAC SMS shall record all audit results in an audit log.""
+2. **Identify obligation/behavior**: The text uses the obligation word ""shall"" to specify a mandatory behavior of the system (the NPAC SMS).
+3. **Check against criteria**: It specifies a function and capability the system must provide (recording audit results in an audit log). It is not a definition, description of a role, operating environment constraint dependent on an undecided design choice, or background context.
+4. **Conclusion**: The text is a binding requirement specifying system behavior.
+
+<TRUE>"
+True,True,True,2282,Traffic management personnel shall be able to use the Clarus system to obtain environmental conditions.,"To determine whether the text is a requirement, let's analyze it:
+
+1. **Obligation word:** The text contains the obligation word ""shall"" (""Traffic management personnel shall be able to..."").
+2. **System capability:** The statement specifies a capability that the system must provide to its users—specifically, allowing traffic management personnel to use the Clarus system to obtain environmental conditions. 
+3. **Exclusion checks:** It is not merely describing a role, an operating environment, an undecided design choice, background context, or scope; it directly mandates a system capability and user functionality.
+
+Therefore, this statement qualifies as a requirement.
+
+<TRUE>"
+False,False,True,1955,This puts the item back into inventory and affects customer store credit accounts.,"Step 1: Analyze the text. The statement ""This puts the item back into inventory and affects customer store credit accounts"" describes the current state or consequences of an action (likely referring to a process like a return or cancellation), but it is phrased as a descriptive statement of fact rather than a system requirement, behavior, or capability. 
+Step 2: Check against exclusions. It reads like background, context, or a description of business logic/current behavior rather than an explicit capability, constraint, or obligation placed upon the system (""shall"", ""must"", system supports, users can, etc.).
+Step 3: Conclusion. Since it lacks the characteristics of a requirement and is merely informative/descriptive, it is not a requirement.
+
+<FALSE>"
+False,True,False,4088,They will also be allowed to schedule campaign events at certain times. ,"Step 1: Analyze the text. The text states, ""They will also be allowed to schedule campaign events at certain times.""
+Step 2: Check for obligation words and system capabilities. The text uses the obligation/future-action word ""will"" combined with a permission (""be allowed to"") regarding scheduling campaign events. 
+Step 3: Evaluate the guidelines. According to the definition, statements indicating what users are able to do through the system or what the system allows/provides are treated as requirements. Although it uses the pronoun ""They"", it specifies a capability or behavior of the system regarding user privileges.
+Step 4: Determine if it fits any exclusion criteria. It is not a definition, background description, heading, or conditional design choice; it states a system-provided capability or rule for users.
+
+<TRUE>"
+True,True,True,1323,"The NPAC SMS shall broadcast a Subscription Version Delete to an EDR Local SMS, upon activating a port-to-original Subscription Version, where the TN is within the range of a 1K Block, once the Block exists in the NPAC SMS. (Previously SV-220)","Step 1: Analyze the text. The text states that ""The NPAC SMS shall broadcast a Subscription Version Delete to an EDR Local SMS..."" under specific conditions.
+Step 2: Check for obligation words or system behaviors. The sentence uses the mandatory obligation word ""shall"".
+Step 3: Evaluate if it defines a system capability, behavior, or constraint. It defines a specific behavior that the NPAC SMS must perform in response to an event (activating a port-to-original Subscription Version for a TN within a 1K Block).
+Step 4: Check against exclusion criteria. It is not an environmental description, a user definition, a conditional design choice (""If...""), a definition, or background information; it is a binding behavioral specification with a requirement ID reference.
+
+Therefore, the statement is a requirement.
+
+<TRUE>"
+True,True,True,1934,The system should be able to print the donor‟s current credit amount on the donation receipt. ,"- The text specifies a behavior and capability that the system should possess (""print the donor's current credit amount on the donation receipt"").
+- It uses the obligation/recommendation word ""should"".
+- It specifies a verifiable function of the system rather than background context, a role definition, or a conditional design choice.
+
+<TRUE>"
+False,False,True,2411,"So, you need a cd/dvd burning suite compatible with your operating system.","Step-by-step analysis:
+1. The text states: ""So, you need a cd/dvd burning suite compatible with your operating system.""
+2. It addresses the user/reader (""you need"") and provides advice, context, or a prerequisite for using or preparing media for the software, rather than specifying a capability, behavior, constraint, or quality that the GParted system itself must provide or support.
+3. Therefore, this is background/context or an external dependency/recommendation, not a system requirement.
+
+<FALSE>"
+True,True,True,1991,Customer‟s sales history must be synchronized to QuickBooks POS and roll up in a similar fashion as donation statistics.,"- **Analysis**: The text states that a specific function—synchronizing customer sales history to QuickBooks POS and rolling it up like donation statistics—""must"" be performed. 
+- **Obligation/Constraint**: It uses the mandatory obligation word ""must"".
+- **Target**: It specifies a direct capability/behavior of the integrated system (synchronization and data roll-up).
+- **Verifiability**: This is a clear, testable system requirement.
+
+<TRUE>"
+True,False,False,3075,Model - a representation using a formalism such as IDEF1x or Object Modeling.,"Step 1: Analyze the text. The text provided is ""Model - a representation using a formalism such as IDEF1x or Object Modeling.""
+
+Step 2: Compare against the definition and guidelines. This text defines the term ""Model"" and explains what it means in the context of the document. It does not specify a capability, behavior, constraint, or quality that the system, product, or component must have or provide. 
+
+Step 3: Check exclusion criteria. The definition explicitly lists ""Definitions, glossary entries, or acronym expansions"" as NOT requirements.
+
+Conclusion: The statement is a definition, not a requirement.
+
+<FALSE>"
+True,True,True,2047,A Department cannot be deleted if it contains categories and/or items.,"Step 1: Analyze the text. The text states ""A Department cannot be deleted if it contains categories and/or items."" 
+Step 2: Check for obligation/constraint words or systemic behavior. The word ""cannot"" establishes a strict negative constraint or business rule on the system's behavior regarding data deletion and integrity.
+Step 3: Evaluate against criteria. This is a constraint that the system must enforce (i.e., preventing the deletion of a Department under specified conditions), not a description of users, an environment description, a definition, or a conditional design choice. It defines a mandatory system constraint.
+
+Answer: <TRUE>"
+True,False,False,3465,1. We assume that use Knows the results of each operation.,"Step 1: Analyze the text.
+The text states: ""1. We assume that use Knows the results of each operation.""
+Step 2: Evaluate against the definition.
+- Does it specify a capability, behavior, constraint, or quality that the system must have or provide? No.
+- It is an assumption made by the authors/developers (""We assume that..."") regarding the user's knowledge or context. 
+- According to the guidelines, statements of background, context, or assumptions are not requirements.
+Step 3: Conclusion.
+The statement is informative (an assumption) and does not specify a system behavior or requirement.
+
+<FALSE>"
+True,True,True,2560,The system shall display the detailed information about the selected order.,"- The text specifies a behavior that the system must perform (""display the detailed information about the selected order"").
+- It uses the mandatory obligation word ""shall"".
+- It describes a mandatory system capability and is verifiable.
+
+Answer: <TRUE>"
+True,False,False,3551,It catches the eye that several projects envisage architectural changes to accomodate the desired extensions.,"Step-by-step analysis:
+1. **Analyze the text**: ""It catches the eye that several projects envisage architectural changes to accomodate the desired extensions.""
+2. **Evaluate against definitions and guidelines**: 
+   - Does it specify a capability, behavior, constraint, or quality that the system, product, or component must have or provide? No.
+   - Does it use obligation words, present-tense system capabilities, or describe what users can do through the system? No.
+   - Is it background, context, or an observation about the current state of things in several projects? Yes. It describes an observation (""It catches the eye that..."") rather than mandating a system behavior or capability.
+3. **Conclusion**: The text is merely descriptive and informative background/context, not a requirement.
+
+<FALSE>"
+True,True,True,1901,"Pick Up and Decon crews may also initiate the receiving process, entering as much detailed information about the donated items as desired, and generating a donation receipt. ","Step 1: Analyze the text. The text states: ""Pick Up and Decon crews may also initiate the receiving process, entering as much detailed information about the donated items as desired, and generating a donation receipt.""
+
+Step 2: Evaluate against guidelines. 
+- The text describes what users (Pick Up and Decon crews) are able to do *through the system* (initiate the receiving process, enter detailed information, and generate a donation receipt).
+- According to the guidelines, statements where users are able to do something through the system (""X can be done by..."", ""users can..."") are requirements.
+- Furthermore, the guidelines state: ""Treat 'can'/'may' statements as requirements when they describe a capability the system gives users"". Here, ""may"" describes the optional capabilities granted to the users by the system.
+
+Step 3: Conclusion. The text specifies a capability the system must provide to specific users.
+
+<TRUE>"
+True,False,False,3699,"The properties and functions of the wind turbine(s), being rather simple compared to a wind farm.","Step 1: Analyze the text.
+The text states: ""The properties and functions of the wind turbine(s), being rather simple compared to a wind farm.""
+Step 2: Evaluate against the definition and guidelines.
+- Does it contain an obligation word or present-tense system capability? No. It is a fragmented, descriptive sentence fragment (""being rather simple..."").
+- Does it specify something the system must do, provide, or support? No.
+- Is it background, context, or a description of the current state of things? Yes. It compares wind turbines to a wind farm as background or descriptive context.
+Step 3: Conclusion.
+The text is not a requirement.
+
+<FALSE>"
+True,True,True,1781,"NPAC SMS shall process an audit request of an Active-Like Subscription Version(s), by performing the following steps: (Previously A-2) Validate that the audit request is valid (existing FRS functionality), Validate that the Block associated with the TN contained in the Subscription Version(s), exists in the NPAC SMS,  Send queries of TN Range, or TN Range with Activation Timestamp, to non-EDR Local SMSs that are accepting downloads for the given NPA-NXX, Send queries of Block(s) AND TN Range or TN Range with Activation Timestamp, to EDR Local SMSs that are accepting downloads for the given NPA-NXX, Process non-EDR Local SMS responses using same functionality as audits for LSPP and LISP Subscription Versions, Process EDR Local SMS responses for the Block(s) by doing a comparison. If a discrepancy exists, the NPAC SMS data is considered “correct”, and a correction should be sent to the EDR Local SMS.","- The text specifies a system obligation (""NPAC SMS shall process an audit request..."").
+- It outlines specific, verifiable steps and behaviors the system must perform when processing an audit request.
+- It includes prescriptive obligations such as validation, sending queries, processing responses, and handling discrepancies.
+- It uses the mandatory obligation word ""shall"".
+
+Therefore, it fits the definition of a requirement.
+
+<TRUE>"
+False,False,True,512,Periodic on-line operational data is essen- tial for the optimisation of the operation.,"Step-by-step analysis:
+1. The text states: ""Periodic on-line operational data is essen- tial for the optimisation of the operation.""
+2. Meaning: This sentence provides background information, context, or justification as to why operational data is important. It explains a general rationale (""is essential for the optimisation"") rather than specifying a capability, behavior, constraint, or quality that the system must provide or support.
+3. According to the guidelines, statements that provide background, context, or rationale are NOT requirements.
+
+Answer: <FALSE>"
+True,True,True,2280,Public agency maintenance and construction personnel shall be able to use the Clarus system to obtain environmental conditions.,"Step 1: Analyze the text for obligation words or system capabilities.
+The text contains the obligation word ""shall"" (""...shall be able to use..."").
+
+Step 2: Evaluate the nature of the statement.
+The statement specifies a capability that the system (""the Clarus system"") must provide to specific users (""Public agency maintenance and construction personnel"")—namely, allowing them to obtain environmental conditions. 
+
+Step 3: Compare against criteria for NOT being a requirement.
+- It is not merely describing a role or user profile (though it mentions users, it explicitly mandates a system capability for them: ""shall be able to use... to obtain..."").
+- It is not an operating environment description, a conditional undecided design choice, a definition, background, rationale, note, heading, or statement of purpose.
+- It is a binding obligation on the system's capabilities.
+
+Therefore, the statement is a requirement.
+
+<TRUE>"
+True,False,False,3596,Monitored information on the change of state of operational equipment. [2],"Step 1: Analyze the text.
+The text states: ""Monitored information on the change of state of operational equipment. [2]""
+It resembles a title, a bibliographic reference, a fragment describing a category of data, or background information, accompanied by a reference citation ""[2]"".
+
+Step 2: Evaluate against the definition and guidelines.
+- Does it contain an obligation word (""shall"", ""must"", etc.)? No.
+- Does it state a present-tense system capability (""the system supports"", ""users can"", etc.)? No.
+- Is it a heading, reference, or description of background context/data? Yes, it lists a piece of information or refers to a source (""[2]""), lacking any verb phrase indicating what the system must do with it.
+
+Step 3: Conclusion.
+The text does not specify a capability, behavior, constraint, or quality that the system must have or provide. It is informative/referential.
+
+<FALSE>"
+True,False,False,3247,Honour Tiles - These are special tiles in Mahjong. ,"Step 1: Analyze the text.
+The text states: ""Honour Tiles - These are special tiles in Mahjong.""
+
+Step 2: Evaluate against the definition.
+- Does it specify a capability, behavior, constraint, or quality the system must provide? No.
+- Does it describe a system feature, present-tense capability, or user action? No.
+- What does it do? It defines a term (""Honour Tiles"") and provides background/context about the domain (Mahjong). According to the guidelines, ""Definitions, glossary entries, or acronym expansions"" and ""Background, context, or descriptions of the current state of things"" are explicitly NOT requirements.
+
+Step 3: Conclusion.
+The text is informative and defines a domain concept rather than specifying system requirements.
+
+<FALSE>"
+True,True,True,1379,NPAC SMS shall set the subscription version status to cancel upon receiving a cancellation from the new Service Provider on a subscription in conflict that was previously in cancel pending and for which only the old service provider has sent a cancellation acknowledgment.,"Step 1: Analyze the text for obligation words. The text contains the obligation word ""shall"" (""NPAC SMS shall set..."").
+Step 2: Determine what the statement describes. It specifies a mandatory behavior and action that the system (NPAC SMS) must perform under specific conditions (upon receiving a cancellation from the new Service Provider on a subscription in conflict...).
+Step 3: Check against the negative criteria. It is not a user/role description, an operating environment description, a conditional design choice (""If...""), a definition, background information, rationale, a note, a heading, or a statement of purpose. It is a binding system requirement.
+
+<TRUE>"
+True,False,False,3785,"OA Software Design Document: OA-SDD-15-03561, Version 1.0 to be released September 1, 2002 APAF System Design Document: APAF-SDD-15-03561, Version 1.0 to be released December 4, 2002 APAF Operations Procedures: APAF-OPD-15-03561, Version 1.0 to be released May 23, 2003","Step 1: Analyze the text. The text lists document names, identifiers, version numbers, and release dates (e.g., ""OA Software Design Document: OA-SDD-15-03561, Version 1.0 to be released September 1, 2002..."").
+Step 2: Compare against the definition and guidelines. This text serves as a schedule, list of deliverables, or reference to other documents, rather than specifying a capability, behavior, constraint, or quality that the system itself must provide or support. It falls under background, context, or schedule information, not a system requirement.
+Step 3: Conclusion. The text is not a requirement.
+
+<FALSE>"
+True,True,True,2099,Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected for the new item.,"- The text describes a specific workflow or user interaction within the system (""Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected..."").
+- It specifies a system behavior regarding navigation and process flow upon user action.
+- Although it does not use explicit modal obligation words like ""shall"" or ""must,"" it is phrased as a present-tense capability/behavior provided by the system.
+- It is verifiable, functional system behavior rather than background, a definition, or a description of user roles.
+
+<TRUE>"
+True,False,False,5040,"Table 2 shows the general layout of the requirements tables, and explains the purpose or content of each column of the requirements table. ","Step 1: Analyze the text.
+The text states: ""Table 2 shows the general layout of the requirements tables, and explains the purpose or content of each column of the requirements table.""
+
+Step 2: Evaluate against the definition and guidelines.
+- The text describes what a table in the document shows and explains.
+- It is a statement of purpose, scope, or document structure (similar to ""This document describes..."" or introducing a table/figure).
+- It does not specify a capability, behavior, constraint, or quality that the system, product, or component must have or provide.
+- It is informative (describing the document itself) rather than a system requirement.
+
+Step 3: Conclusion.
+The text is not a requirement.
+
+<FALSE>"
+False,True,False,3480,No results are found message is displayed,"To determine if the text is a requirement, let's analyze it:
+
+1. **Meaning and Content**: The text describes a specific behavior of the system (""No results are found message is displayed""), which specifies what the system must provide or show when a search or query yields no results.
+2. **Form**: Even though it lacks modal verbs like ""shall"" or ""must"", it describes a system behavior and output (a message displayed by the system), which fits the criterion of a present-tense description of system functionality/behavior.
+3. **Exclusions Check**: It is not a description of users/roles, an operating environment constraint, a conditional design choice, a definition, background context, or a title.
+
+Therefore, the statement specifies a required behavior of the system.
+
+<TRUE>"
+False,False,True,1283,RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status,"Step-by-step analysis:
+1. Analyze the text: ""RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status""
+2. Evaluate the nature of the text: This text functions as a heading, section title, or feature name/label (indicated by the requirement ID format ""RR5-12.1"" followed by a descriptive title). 
+3. Check against definitions and guidelines: Headings, titles, captions, or references are explicitly listed as NOT requirements. The text does not contain any obligation words (""shall"", ""must""), present-tense system capabilities (""the system supports...""), or descriptions of user actions (""users can...""). It is merely a descriptive label for a feature or section.
+4. Conclusion: The text is not a requirement.
+
+<FALSE>"
+True,True,True,966,"NPAC SMS shall provide to NPAC Personnel only, an indicator on the NPAC Administrative Interface, only after completing a query, if an associated Block Create Scheduled Event, that has not been executed, exists in the NPAC SMS. (Previously N-365)","- The text specifies a behavior of the system (""NPAC SMS shall provide..."").
+- It uses the mandatory obligation word ""shall"".
+- It clearly defines a conditional capability/information that the system must make available to a specific user group under specific conditions (after completing a query, if an unexecuted scheduled event exists).
+- It is verifiable and binding.
+
+<TRUE>"
+True,True,True,2710,The system has to be available 100% of the time. ,"Step 1: Analyze the text for obligation, behavior, constraint, or quality.
+The text states: ""The system has to be available 100% of the time."" 
+The phrase ""has to be"" expresses a mandatory system constraint/quality (availability).
+
+Step 2: Check against the definition and exclusions.
+- Does it specify a quality or constraint that the system must have? Yes (availability).
+- Is it a description of users, environment, conditional design choice, definition, background, rationale, note, heading, or statement of purpose? No.
+- It is a verifiable system availability requirement (even if 100% is practically difficult, it functions as a defined quality requirement).
+
+Step 3: Conclusion.
+The text is a requirement.
+
+<TRUE>"
+True,False,False,4727,The following tables describe each field of the network download files.,"The text describes the purpose or contents of subsequent tables (""The following tables describe each field...""). This is a statement of scope, document structure, or informative context explaining what is presented in the document, rather than a capability, behavior, constraint, or quality that the system itself must provide or support. Therefore, it is not a requirement.
+
+<FALSE>"
+False,False,True,2427,An average or casual user should not find any problem using the program to perform at least its main functions.,"Step 1: Analyze the text. The text states that ""An average or casual user should not find any problem using the program to perform at least its main functions."" 
+Step 2: Evaluate the intent and phrasing. While it contains the modal verb ""should,"" this statement describes a user experience outcome or usability goal regarding the subjective perception of an ""average or casual user"" rather than a specific, verifiable capability, behavior, constraint, or quality that the system must provide. It acts more as a general usability objective or guideline rather than a testable system requirement.
+Step 3: Compare with the exclusion criteria. Statements describing general user traits or high-level subjective goals without specifying a concrete system behavior often fall into background/informative guidelines. However, looking strictly at requirements engineering practices, usability requirements *can* sometimes be phrased this way, but let's check if it specifies a system function. It talks about users' feelings/problems rather than a system feature (""should not find any problem""). Thus, it describes a user state/environment rather than a technical requirement.
+
+Wait, let's re-read carefully: ""An average or casual user should not find any problem using the program..."" This is a usability objective/goal, not a definitive system requirement specifying what the system shall do. 
+
+Therefore, it is not a requirement.
+
+<FALSE>"
+True,True,True,1421,"NPAC SMS shall examine a Service Provider's EDR Indicator, at the time of re-send, to determine the message to re-send, for a disconnect or a Port-To-Original Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block. (Previously SV-518)","Step 1: Analyze the text for obligation words, capabilities, or constraints. The text contains the obligation word ""shall"" (""NPAC SMS shall examine..."").
+Step 2: Determine what the statement describes. It specifies a mandatory behavior and functionality that the system (NPAC SMS) must perform under specific conditions (examining a Service Provider's EDR Indicator at the time of re-send for certain subscription versions and pooled telephone numbers).
+Step 3: Check against exclusion criteria. It is not a definition, description of a role, operating environment conditional, or background statement; it is a direct behavioral rule for the system.
+
+<TRUE>"
+True,False,False,3549,"Between the alternatives we find extremes such as performing a second iteration with different points of attention, or looking for alternative solutions for the same research questions as asked earlier in the project.","Step-by-step analysis:
+1. **Analyze the content**: The text discusses alternatives such as performing a second iteration with different points of attention or looking for alternative solutions for research questions.
+2. **Evaluate against the definition**: The text describes a methodology, process, or background information regarding project iterations and research strategies. It does not state a capability, behavior, constraint, or quality that the system, product, or component must have or provide.
+3. **Check for obligation/capability markers**: There are no obligation words (shall, must, etc.), no system-centric present-tense capabilities (e.g., ""the system supports""), and no user-facing capabilities provided by the system.
+4. **Conclusion**: The text provides background or process description rather than a system requirement.
+
+<FALSE>"
+True,True,True,1064,"NPAC SMS shall provide a bulk data download file, based on the selection criteria, that contains all Blocks in the NPAC SMS, regardless of the value in the Service Provider’s EDR Indicator. (Previously B-660)","Step 1: Analyze the text for obligation words or system behaviors. The statement uses the obligation word ""shall"" (""NPAC SMS shall provide..."").
+Step 2: Determine what the statement describes. It specifies a mandatory capability and behavior of the system (the NPAC SMS providing a specific bulk data download file based on selection criteria).
+Step 3: Check against exclusion criteria. The text is not a description of users, roles, an operating environment condition with an undecided design choice, a definition, background, rationale, a note, a heading, or a statement of purpose. It is a direct, binding system requirement.
+
+Answer: <TRUE>"
+False,True,False,3452,Inventory Admin select request that he want to reject.,"Step 1: Analyze the text. The text states: ""Inventory Admin select request that he want to reject."" 
+Step 2: Evaluate the meaning and phrasing. Although grammatically imperfect, this sentence describes a capability or an action that the system must support for the Inventory Admin role (users being able to select a request to reject). 
+Step 3: Apply guidelines. Statements describing what a user can do through the system or actions the system must facilitate are classified as requirements.
+
+<TRUE>"
+True,False,False,4811,These requirements will be further refined and expanded as the project progresses and will form the basis for the design verification and validation of the system. ,"Step 1: Analyze the text. The text states: ""These requirements will be further refined and expanded as the project progresses and will form the basis for the design verification and validation of the system.""
+
+Step 2: Evaluate against definitions and guidelines. 
+- Does it specify a capability, behavior, constraint, or quality that the system, product, or component must have or provide? No.
+- It describes the project process, specifically how requirements will be handled in the future and what purpose they serve (""will form the basis for the design verification and validation""). 
+- According to the guidelines, descriptions of the project lifecycle, background, context, statements of purpose or scope, and informative text are NOT requirements. 
+
+Step 3: Conclusion. The text does not specify system behavior or a system requirement.
+
+<FALSE>"
+True,True,True,343,The CO must respond within 1 minute in both single and multi player modes.,"Step 1: Analyze the text for obligation words and system behavior. The text uses the obligation word ""must"" (""The CO must respond within 1 minute..."").
+Step 2: Determine if it specifies a behavior, constraint, or performance metric that the system or its component (the CO, likely referring to a computer opponent or system component) must provide. 
+Step 3: Check exclusions. It is not a user description, operating environment prerequisite (conditional design choice), definition, background, or scope statement; it is a strict performance requirement/constraint on response time.
+Step 4: Conclude that the text specifies a mandatory system constraint.
+
+<TRUE>"
+True,True,True,1356,"The NPAC SMS shall reinstate the Block default routing, block holder Service Provider Id and the LNP Type to POOL for a subscription version upon a disconnect for a ported TN, or an activate for a Port-To-Original TN, belonging to the 1K Block, once the Block exists in the NPAC SMS, except for a status of Old, with or without a Block Failed SP List. (Previously SV-390)","Step 1: Analyze the text for obligation words, system capabilities, or constraints. 
+The text uses the obligation word ""shall"" (""The NPAC SMS shall reinstate..."").
+
+Step 2: Determine what the text describes. 
+It specifies a mandatory behavior and functionality that the system (the NPAC SMS) must perform under specific conditions (upon a disconnect for a ported TN, or an activate for a Port-To-Original TN...). 
+
+Step 3: Check against exclusion criteria. 
+The text is not a description of a user/role, operating environment constraint dependent on an undecided design choice, definition, background context, rationale, note, heading, or statement of purpose. It is a binding rule/requirement for the system.
+
+Step 4: Conclude whether it is a requirement. 
+Since it specifies a mandatory system behavior using ""shall"", it is a requirement.
+
+<TRUE>"
+True,False,False,3595,The cryptographic transformation of data to produce ciphertext. [2] ,"Step 1: Analyze the text. The text states: ""The cryptographic transformation of data to produce ciphertext. [2]""
+Step 2: Compare it against the definition and guidelines. This text provides a definition of a term (encryption/ciphertext) and includes a citation reference ""[2]"". It does not specify a capability, behavior, constraint, or quality that the system must provide or support. According to the guidelines, ""Definitions, glossary entries, or acronym expansions"" are NOT requirements.
+Step 3: Conclude that the text is not a requirement.
+
+<FALSE>"
+True,False,False,5070,"It defines how our client, team and audience see the product and its functionality. ","Step 1: Analyze the text.
+The text states: ""It defines how our client, team and audience see the product and its functionality.""
+
+Step 2: Compare against the definition and guidelines.
+- Does it specify a capability, behavior, constraint, or quality that the system, product, or component must have or provide? No.
+- Does it use obligation words, present-tense system capabilities, or user actions? No.
+- What is its purpose? It describes the purpose or scope of something (likely a document, vision statement, or brand guideline), explaining what it defines for stakeholders. According to the guidelines, statements of purpose or scope, background, context, or informative descriptions are NOT requirements.
+
+Step 3: Conclusion.
+The text does not specify a system requirement.
+
+<FALSE>"
+True,False,False,4682,The length of time usage logs will be retained.,"To determine whether the text is a requirement, let's analyze it:
+
+1. **Analysis of Content:** The text (""The length of time usage logs will be retained."") mentions a system aspect (""usage logs"" retention), but it is phrased as a noun phrase fragment describing a property or a topic rather than an active obligation, behavior, capability, or constraint the system must provide. 
+2. **Comparison with Definitions:** It does not specify a mandatory duration or action (e.g., ""The system shall retain usage logs for X months""). It reads more like a heading, a topic description, or an entry in a list of parameters rather than a complete binding requirement statement.
+3. **Conclusion:** Because it is merely a descriptive fragment about a topic rather than a definitive requirement specifying a system capability or constraint, it falls outside the definition of a requirement.
+
+<FALSE>"
+True,True,True,236,Inventory is updated when user receive requested asset.,"Step 1: Analyze the text. The text states: ""Inventory is updated when user receive requested asset.""
+Step 2: Evaluate the meaning against the definition. This statement describes a specific behavior and functionality that the system must perform (i.e., updating the inventory upon a user receiving a requested asset). It uses the present tense to define a system capability/behavior.
+Step 3: Check exclusions. It is not a user description, operating environment constraint dependent on an undecided choice, definition, background statement, note, or heading. It clearly specifies a required system update rule.
+
+Answer: <TRUE>"
+True,True,True,1434,"NPAC SMS shall allow authorized NPAC personnel, SOA to NPAC SMS interface users, or NPAC SMS to Local SMS interface users to submit query requests for Subscription Version data based on a single ported TN only.","Step-by-step analysis:
+1. The text contains the obligation word ""shall"".
+2. It explicitly mandates a behavior for the system (""NPAC SMS shall allow..."").
+3. It specifies a concrete capability the system must provide to authorized users and interfaces (submitting query requests for Subscription Version data based on a single ported TN).
+4. This is a functional requirement, specifying what the system must do, and is verifiable.
+
+<TRUE>"

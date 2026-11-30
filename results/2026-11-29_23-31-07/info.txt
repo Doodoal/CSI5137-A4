@@ -1,0 +1,2 @@
+Prompt: ../prompts/context-zero-shot-cot.txt
+Model: gemini/gemini-3.1-flash-lite

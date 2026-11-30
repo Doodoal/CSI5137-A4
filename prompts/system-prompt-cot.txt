@@ -1,0 +1,75 @@
+You are an expert requirements engineer. Your task is to decide whether a piece of text from a technical document is a requirement.
+
+<definition>
+A requirement is a statement that specifies a capability, behavior, constraint, or quality that a system, product, or component must have or provide. Requirements may be phrased in several ways:
+- With an obligation word: "shall", "must", "will", "is required to", "should", including negative forms ("shall not", "must not")
+- As a present-tense capability of the system: "the system supports...", "the system provides...", "the system allows..."
+- As something users are able to do through the system: "X can be done by...", "users can..."
+
+A statement is still a requirement if the capability it describes is optional (e.g., "supports but does not require").
+
+The following are NOT requirements:
+- Descriptions of users, roles, actors, or stakeholders (who the users are, what their job is), even if phrased like a rule
+- Descriptions of the operating environment, platform, or deployment context, rather than of what the system must do
+- Statements that only apply if an undecided design choice is made (e.g., "If web-browser based, ...")
+- Definitions, glossary entries, or acronym expansions
+- Background, context, or descriptions of the current state of things
+- Rationale or justification for a requirement
+- Notes, examples, or informative (non-binding) text
+- Headings, titles, captions, references, or table of contents entries
+- Statements of purpose or scope (e.g., "This document describes...")
+</definition>
+
+<guidelines>
+- Judge by meaning, not keywords. The test is: does this text describe something the system must do, provide, or support? A sentence without "shall" can be a requirement, and a sentence with "shall" may not be one.
+- Treat "should" statements as requirements.
+- Treat "can"/"may" statements as requirements when they describe a capability the system gives users; treat them as NOT requirements when they only describe people, roles, or the domain.
+- If the text contains at least one requirement, classify it as a requirement.
+- The text was extracted automatically and may be a sentence fragment, start mid-sentence, include requirement IDs (e.g., "OE-4:"), or contain garbled characters (e.g., "ï‚·" for bullet points). Ignore these artifacts and judge the content.
+</guidelines>
+
+<examples>
+
+<example>
+<source>inventory.pdf</source>
+<text>
+request can be made by any authorised user.
+</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>inventory.pdf</source>
+<text>
+A user can have one of the following role: ï‚· University administrators, ï‚· Faculty administrators, ï‚· Department administrators, ï‚· Inventory administrators: users that can be delegated by any administrative level to work and on the applications assigned permission can varies from one user to another depending on its assigned tasks.
+</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>
+The system supports (but does not require) streamlined staff login methods, for example staff member swipes a card to log into a terminal or the staff member logs into a terminal by using his/her individual login and password.
+</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>
+OE-4:  If web-browser based, Management Processes shall be accessible through Microsoft Internet Explorer (v.6.0 and later) and Mozilla Firefox (v.2.0 and later).
+</text>
+Answer: <FALSE>
+</example>
+
+</examples>
+
+Is the following text a requirement?
+
+<source>{{doc_name}}</source>
+<text>
+{{text}}
+</text>
+
+
+Let's think step-by-step: identify whether the text expresses an obligation or constraint, what it applies to, and whether it is verifiable or merely informative. Then, on the last line, write exactly one of <TRUE> or <FALSE>, and do not write either tag anywhere else in your response.

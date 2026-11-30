@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,5199,Design and Implementation Constraints,<FALSE>
+True,True,True,1176,"NPAC SMS shall set a Subscription Version directly to conflict and set the cause code, if the Subscription Version passed validations, but this is a create request from the Old Service Provider and the Old Service Provider did not authorize transfer of service for an Inter-Service Provider port and specified a cause code.",<TRUE>
+True,True,True,878,NPAC SMS shall provide a mechanism that allows a Service Provider to recover network data and subscription data in file format.,Answer: <TRUE>
+True,True,True,2732,"By default the reports will be saved to the “C: Program files/Virtual-ED/Bin/My reports folder”, (Requires XL-2002 or higher and Adobe Acrobat Reader 8 or higher).",<TRUE>
+True,True,True,2575,The system shall allow user to add/remove products in the shopping cart.,<TRUE>
+True,True,True,3,"The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert",Answer: <TRUE>
+False,True,False,4165,− Mix alternate pages taken from two pdf documents in straight or reverse order into a single document.,Answer: <TRUE>
+True,False,False,3727,The layered architectural guidelines of the International Standardisation Organisation (ISO) Open Systems Interconnect (OSI) reference model is here used. The model includes 7 layers as described in Figure A4.,<FALSE>
+True,True,True,1763,NPAC SMS shall record all audit results in an audit log.,<TRUE>
+True,True,True,2282,Traffic management personnel shall be able to use the Clarus system to obtain environmental conditions.,Answer: <TRUE>
+False,False,True,1955,This puts the item back into inventory and affects customer store credit accounts.,<FALSE>
+False,True,False,4088,They will also be allowed to schedule campaign events at certain times. ,Answer: <TRUE>
+True,True,True,1323,"The NPAC SMS shall broadcast a Subscription Version Delete to an EDR Local SMS, upon activating a port-to-original Subscription Version, where the TN is within the range of a 1K Block, once the Block exists in the NPAC SMS. (Previously SV-220)",Answer: <TRUE>
+True,True,True,1934,The system should be able to print the donor‟s current credit amount on the donation receipt. ,Answer: <TRUE>
+False,False,True,2411,"So, you need a cd/dvd burning suite compatible with your operating system.",<FALSE>
+True,True,True,1991,Customer‟s sales history must be synchronized to QuickBooks POS and roll up in a similar fashion as donation statistics.,Answer: <TRUE>
+True,False,False,3075,Model - a representation using a formalism such as IDEF1x or Object Modeling.,Answer: <FALSE>
+True,True,True,2047,A Department cannot be deleted if it contains categories and/or items.,Answer: <TRUE>
+True,False,False,3465,1. We assume that use Knows the results of each operation.,Answer: <FALSE>
+True,True,True,2560,The system shall display the detailed information about the selected order.,<TRUE>
+True,False,False,3551,It catches the eye that several projects envisage architectural changes to accomodate the desired extensions.,Answer: <FALSE>
+True,True,True,1901,"Pick Up and Decon crews may also initiate the receiving process, entering as much detailed information about the donated items as desired, and generating a donation receipt. ",<TRUE>
+True,False,False,3699,"The properties and functions of the wind turbine(s), being rather simple compared to a wind farm.",<FALSE>
+True,True,True,1781,"NPAC SMS shall process an audit request of an Active-Like Subscription Version(s), by performing the following steps: (Previously A-2) Validate that the audit request is valid (existing FRS functionality), Validate that the Block associated with the TN contained in the Subscription Version(s), exists in the NPAC SMS,  Send queries of TN Range, or TN Range with Activation Timestamp, to non-EDR Local SMSs that are accepting downloads for the given NPA-NXX, Send queries of Block(s) AND TN Range or TN Range with Activation Timestamp, to EDR Local SMSs that are accepting downloads for the given NPA-NXX, Process non-EDR Local SMS responses using same functionality as audits for LSPP and LISP Subscription Versions, Process EDR Local SMS responses for the Block(s) by doing a comparison. If a discrepancy exists, the NPAC SMS data is considered “correct”, and a correction should be sent to the EDR Local SMS.",Answer: <TRUE>
+False,False,True,512,Periodic on-line operational data is essen- tial for the optimisation of the operation.,Answer: <FALSE>
+True,True,True,2280,Public agency maintenance and construction personnel shall be able to use the Clarus system to obtain environmental conditions.,Answer: <TRUE>
+True,False,False,3596,Monitored information on the change of state of operational equipment. [2],<FALSE>
+True,False,False,3247,Honour Tiles - These are special tiles in Mahjong. ,Answer: <FALSE>
+True,True,True,1379,NPAC SMS shall set the subscription version status to cancel upon receiving a cancellation from the new Service Provider on a subscription in conflict that was previously in cancel pending and for which only the old service provider has sent a cancellation acknowledgment.,Answer: <TRUE>
+True,False,False,3785,"OA Software Design Document: OA-SDD-15-03561, Version 1.0 to be released September 1, 2002 APAF System Design Document: APAF-SDD-15-03561, Version 1.0 to be released December 4, 2002 APAF Operations Procedures: APAF-OPD-15-03561, Version 1.0 to be released May 23, 2003",Answer: <FALSE>
+True,True,True,2099,Clicking the Add Item button takes the user through the inventory matrix so that a category can be selected for the new item.,<TRUE>
+True,False,False,5040,"Table 2 shows the general layout of the requirements tables, and explains the purpose or content of each column of the requirements table. ",Answer: <FALSE>
+False,True,False,3480,No results are found message is displayed,Answer: <TRUE>
+False,False,True,1283,RR5-12.1 Conflict Resolution Subscription Version - Inform Both Service Providers of Pending Status,<FALSE>
+True,True,True,966,"NPAC SMS shall provide to NPAC Personnel only, an indicator on the NPAC Administrative Interface, only after completing a query, if an associated Block Create Scheduled Event, that has not been executed, exists in the NPAC SMS. (Previously N-365)",<TRUE>
+True,True,True,2710,The system has to be available 100% of the time. ,Answer: <TRUE>
+True,False,False,4727,The following tables describe each field of the network download files.,Answer: <FALSE>
+False,False,True,2427,An average or casual user should not find any problem using the program to perform at least its main functions.,<FALSE>
+True,True,True,1421,"NPAC SMS shall examine a Service Provider's EDR Indicator, at the time of re-send, to determine the message to re-send, for a disconnect or a Port-To-Original Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block. (Previously SV-518)",Answer: <TRUE>
+True,False,False,3549,"Between the alternatives we find extremes such as performing a second iteration with different points of attention, or looking for alternative solutions for the same research questions as asked earlier in the project.",Answer: <FALSE>
+True,True,True,1064,"NPAC SMS shall provide a bulk data download file, based on the selection criteria, that contains all Blocks in the NPAC SMS, regardless of the value in the Service Provider’s EDR Indicator. (Previously B-660)",Answer: <TRUE>
+False,True,False,3452,Inventory Admin select request that he want to reject.,<TRUE>
+True,False,False,4811,These requirements will be further refined and expanded as the project progresses and will form the basis for the design verification and validation of the system. ,<FALSE>
+True,True,True,343,The CO must respond within 1 minute in both single and multi player modes.,<TRUE>
+True,True,True,1356,"The NPAC SMS shall reinstate the Block default routing, block holder Service Provider Id and the LNP Type to POOL for a subscription version upon a disconnect for a ported TN, or an activate for a Port-To-Original TN, belonging to the 1K Block, once the Block exists in the NPAC SMS, except for a status of Old, with or without a Block Failed SP List. (Previously SV-390)",Answer: <TRUE>
+True,False,False,3595,The cryptographic transformation of data to produce ciphertext. [2] ,<FALSE>
+True,False,False,5070,"It defines how our client, team and audience see the product and its functionality. ",<FALSE>
+True,False,False,4682,The length of time usage logs will be retained.,<FALSE>
+True,True,True,236,Inventory is updated when user receive requested asset.,<TRUE>
+True,True,True,1434,"NPAC SMS shall allow authorized NPAC personnel, SOA to NPAC SMS interface users, or NPAC SMS to Local SMS interface users to submit query requests for Subscription Version data based on a single ported TN only.",Answer: <TRUE>

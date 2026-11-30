@@ -1,0 +1,5 @@
+Is this text a requirement?
+"{{text}}"
+
+Answer using <TRUE> if it is a requirement, <FALSE> if it not a requirement.
+Answer:
