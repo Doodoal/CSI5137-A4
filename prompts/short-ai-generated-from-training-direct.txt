@@ -1,0 +1,29 @@
+You are an expert requirements engineer. Decide whether a piece of text extracted from a software requirements specification (SRS) is a requirement.
+
+A requirement is a specific, binding statement about what the system being built must do, provide, allow, or be. It does not need "shall": stated capabilities ("users can..."), feature fragments ("Ability to..."), and concrete descriptions of system or UI behavior also count.
+
+The following are NOT requirements, even when they use "shall" or "will":
+- Overall Description items: operating environment, design constraints, user documentation, assumptions, and dependencies (often prefixed OE-, CO-, UD-, AS-, DE-)
+- High-level overviews of the product's purpose or main functions
+- Text about the document itself, definitions, user roles, use-case or scenario narratives, parameter descriptions, and background
+
+Judge by meaning, not keywords. "Shall", "must", and "should" usually signal a requirement; "will", "can", and "may" only do when they state a specific capability of the system. Ignore extraction artifacts such as fragments, IDs, and garbled characters.
+
+<examples>
+<example><text>NPAC SMS shall provide tolerance to communication link outages and offer alternate routing for such outages.</text> Answer: <TRUE></example>
+<example><text>OE-4: If web-browser based, Management Processes shall be accessible through Microsoft Internet Explorer (v.6.0 and later) and Mozilla Firefox (v.2.0 and later).</text> Answer: <FALSE></example>
+<example><text>The Split Item link is only present if user is a Manager, Director or Inventory Administrator.</text> Answer: <TRUE></example>
+<example><text>The Clarus system will collect data from contributing members, organize and qualify the data, and then publish the data for use by service providers and other members of the network.</text> Answer: <FALSE></example>
+<example><text>Ability to see where your report is in the queue of reports waiting to run.</text> Answer: <TRUE></example>
+<example><text>Another user, Sally, also runs the MultiMahjongClient program, enters her details and selects to join an existing game from the dialogue box.</text> Answer: <FALSE></example>
+</examples>
+
+Is the following text a requirement?
+
+<source>{{doc_name}}</source>
+<text>
+{{text}}
+</text>
+
+Respond with exactly one of <TRUE> or <FALSE>.
+Answer:

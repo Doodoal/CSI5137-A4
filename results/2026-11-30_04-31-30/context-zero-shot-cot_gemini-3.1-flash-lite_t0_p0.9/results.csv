@@ -1,0 +1,393 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""shall,"" which is the standard imperative keyword used in systems engineering and requirements management (such as IEEE 830 or NASA standards) to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a unique identifier ""[SRS010],"" which is characteristic of a requirement tracking system (SRS stands for Software Requirements Specification).
+3.  **Analyze the content:** The text defines a specific condition (""if at least 3 of the 5 FCRs are active"") and a specific action (""configure the FCP virtual group to use all available synchronized processors"") that the system must perform.
+4.  **Conclusion:** Because it uses mandatory language (""shall""), includes a unique requirement ID, and specifies a functional behavior, it is a requirement.
+
+Answer: <TRUE>"
+True,True,True,541,"The Center shall support the following information about each lane closure: network identifier, lane closure ID, closure description, starting roadway, starting cross street, latitude/longitude of starting location, ending roadway, ending cross street, latitude/longitude of ending location, direction of roadway, link identifier, current status, update type, affected lanes, lane closure source, contact, days closed, start time of day, end time of day, start date of series, end date of series.","Let's think step-by-step.
+
+1.  **Analyze the text:** The text states, ""The Center shall support the following information about each lane closure...""
+2.  **Identify the keyword:** The word ""shall"" is a standard indicator in technical and systems engineering documentation used to denote a mandatory requirement.
+3.  **Determine the intent:** The sentence mandates that the ""Center"" (the system being described) must be capable of supporting a specific list of data fields for lane closures. This is a functional requirement defining the data schema or capabilities of the system.
+
+Answer: <TRUE>"
+False,True,False,1150,"While doing a migration, we shall be able to detect and avoid duplicate documents. ","Let's think step-by-step.
+
+1.  **Analyze the language:** The sentence uses the phrase ""we shall be able to."" In technical documentation and requirements engineering (such as IEEE standards), the word ""shall"" is the standard keyword used to denote a mandatory requirement.
+2.  **Analyze the context:** The sentence describes a specific capability (""detect and avoid duplicate documents"") that the system must possess during a specific process (""migration"").
+3.  **Conclusion:** Because the text uses ""shall"" to define a mandatory functional capability, it functions as a requirement.
+
+Answer: <TRUE>"
+True,True,True,571,"The Center shall support the following status information about each Park and Ride Lot: Network identifier (owner of lot), Park and Ride Lot Identifier, Park and Ride Lot Name, Location (latitude/location), Status, Capacity, Utilization, Entrance, Restrictions, Special Capabilities.","Let's think step-by-step.
+
+1.  **Analyze the language:** The text uses the word ""shall."" In technical and systems engineering documentation (such as IEEE standards or requirements specifications), the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+2.  **Analyze the context:** The sentence defines a specific obligation for ""The Center"" to support a defined set of data fields for ""Park and Ride Lots."" This describes a functional capability that the system is mandated to provide.
+3.  **Conclusion:** Because the text uses ""shall"" to define a mandatory function of the system, it constitutes a requirement.
+
+Answer: <TRUE>"
+True,True,True,761,"A single thermostat shall be placed in an enclosed space (e.g., a room in the house) for which the air temperature is to be controlled.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical writing and requirements engineering (such as IEEE standards), the word ""shall"" is the standard keyword used to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence specifies a mandatory action (""A single thermostat shall be placed"") and defines the condition/location for that action (""in an enclosed space... for which the air temperature is to be controlled"").
+3.  **Conclusion:** Because the text uses ""shall"" to define a mandatory design constraint, it functions as a requirement.
+
+Answer: <TRUE>"
+False,True,False,1075,The data from these interfaces will communicate with the existing system in a “system specific” format. ,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence states, ""The data from these interfaces will communicate with the existing system in a 'system specific' format.""
+2.  **Identify the intent:** The use of the word ""will"" in technical documentation typically denotes a mandatory action or a design constraint that the system must adhere to.
+3.  **Determine the nature of the statement:** It describes how the system is required to function regarding data communication. It establishes a constraint on the format of the data exchange between the interfaces and the existing system.
+4.  **Conclusion:** Because it defines a mandatory behavior or constraint for the system's operation, it functions as a requirement.
+
+Answer: <TRUE>"
+True,True,True,662,"Repackaging will allow pre and post record, file and job operations","Let's think step-by-step.
+
+1.  **Analyze the sentence structure:** The sentence ""Repackaging will allow pre and post record, file and job operations"" uses the auxiliary verb ""will.""
+2.  **Contextual interpretation:** In technical documentation and requirements engineering (such as RFCs or software specifications), the word ""will"" is typically used to denote a mandatory requirement or a statement of fact regarding system behavior.
+3.  **Intent:** The statement describes a functional capability that the system is intended to provide. It defines what the ""repackaging"" feature must be capable of doing.
+4.  **Conclusion:** In the context of a technical specification, this is a statement of functional requirement.
+
+Answer: <TRUE>"
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall,"" which is the standard keyword used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the context:** The text includes a specific identifier ""[SRS259],"" which is typical for a Software Requirement Specification (SRS) tag, indicating that this statement is a tracked requirement within the project's documentation.
+3.  **Analyze the content:** The sentence defines a specific constraint (a limit of 4 Megabytes) on a technical process (DRAM re-alignment) within the system.
+
+Conclusion: The presence of the word ""shall"" and the requirement tag [SRS259] confirms that this is a formal requirement.
+
+Answer: <TRUE>"
+True,True,True,237,FTSS shall [SRS225] provide an API call to allow applications to send a status message to FDIR running on the FCP.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""shall,"" which is the standard modal verb used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a unique identifier ""[SRS225],"" which is characteristic of a formal requirement tracking system (SRS typically stands for Software Requirements Specification).
+3.  **Analyze the content:** The text specifies a functional capability (""provide an API call"") that a specific system (""FTSS"") must implement to support a specific interaction (""send a status message to FDIR"").
+
+Conclusion: The text contains all the hallmarks of a formal technical requirement.
+
+Answer: <TRUE>"
+True,True,True,778,"A DigitalHome system shall be able to activate both light and sound alarms: one sound alarm and one light alarm subsystem, with multiple lights.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the phrase ""shall be able to."" In technical documentation and systems engineering, the word ""shall"" is the standard keyword used to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence specifies a functional capability that the ""DigitalHome system"" must possess (activating both light and sound alarms, with specific components).
+3.  **Conclusion:** Because the text defines a mandatory capability for the system using the imperative ""shall,"" it functions as a requirement.
+
+Answer: <TRUE>"
+False,False,True,1012,Objects in the repository are accessible for computational use/machine accessibility such as data mining or automated document retrieval.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence states, ""Objects in the repository are accessible for computational use/machine accessibility...""
+2.  **Determine the intent:** This sentence describes the current state or the functional capability of the repository. It is a declarative statement of fact regarding how the system operates.
+3.  **Evaluate against ""requirement"" criteria:** A requirement typically uses imperative language (e.g., ""shall,"" ""must,"" ""will"") to define a mandatory condition or a constraint that a system must satisfy. This sentence lacks such language; it describes an existing feature rather than mandating a future action or a performance standard.
+4.  **Conclusion:** Because the text describes a capability rather than imposing a mandatory obligation or constraint, it is not a requirement.
+
+Answer: <FALSE>"
+True,False,False,1528,WIST - Weather Information for Surface Transportation.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The text ""WIST - Weather Information for Surface Transportation"" is a definition or a title. It identifies an acronym and its corresponding full name.
+2.  **Evaluate against the definition of a requirement:** A requirement typically specifies a function, capability, or constraint that a system must perform or adhere to (e.g., ""The system shall..."").
+3.  **Conclusion:** This text provides descriptive information (a label or definition) rather than a mandate for system behavior or performance.
+
+Answer: <FALSE>"
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.","Let's think step-by-step.
+
+1.  **Analyze the language:** The text uses the phrase ""The FCP state **shall**..."" In technical documentation and systems engineering (such as NASA standards), the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+2.  **Analyze the context:** The text includes a parenthetical reference ""(3.3.2.14),"" which is typical of requirement numbering in technical specifications.
+3.  **Determine the intent:** The sentence defines a specific obligation for the ""FCP state"" regarding what it must include. This is a functional requirement defining the scope of data that must be captured or maintained.
+
+Therefore, the text is a requirement.
+
+Answer: <TRUE>"
+True,True,True,380,"The FTPP system shall (3.3.2.27) configure the Radstone processor to halt processing if any of the MPE tests, mentioned in Table 3.3.2.1, FCP IBIT Table, fail.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall,"" which is the standard modal verb used in technical and systems engineering documentation (such as NASA standards) to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence specifies a functional behavior (""configure the Radstone processor to halt processing"") that must occur under specific conditions (""if any of the MPE tests... fail"").
+3.  **Contextualize:** The inclusion of a specific reference number ""(3.3.2.27)"" is characteristic of a formal requirement identifier within a specification document.
+
+Since the text uses ""shall"" to define a mandatory action, it is a requirement.
+
+Answer: <TRUE>"
+True,True,True,964,The Repository System keeps an audit trail of all actions.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""The Repository System keeps an audit trail of all actions.""
+2.  **Determine the nature of the statement:** The sentence describes a functional capability or a mandatory behavior of the system. In technical documentation, a statement that defines what a system ""keeps"" or ""does"" is typically interpreted as a functional requirement (i.e., the system is required to maintain an audit trail).
+3.  **Conclusion:** This is a statement of system functionality that acts as a requirement for the system's design and operation.
+
+Answer: <TRUE>"
+True,True,True,879,Conforms to NLM security policies and requirements to ensure the appropriate level of protection for the AIPs.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence ""Conforms to NLM security policies and requirements to ensure the appropriate level of protection for the AIPs"" is written in the present tense, describing the state or behavior of a system or entity.
+2.  **Identify the intent:** In technical documentation, statements that define what a system *must* do or *must* adhere to are considered requirements. Even though it lacks the explicit word ""shall,"" it describes a mandatory compliance standard that the system must meet.
+3.  **Contextual interpretation:** The phrase ""Conforms to..."" indicates that compliance with NLM security policies is a necessary condition for the system or the AIPs (Archival Information Packages). Therefore, it functions as a requirement for the system's design or operation.
+
+Answer: <TRUE>"
+True,True,True,771,Up to eight humidistats shall be placed in rooms throughout the home.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical writing, engineering specifications, and legal documentation, the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+2.  **Analyze the context:** The sentence specifies a quantity (""Up to eight"") and an action (""shall be placed"") regarding the installation of equipment (""humidistats"") in a specific location (""rooms throughout the home"").
+3.  **Conclusion:** Because the sentence uses mandatory language (""shall"") to define a specific installation instruction, it functions as a requirement.
+
+Answer: <TRUE>"
+True,False,False,1070,This C2C infrastructure implements a repository for traffic data and provides a mechanism to exchange device control information between TMCs.,"Let's think step-by-step.
+
+1.  **Analyze the sentence structure:** The sentence uses the present tense (""implements,"" ""provides"") to describe the current state or functionality of the infrastructure.
+2.  **Identify the intent:** A requirement typically uses mandatory language (e.g., ""shall,"" ""must,"" ""will"") to define what a system *must* do in the future or as a condition of compliance.
+3.  **Evaluate the content:** The sentence is a descriptive statement explaining what the infrastructure currently does or what its purpose is. It is a statement of fact or a functional description rather than a specification of a requirement.
+
+Answer: <FALSE>"
+True,True,True,240,FTSS shall [SRS227] route messages to the proper virtual group(s) and socket.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall,"" which is the standard modal verb used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a unique identifier ""[SRS227],"" which is a common convention for tagging specific requirements within a Software Requirements Specification (SRS) document.
+3.  **Analyze the content:** The sentence defines a specific functional behavior (""route messages to the proper virtual group(s) and socket"") that the system component (""FTSS"") must perform.
+
+Since the text uses ""shall"" to define a mandatory function and includes a requirement tag, it is a requirement.
+
+Answer: <TRUE>"
+False,False,True,122,"Initial BIT constitutes a series of self-tests provided by the manufacturer of the equipment being tested. Note that by configuring the network elements to automatically enter ISYNC on Power Up, there is no opportunity to perform IBIT on the NEs.","Let's think step-by-step:
+
+1.  **Analyze the text:** The text defines what ""Initial BIT"" (IBIT) is and provides a ""Note"" regarding a technical consequence of a specific configuration (configuring network elements to automatically enter ISYNC on Power Up).
+2.  **Identify the intent:** The text describes a technical fact or a consequence of a system design choice. It does not use imperative language (e.g., ""shall,"" ""must,"" ""will"") to mandate a specific action, performance level, or constraint for the system design.
+3.  **Determine the nature:** A requirement typically specifies what a system *must* do. This text is an explanatory note describing a conflict between two system behaviors (IBIT and ISYNC). It serves as an observation or a warning rather than a directive.
+
+Answer: <FALSE>"
+True,True,True,496,"Following a processor recovery, during which time is frozen, the FTSS software shall (3.3.10.17) account for the frozen time and update SEP to its proper value.","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""shall,"" which is the standard modal verb used in technical and systems engineering documentation (such as NASA standards) to denote a mandatory requirement.
+2.  **Analyze the context:** The text includes a specific reference number ""(3.3.10.17),"" which is characteristic of a formal requirement identifier within a specification document.
+3.  **Analyze the content:** The text defines a specific behavior (""account for the frozen time and update SEP to its proper value"") that the system (""FTSS software"") must perform under a specific condition (""Following a processor recovery"").
+
+Since the text uses ""shall"" to mandate a specific action for the software, it is a requirement.
+
+Answer: <TRUE>"
+True,True,True,785,"DigitalHome Planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""shall,"" which is the standard keyword in systems engineering and requirements engineering to denote a mandatory requirement.
+2.  **Analyze the content:** The text describes a specific capability (""provide a user with the capability to..."") that the system must possess.
+3.  **Conclusion:** Because it defines a mandatory function that the ""DigitalHome Planner"" must perform, it is a functional requirement.
+
+Answer: <TRUE>"
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,"Let's think step-by-step:
+
+1.  **Analyze the structure:** The sentence uses the verb ""shall,"" which is the standard keyword used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence specifies a function (""initialize congruent initialized memory locations"") that the system (""FTSS"") must perform.
+3.  **Analyze the identifier:** The inclusion of a unique identifier ""[SRS200]"" is a common practice in requirements management to track and verify specific system requirements.
+4.  **Conclusion:** Because the sentence uses ""shall"" to define a mandatory action for the system and includes a requirement tag, it is a requirement.
+
+Answer: <TRUE>"
+True,True,True,935,Schedules and performs file migrations.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The sentence ""Schedules and performs file migrations"" describes a function or capability of a system or component.
+2.  **Contextualize:** In technical documentation, statements that define what a system must do or is responsible for are typically classified as functional requirements.
+3.  **Determine intent:** The phrasing indicates an action that the system is expected to execute. If this document is a specification for a system, this statement defines a mandatory behavior or task.
+
+Therefore, it is a requirement.
+
+Answer: <TRUE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"Let's think step-by-step.
+
+1.  **Analyze the text:** ""Establishes workflows and business processes for NLM Digital Repository functions.""
+2.  **Identify the grammatical structure:** The sentence uses the third-person singular verb ""Establishes."" In technical documentation, this phrasing is typically used to describe the purpose, function, or scope of a system, project, or role.
+3.  **Determine the intent:** A requirement usually uses imperative language (e.g., ""The system shall..."") or explicit obligation (e.g., ""The system must...""). The provided text describes an action that *is* being performed or a capability that *is* provided, rather than a mandate for what *must* be done.
+4.  **Conclusion:** This is a descriptive statement of function or scope, not a requirement.
+
+Answer: <FALSE>"
+True,False,False,1363,"This document provides a high-level statement of the Library’s requirements, as known in December 2006. ","Let's think step-by-step.
+
+1.  **Analyze the sentence:** ""This document provides a high-level statement of the Library’s requirements, as known in December 2006.""
+2.  **Identify the function of the sentence:** The sentence is a descriptive statement *about* the document. It informs the reader about the nature and purpose of the document (i.e., that it contains requirements).
+3.  **Determine if it is a requirement:** A requirement is a statement that specifies a function, capability, or constraint that a system must satisfy (e.g., ""The system shall...""). This sentence does not mandate any action, behavior, or constraint for the system being described; it merely identifies the document as a container for requirements.
+
+Answer: <FALSE>"
+True,True,True,438,"The FDIR shall (3.3.5.14) reset and retry the failed entity, such as an FCP or an NE, to perform this discrimination.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the auxiliary verb ""shall."" In technical and systems engineering documentation (such as NASA standards), the word ""shall"" is the standard keyword used to denote a mandatory requirement.
+2.  **Analyze the context:** The text includes a specific reference identifier ""(3.3.5.14),"" which is characteristic of a formal requirement specification within a technical document.
+3.  **Analyze the content:** The sentence defines a specific action (""reset and retry the failed entity"") that the system (the FDIR) is obligated to perform under certain conditions.
+
+Conclusion: The use of ""shall"" and the formal structure confirm that this is a requirement.
+
+Answer: <TRUE>"
+True,True,True,104,One task is allowed to receive messages from this queue. ,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""One task is allowed to receive messages from this queue.""
+2.  **Identify the intent:** The sentence defines a constraint or a rule regarding the operation of a system component (a queue).
+3.  **Determine if it is a requirement:** In technical documentation, a statement that specifies a constraint, a limitation, or a mandatory behavior for a system is considered a requirement. It dictates how the system must be designed or how it must behave (i.e., it restricts access to the queue to exactly one task).
+4.  **Conclusion:** This is a functional or design requirement.
+
+Answer: <TRUE>"
+False,True,False,1074,"In order to create the C2C infrastructure, interfaces to the existing systems will be created. ","Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""In order to create the C2C infrastructure, interfaces to the existing systems will be created.""
+2.  **Identify the intent:** The sentence describes a necessary action (""interfaces... will be created"") that must occur to achieve a specific goal (""create the C2C infrastructure"").
+3.  **Evaluate against the definition of a requirement:** A requirement specifies a capability, condition, or function that a system must possess or perform. By stating that interfaces ""will be created,"" the document establishes a mandatory task for the project implementation.
+4.  **Conclusion:** This is a statement of intent that dictates a necessary development action, which functions as a requirement.
+
+Answer: <TRUE>"
+True,False,False,1384,"This level may be sub-divided into location level access when materials are only available via specific work stations or areas, such as the NLM Reading Room due to subscription or purchase requirements and licenses.","Let's think step-by-step.
+
+1.  **Analyze the sentence structure:** The sentence describes a classification or a state of being (""This level may be sub-divided...""). It explains how a system of access is organized or categorized.
+2.  **Identify the intent:** The text is descriptive rather than prescriptive. It explains a possibility or a methodology for organizing access levels (""may be sub-divided"") rather than mandating that a specific action must be taken by the reader or the system implementer.
+3.  **Evaluate for ""requirement"" criteria:** A requirement typically uses imperative language (e.g., ""must,"" ""shall,"" ""is required to""). The use of ""may"" indicates an option or a descriptive observation of how the system functions, not a mandatory obligation.
+
+Therefore, the text is descriptive, not a requirement.
+
+Answer: <FALSE>"
+False,False,True,201,"Memory alignment occurs when a channel has been out of synchrony for some amount of time and then re-synchronizes with the other channels. The amount of time the channel is out of synchrony depends on the recovery mechanism. It could take as much as 4.5 minutes for the channel to be recovered and re-aligned (1.5 minutes per attempt for 3 attempts). The channel that is being brought back into synchrony is the ""target"" channel.","Let's think step-by-step:
+
+1.  **Analyze the content:** The text describes a technical process (""Memory alignment"") and explains how it functions, how long it takes, and defines a term (""target"" channel).
+2.  **Identify the tone and purpose:** The text is descriptive and explanatory. It provides background information or a definition of a system behavior.
+3.  **Check for requirement indicators:** Requirements typically use imperative language (e.g., ""shall,"" ""must,"" ""will"") to define a mandatory capability, constraint, or performance standard. This text does not contain any such language; it describes a factual observation or a system characteristic rather than a mandate for design or performance.
+4.  **Conclusion:** The text is informational/descriptive, not a requirement.
+
+Answer: <FALSE>"
+True,True,True,775,"A DigitalHome system shall use wireless signals to communicate, through the master control unit, with the humidistats.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical documentation and systems engineering, the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+2.  **Analyze the content:** The sentence specifies a mandatory design constraint: the DigitalHome system must use wireless signals to communicate with humidistats via the master control unit.
+3.  **Conclusion:** Because the statement defines a mandatory function of the system using ""shall,"" it constitutes a requirement.
+
+Answer: <TRUE>"
+True,False,False,1403,It is therefore important that a suitable set of security controls and procedures is achieved. ,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the phrase ""It is therefore important that...""
+2.  **Evaluate the intent:** In technical and regulatory documentation, a ""requirement"" is typically expressed using mandatory language such as ""shall,"" ""must,"" or ""is required to.""
+3.  **Assess the phrasing:** The phrase ""it is important that"" expresses a recommendation, a goal, or a statement of significance, but it does not impose a binding obligation or a specific action that must be performed to achieve compliance. It describes a desired state rather than a mandatory instruction.
+4.  **Conclusion:** Because the language is advisory rather than imperative, it does not meet the standard definition of a requirement.
+
+Answer: <FALSE>"
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,"Let's think step-by-step:
+
+1.  **Analyze the sentence:** ""Redundancy Management picks up where it left off in these attempts.""
+2.  **Analyze the structure:** This sentence describes a process or a sequence of events. It uses descriptive, narrative language (""picks up where it left off"") rather than prescriptive language (e.g., ""shall,"" ""must,"" ""will,"" or ""is required to"").
+3.  **Determine the intent:** A requirement must define a specific capability, constraint, or performance standard that a system must meet. This sentence is a statement of fact or a description of system behavior/history, not a mandate for design or performance.
+4.  **Conclusion:** The sentence does not impose a requirement on the system.
+
+Answer: <FALSE>"
+True,True,True,705,The subject header must consist of a character string containing ‘ERS – ‘ prefixed to the contents of the GBRRN attribute of the Electronic Logbook data being transmitted. The GBRRN attribute is defined in the UK XML/XSD. ,"Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""must,"" which is standard terminology in technical specifications and regulatory documents to denote a mandatory requirement.
+2.  **Analyze the context:** The text specifies a precise format for a ""subject header"" in a data transmission process (""must consist of a character string containing..."").
+3.  **Conclusion:** Because the text dictates a mandatory action that must be followed for the transmission to be compliant with the defined standard, it constitutes a requirement.
+
+Answer: <TRUE>"
+True,True,True,212,"In all error cases, Support Services shall [SRS222] attempt to choose an error-free FCC-MPCC path, switching back and forth between channels if necessary.","Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall,"" which is the standard modal verb used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a specific identifier ""[SRS222],"" which is characteristic of a requirement tracking tag used in formal specifications (SRS stands for Software Requirements Specification).
+3.  **Analyze the content:** The text defines a specific behavior (""attempt to choose an error-free FCC-MPCC path"") that the system (""Support Services"") must perform under defined conditions (""In all error cases"").
+
+Conclusion: The presence of ""shall"" and the unique requirement identifier confirm that this is a formal requirement.
+
+Answer: <TRUE>"
+True,True,True,863,Is able to recognize required descriptive elements.,"Let's think step-by-step:
+
+1.  **Analyze the context:** The text ""Is able to recognize required descriptive elements"" describes a capability or a functional competency.
+2.  **Analyze the phrasing:** In technical documentation, requirements are typically phrased as ""The system shall..."" or ""The system must..."". The phrase ""Is able to"" describes an existing ability or a performance specification rather than a mandatory instruction or a constraint on the system's behavior.
+3.  **Determine the nature:** While it describes a necessary function, it is phrased as a statement of fact or a capability description rather than a formal requirement statement. However, in the context of technical specifications, functional capabilities are often treated as requirements for the system to be considered compliant.
+4.  **Conclusion:** Because it defines a necessary function that the system must perform to meet its design goals, it is classified as a requirement.
+
+Answer: <TRUE>"
+False,False,True,53,"This means that the time from the 50 Hz timer interrupt to the start of the first task in the 50 Hz rate group will be less than or equal to 1 millisecond, assuming 27 packets of data need to be delivered.","Let's think step-by-step.
+
+1.  **Analyze the sentence structure:** The sentence states, ""This means that the time... will be less than or equal to 1 millisecond...""
+2.  **Identify the context:** The phrase ""This means that"" indicates that the sentence is an explanation, interpretation, or consequence of a previously stated requirement or design specification. It is describing a performance characteristic or a result of a system behavior rather than defining a mandatory constraint itself.
+3.  **Evaluate the intent:** A requirement typically uses imperative language (e.g., ""shall,"" ""must,"" ""will"") to define a capability or constraint that the system *must* meet. While this sentence uses the word ""will,"" it is framed as an explanatory deduction (""This means that..."") based on an assumption (""assuming 27 packets..."").
+4.  **Conclusion:** Because the sentence is an explanatory statement derived from an assumption rather than a standalone definition of a system requirement, it is not a requirement itself.
+
+Answer: <FALSE>"
+True,True,True,1054,"Once ingested, metadata should be stored in a single common format. This format should be one that ensures against data loss, and allows a variety of access/distribution options, such as all the schemes mentioned above.","Let's think step-by-step.
+
+1.  **Analyze the language:** The text uses the word ""should."" In technical documentation and requirements engineering, ""should"" is typically used to denote a recommendation or a requirement that is expected to be followed, though it is sometimes distinguished from the mandatory ""shall.""
+2.  **Analyze the context:** The text describes a specific action (""metadata should be stored"") and defines the criteria for that action (""in a single common format,"" ""ensures against data loss,"" ""allows a variety of access/distribution options"").
+3.  **Determine the intent:** The document is setting a standard for how metadata must be handled after ingestion. By defining the necessary characteristics of the storage format, the text establishes a functional requirement for the system's architecture.
+
+Therefore, the text functions as a requirement.
+
+Answer: <TRUE>"
+True,True,True,837,Accommodates a resubmitted SIP in case of errors resulting from the SIP submission.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence ""Accommodates a resubmitted SIP in case of errors resulting from the SIP submission"" describes a function or capability of a system.
+2.  **Identify the intent:** In technical documentation, statements that describe what a system ""accommodates,"" ""supports,"" or ""provides"" are typically functional requirements. They define a necessary behavior or feature that the system must possess to handle specific scenarios (in this case, error handling during SIP submission).
+3.  **Determine the classification:** Because this statement defines a mandatory capability for the system to function correctly under the specified conditions, it functions as a requirement.
+
+Answer: <TRUE>"
+True,True,True,460,A transmit packet queue and a receive packet queue shall (3.3.6.7) be maintained for each task or Communication ID (CID).,"Let's think step-by-step:
+
+1.  **Analyze the language:** The sentence uses the word ""shall."" In technical documentation and systems engineering (such as NASA standards), the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a parenthetical reference ""(3.3.6.7),"" which is typical for requirement identification numbers in technical specifications.
+3.  **Contextual interpretation:** The sentence defines a specific functional obligation (""a transmit packet queue and a receive packet queue shall... be maintained"") for a specific scope (""each task or Communication ID""). This is a clear statement of a system requirement.
+
+Answer: <TRUE>"
+True,False,False,1311,"Scoreboard – That part of the network element that acts as the message scheduler. Among other things, the scoreboards in the redundant NEs, acting as a group, collectively decide when messages are ready to be sent.","Let's think step-by-step.
+
+1.  **Analyze the text:** The provided text defines a term (""Scoreboard"") and describes its function within a network element.
+2.  **Evaluate the language:** The text uses descriptive, declarative language (""That part of the network element that acts as..."", ""the scoreboards... collectively decide...""). It does not use mandatory language typically associated with requirements, such as ""shall,"" ""must,"" or ""will.""
+3.  **Determine the purpose:** The text is a definition or a glossary entry explaining what a component is and how it functions, rather than a statement of a specific performance, design, or functional constraint that a system must satisfy.
+
+Therefore, the text is a definition, not a requirement.
+
+Answer: <FALSE>"
+True,True,True,350,"The flight NE shall (3.2.3.1.3.4.1) be designed to be capable of complying with all the performance requirements specified herein after being subjected to a total of six impact shocks, consisting of six shocks (one in each opposite direction) along each of three orthogonal axes.","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the phrase ""The flight NE **shall**... be designed to be capable of complying...""
+2.  **Identify the keyword:** In technical and systems engineering documentation (such as NASA standards), the word ""shall"" is the standard imperative used to denote a mandatory requirement.
+3.  **Evaluate the context:** The text specifies a performance standard (complying with requirements) following a specific test condition (six impact shocks). This defines a constraint and a verification condition for the system.
+4.  **Conclusion:** Because the text uses ""shall"" to mandate a design capability, it is a requirement.
+
+Answer: <TRUE>"
+True,True,True,359,"For acceptance testing, the flight NE shall (3.2.3.1.3.12.1.3) meet the following temperature requirement while operating, 32 F to 132 F (0 C to 55.6 C) at the card edge.","Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the phrase ""the flight NE shall... meet the following temperature requirement.""
+2.  **Identify the keyword:** The word ""shall"" is the standard imperative used in technical and systems engineering documentation to denote a mandatory requirement.
+3.  **Contextualize:** The text explicitly labels the condition as a ""temperature requirement"" and specifies the scope (""for acceptance testing"") and the performance criteria (""32 F to 132 F at the card edge"").
+4.  **Conclusion:** Because the text uses mandatory language (""shall"") to define a specific performance constraint for a system component, it constitutes a requirement.
+
+Answer: <TRUE>"
+True,True,True,987,Develops new AIP designs in response to migration goals.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence ""Develops new AIP designs in response to migration goals"" is written in the third-person singular present tense.
+2.  **Analyze the context:** In technical documentation, statements describing what a system, process, or role ""develops,"" ""provides,"" or ""performs"" are typically functional descriptions of responsibilities or capabilities.
+3.  **Determine the intent:** A requirement specifies a condition that must be met or a function that must be performed. By stating that the subject ""develops"" these designs, the document is establishing a mandatory function or task that the system/process is expected to fulfill.
+4.  **Conclusion:** This is a functional requirement defining an expected output or behavior.
+
+Answer: <TRUE>"
+True,True,True,913,Ensures data integrity for version upgrades and format migration.,"Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence ""Ensures data integrity for version upgrades and format migration"" is written in the third-person present tense, describing a function or capability of a system.
+2.  **Identify the context:** In technical documentation, statements that describe what a system ""ensures,"" ""provides,"" or ""performs"" are typically functional requirements. They define a mandatory behavior or outcome that the system must achieve.
+3.  **Determine the intent:** The statement establishes a necessary condition for version upgrades and format migrations. If the system did not ensure data integrity during these processes, it would fail to meet this specified objective.
+4.  **Conclusion:** Because it defines a mandatory functional capability of the system, it is classified as a requirement.
+
+Answer: <TRUE>"
+True,True,True,226,The largest single block of data transmitted on the VME Bus by the FTSS shall [SRS223] transmit in no longer than 100 microseconds.,"Let's think step-by-step:
+
+1.  **Analyze the language:** The text uses the word ""shall,"" which is the standard modal verb used in systems engineering and technical documentation to denote a mandatory requirement.
+2.  **Analyze the structure:** The text includes a specific identifier ""[SRS223],"" which is characteristic of a requirement tracking system (SRS typically stands for Software Requirements Specification).
+3.  **Analyze the content:** The text defines a specific performance constraint (""no longer than 100 microseconds"") for a specific system component (""FTSS"") regarding a specific action (""transmit... on the VME Bus"").
+4.  **Conclusion:** Because it uses mandatory language (""shall"") to define a performance constraint and includes a unique requirement identifier, it is a requirement.
+
+Answer: <TRUE>"
+True,False,False,1518,OMB - Office of Management and Budget.,"Let's think step-by-step:
+
+1.  **Analyze the text:** The text ""OMB - Office of Management and Budget"" is a definition or an expansion of an acronym.
+2.  **Analyze the context:** A requirement typically mandates an action, a constraint, or a specific behavior (e.g., ""The system shall..."", ""The user must..."").
+3.  **Evaluate:** The provided text is purely informational/descriptive and does not impose any obligation, constraint, or functional requirement on a system or process.
+
+Answer: <FALSE>"
+True,False,False,1332,Editorial changes to TEI recommendations in Policies Section 6.2.,"Let's think step-by-step:
+
+1.  **Analyze the text:** ""Editorial changes to TEI recommendations in Policies Section 6.2.""
+2.  **Analyze the nature of the text:** This sentence describes an action that has been taken (or is being noted) regarding a document. It is a statement of fact or a status update.
+3.  **Determine if it is a requirement:** A requirement typically uses imperative language (e.g., ""shall,"" ""must,"" ""should"") or defines a mandatory condition for a system or process. This sentence lacks any such language; it is a descriptive note about an editorial update.
+
+Answer: <FALSE>"
+True,True,True,899,"Has capability to generate database update confirmation, statistical and error reports to Ingest.","Let's think step-by-step:
+
+1.  **Analyze the sentence structure:** The sentence ""Has capability to generate database update confirmation, statistical and error reports to Ingest"" describes a functional capability of a system.
+2.  **Identify the context:** In technical documentation (like `nlm.doc`), statements describing what a system ""has the capability to"" do are typically used to define functional requirements—specifying what the system must be able to perform.
+3.  **Determine the intent:** The use of ""Has capability to"" is a standard way of phrasing a system requirement, indicating that the system must possess this specific functionality.
+
+Answer: <TRUE>"

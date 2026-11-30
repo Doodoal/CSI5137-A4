@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.",Answer: <TRUE>
+True,True,True,541,"The Center shall support the following information about each lane closure: network identifier, lane closure ID, closure description, starting roadway, starting cross street, latitude/longitude of starting location, ending roadway, ending cross street, latitude/longitude of ending location, direction of roadway, link identifier, current status, update type, affected lanes, lane closure source, contact, days closed, start time of day, end time of day, start date of series, end date of series.",Answer: <TRUE>
+False,True,False,1150,"While doing a migration, we shall be able to detect and avoid duplicate documents. ",Answer: <TRUE>
+True,True,True,571,"The Center shall support the following status information about each Park and Ride Lot: Network identifier (owner of lot), Park and Ride Lot Identifier, Park and Ride Lot Name, Location (latitude/location), Status, Capacity, Utilization, Entrance, Restrictions, Special Capabilities.",Answer: <TRUE>
+True,True,True,761,"A single thermostat shall be placed in an enclosed space (e.g., a room in the house) for which the air temperature is to be controlled.",Answer: <TRUE>
+False,True,False,1075,The data from these interfaces will communicate with the existing system in a “system specific” format. ,Answer: <TRUE>
+True,True,True,662,"Repackaging will allow pre and post record, file and job operations",Answer: <TRUE>
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.",Answer: <TRUE>
+True,True,True,237,FTSS shall [SRS225] provide an API call to allow applications to send a status message to FDIR running on the FCP.,Answer: <TRUE>
+True,True,True,778,"A DigitalHome system shall be able to activate both light and sound alarms: one sound alarm and one light alarm subsystem, with multiple lights.",Answer: <TRUE>
+True,True,True,1012,Objects in the repository are accessible for computational use/machine accessibility such as data mining or automated document retrieval.,Answer: <TRUE>
+True,False,False,1528,WIST - Weather Information for Surface Transportation.,Answer: <FALSE>
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.",Answer: <TRUE>
+True,True,True,380,"The FTPP system shall (3.3.2.27) configure the Radstone processor to halt processing if any of the MPE tests, mentioned in Table 3.3.2.1, FCP IBIT Table, fail.",Answer: <TRUE>
+True,True,True,964,The Repository System keeps an audit trail of all actions.,Answer: <TRUE>
+True,True,True,879,Conforms to NLM security policies and requirements to ensure the appropriate level of protection for the AIPs.,Answer: <TRUE>
+True,True,True,771,Up to eight humidistats shall be placed in rooms throughout the home.,Answer: <TRUE>
+False,True,False,1070,This C2C infrastructure implements a repository for traffic data and provides a mechanism to exchange device control information between TMCs.,Answer: <TRUE>
+True,True,True,240,FTSS shall [SRS227] route messages to the proper virtual group(s) and socket.,<TRUE>
+False,False,True,122,"Initial BIT constitutes a series of self-tests provided by the manufacturer of the equipment being tested. Note that by configuring the network elements to automatically enter ISYNC on Power Up, there is no opportunity to perform IBIT on the NEs.",Answer: <FALSE>
+True,True,True,496,"Following a processor recovery, during which time is frozen, the FTSS software shall (3.3.10.17) account for the frozen time and update SEP to its proper value.",Answer: <TRUE>
+True,True,True,785,"DigitalHome Planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.",Answer: <TRUE>
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,Answer: <TRUE>
+True,True,True,935,Schedules and performs file migrations.,Answer: <TRUE>
+True,True,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,Answer: <TRUE>
+True,False,False,1363,"This document provides a high-level statement of the Library’s requirements, as known in December 2006. ",Answer: <FALSE>
+True,True,True,438,"The FDIR shall (3.3.5.14) reset and retry the failed entity, such as an FCP or an NE, to perform this discrimination.",Answer: <TRUE>
+True,True,True,104,One task is allowed to receive messages from this queue. ,Answer: <TRUE>
+False,True,False,1074,"In order to create the C2C infrastructure, interfaces to the existing systems will be created. ",Answer: <TRUE>
+True,False,False,1384,"This level may be sub-divided into location level access when materials are only available via specific work stations or areas, such as the NLM Reading Room due to subscription or purchase requirements and licenses.",Answer: <FALSE>
+False,False,True,201,"Memory alignment occurs when a channel has been out of synchrony for some amount of time and then re-synchronizes with the other channels. The amount of time the channel is out of synchrony depends on the recovery mechanism. It could take as much as 4.5 minutes for the channel to be recovered and re-aligned (1.5 minutes per attempt for 3 attempts). The channel that is being brought back into synchrony is the ""target"" channel.",Answer: <FALSE>
+True,True,True,775,"A DigitalHome system shall use wireless signals to communicate, through the master control unit, with the humidistats.",Answer: <TRUE>
+True,False,False,1403,It is therefore important that a suitable set of security controls and procedures is achieved. ,Answer: <FALSE>
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,Answer: <FALSE>
+True,True,True,705,The subject header must consist of a character string containing ‘ERS – ‘ prefixed to the contents of the GBRRN attribute of the Electronic Logbook data being transmitted. The GBRRN attribute is defined in the UK XML/XSD. ,Answer: <TRUE>
+True,True,True,212,"In all error cases, Support Services shall [SRS222] attempt to choose an error-free FCC-MPCC path, switching back and forth between channels if necessary.",Answer: <TRUE>
+True,True,True,863,Is able to recognize required descriptive elements.,Answer: <TRUE>
+True,True,True,53,"This means that the time from the 50 Hz timer interrupt to the start of the first task in the 50 Hz rate group will be less than or equal to 1 millisecond, assuming 27 packets of data need to be delivered.",Answer: <TRUE>
+True,True,True,1054,"Once ingested, metadata should be stored in a single common format. This format should be one that ensures against data loss, and allows a variety of access/distribution options, such as all the schemes mentioned above.",Answer: <TRUE>
+True,True,True,837,Accommodates a resubmitted SIP in case of errors resulting from the SIP submission.,Answer: <TRUE>
+True,True,True,460,A transmit packet queue and a receive packet queue shall (3.3.6.7) be maintained for each task or Communication ID (CID).,Answer: <TRUE>
+True,False,False,1311,"Scoreboard – That part of the network element that acts as the message scheduler. Among other things, the scoreboards in the redundant NEs, acting as a group, collectively decide when messages are ready to be sent.",Answer: <FALSE>
+True,True,True,350,"The flight NE shall (3.2.3.1.3.4.1) be designed to be capable of complying with all the performance requirements specified herein after being subjected to a total of six impact shocks, consisting of six shocks (one in each opposite direction) along each of three orthogonal axes.",Answer: <TRUE>
+True,True,True,359,"For acceptance testing, the flight NE shall (3.2.3.1.3.12.1.3) meet the following temperature requirement while operating, 32 F to 132 F (0 C to 55.6 C) at the card edge.",Answer: <TRUE>
+True,True,True,987,Develops new AIP designs in response to migration goals.,Answer: <TRUE>
+True,True,True,913,Ensures data integrity for version upgrades and format migration.,<TRUE>
+True,True,True,226,The largest single block of data transmitted on the VME Bus by the FTSS shall [SRS223] transmit in no longer than 100 microseconds.,Answer: <TRUE>
+True,False,False,1518,OMB - Office of Management and Budget.,Answer: <FALSE>
+True,False,False,1332,Editorial changes to TEI recommendations in Policies Section 6.2.,Answer: <FALSE>
+True,True,True,899,"Has capability to generate database update confirmation, statistical and error reports to Ingest.",Answer: <TRUE>

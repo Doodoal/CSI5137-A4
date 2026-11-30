@@ -1,0 +1,7 @@
+Name: ai-generated-from-training-cot_gemini-3.1-flash-lite_t0_p0.9
+Prompt: ../prompts\ai-generated-from-training-cot.txt
+Model: gemini/gemini-3.1-flash-lite
+Temperature: 0
+Top-p: 0.9
+Evaluated: 50
+Skipped rows: []

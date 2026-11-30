@@ -2,10 +2,10 @@ from experiment import Experiment, ExperimentGrid
 from utils import load_dataset
 import os
 
-TRAIN_DF_PATH = "../data/PURE_train.csv"
+TRAIN_DF_PATH = "../data/PURE_test.csv"
 MODEL_NAME = "gemini/gemini-3.5-flash-lite"
 
-NUM_TESTS = 50
+NUM_TESTS = 10
 
 df = load_dataset(TRAIN_DF_PATH)
 

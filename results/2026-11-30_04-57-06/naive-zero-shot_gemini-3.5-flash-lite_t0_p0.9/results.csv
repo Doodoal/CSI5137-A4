@@ -1,0 +1,17 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.",<TRUE>
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,<TRUE>
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.",<TRUE>
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,<TRUE>
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,<TRUE>
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,<TRUE>
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.",<TRUE>
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,<TRUE>
+False,True,False,1157,It will also be possible to compare a user-defined set of metadata values.,"To determine if the text is a requirement, let's analyze its phrasing. 
+
+The phrase ""It will also be possible to..."" describes a capability or a feature that the system will support. In software engineering and requirements engineering, statements expressing capabilities that the system must provide are often classified as functional requirements (frequently phrased as ""The system shall allow..."" or equivalent future-tense capability statements). 
+
+Therefore, it functions as a system requirement specifying a needed feature.
+
+<TRUE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.",<FALSE>

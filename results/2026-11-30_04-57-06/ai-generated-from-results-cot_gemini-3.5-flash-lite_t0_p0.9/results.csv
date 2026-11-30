@@ -1,0 +1,91 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.","Step 1: Analyze the text for obligation or capability words. The text uses the explicit obligation word ""shall"".
+Step 2: Determine what the subject of the statement is. The subject is ""The DigitalHome System"", which is the system being specified.
+Step 3: Evaluate the action/behavior described. It specifies that the system must allow specific external devices (web-ready computer, cell phone, PDA) to control various home systems (temperature, humidity, lights, security, small appliances).
+Step 4: Check against exclusion criteria. It is not a role description, operating environment constraint (it doesn't say ""If web-browser based...""), third-party behavior, goal/benefit, or header. It is a direct statement of system capability and behavior.
+Step 5: Conclude that the text mandates a mandatory capability of the system.
+
+<TRUE>"
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,"- The text explicitly states that the system component (""The CT"") ""shall... also contain time-outs and vote masks.""
+- The use of the obligation word ""shall"" directly commits the system design to incorporating these specific elements.
+- This represents a mandatory structural and functional requirement for the system.
+
+<TRUE>"
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.","Step 1: Analyze the text.
+The text states: ""System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.""
+
+Step 2: Check for obligation words.
+The text uses the mandatory obligation word ""shall"".
+
+Step 3: Check what the statement commits the system to doing.
+It defines a specific behavior/action that the system component (""System Initialization"") must perform (calling an application initialization function) to provide specific capabilities. 
+
+Step 4: Evaluate against exclusion criteria.
+- It is not a user/role description.
+- It is not an operating environment description.
+- It is not a conditional statement based on an undecided design choice.
+- It is not a scope statement, benefit, goal, or narrative walkthrough.
+- It is a binding architectural or behavioral specification for the system.
+
+Conclusion: The text specifies a behavior and obligation of the system.
+
+<TRUE>"
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,"Step 1: Analyze the text.
+The text states: ""Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.""
+
+Step 2: Compare against definitions and guidelines.
+- The phrase ""Allows [users] to..."" describes a capability that users are able to do through the system (phrased as a present-tense capability or user capability provided by the system). 
+- It specifies a behavior/capability that the system being specified must provide (a user interface allowing NLM staff to display and perform QC assurance).
+- It is not merely a background statement, role definition, assumption, or out-of-scope statement; it defines a functional capability of the system.
+
+Step 3: Conclusion.
+The text specifies a capability the system must provide.
+
+<TRUE>"
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,"- The text specifies a mandatory constraint (""shall"") on the system's telemetry data transmission, tying it to a specific budget of 5000 bits per second ([SRS250]).
+- It places a clear technical limitation on how data must fit within allocated resources, which is a testable and verifiable system constraint.
+- Therefore, it meets the definition of a requirement.
+
+<TRUE>"
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,"Step 1: Analyze the text for obligation words, system behavior, or constraints. 
+The text states: ""FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.""
+
+Step 2: Check for obligation/modal keywords. 
+The text contains the word ""shall"", which is a definitive obligation marker used to specify a mandatory behavior of the system (FTSS).
+
+Step 3: Evaluate against the definition and guidelines. 
+- It specifies a mandatory behavior/notification capability that the system (FTSS) must provide.
+- It is verifiable.
+- It is not a description of users, roles, third parties, conditional design choices, or background information.
+
+Conclusion: The statement is a clear requirement specifying a system behavior.
+
+<TRUE>"
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.","Step 1: Analyze the text for obligation words, behavioral constraints, or system capabilities. The text uses the mandatory obligation word ""shall"" (""the Center shall be able to support..."").
+Step 2: Check if it specifies a behavior, structure, or data requirement for the system being built/specified. It mandates that the system (the Center) must support a specific device control command containing a defined list of data parameters (Network identifier, Reversible Lane Identifier, Username, Password, Plan, Duration).
+Step 3: Check against exclusion criteria. It is not an assumption, rationale, header, user description, or unconditioned/undecided design choice. It is a direct, verifiable system requirement.
+
+<TRUE>"
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,"- The text states an explicit obligation using the mandatory term ""shall"" (""The conduction-cooled boards’ mechanical core shall... be designed in accordance with..."").
+- It specifies a design constraint and standard for a specific component (the mechanical core of conduction-cooled boards) of the system being built.
+- This commits the system design to a verifiable standard, which qualifies it as a requirement according to the provided definition and guidelines.
+
+<TRUE>"
+False,True,False,1157,It will also be possible to compare a user-defined set of metadata values.,"The text states that ""It will also be possible to compare a user-defined set of metadata values."" 
+- The phrase ""It will be possible to"" describes a capability that the system will provide to the user, equivalent to ""users will be able to compare..."".
+- This commits the system to supporting this functionality and is a verifiable feature of the software.
+- Therefore, it meets the criteria for being a requirement.
+
+<TRUE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.","Step 1: Analyze the text.
+The text states: ""Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.""
+
+Step 2: Evaluate the nature of the statement.
+- This statement describes the nature or definition of ""Organizational requirements"" (i.e., what they deal with).
+- It provides background, context, or defines a category of information, rather than committing the system being specified (or the organization operating it) to a specific capability, behavior, structure, or constraint.
+- According to the guidelines, ""Definitions, glossary entries, or acronym expansions"" and ""Background, context, or descriptions of the current state of things"" are NOT requirements.
+
+Step 3: Conclusion.
+The text is informative and descriptive about a concept/category rather than prescribing a system requirement.
+
+<FALSE>"

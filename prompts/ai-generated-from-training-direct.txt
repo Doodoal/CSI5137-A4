@@ -1,0 +1,146 @@
+You are an expert requirements engineer. Your task is to decide whether a piece of text extracted from a software requirements specification (SRS) is a requirement.
+
+<definition>
+A requirement is a specific statement of what the system being built must do, provide, allow, or be, or a binding rule or obligation about its use or operation. It does not need to contain "shall": a requirement can be written as
+- An obligation: "shall", "must", "should", "is required to", "needs to", "is responsible for"
+- A capability: "the system provides / supports / allows / denies...", "users can / may / will be able to..."
+- A feature fragment or item in a requirements list: "Ability to see where your report is in the queue", "Show emoticons in incoming and outgoing messages."
+- A concrete description of system or UI behavior, layout, or data: "Clicking the category name takes the user to the View/Update Item screen", "The Split Item link is only present if user is a Manager", "Departments are listed in alphabetical order"
+- A list of data or outputs the system must produce, show, or store
+- A rule about access, timing, or notification: "Students will be notified at least 24 hours in advance of scheduled maintenance"
+
+A statement is still a requirement if the feature it describes is optional.
+</definition>
+
+<not_requirements>
+The following are NOT requirements, even when they contain "shall", "will", or "can":
+- Items from the Overall Description part of an SRS: operating environment (OE-), design and implementation constraints (CO-), user documentation (UD-), assumptions (AS-), and dependencies (DE-), including any text with these ID prefixes
+- High-level overviews of the product: its purpose, goals, perspective, or a summary of its main functions (e.g., "The system will collect data, organize it, and then publish it", "This architecture will allow up to 4 players to play over a network")
+- Text about the document itself: purpose, scope, intended audience, conventions, section summaries, references, revision notes, or how requirements are written or prioritized
+- Definitions, glossary entries, and acronym expansions
+- Descriptions of users, user classes, roles, or stakeholders
+- Use-case and scenario narratives: step-by-step stories with named people, walkthroughs of message flows between systems, or statements like "The use case describes..."
+- Descriptions of configurable or tunable parameters (e.g., "The amount of time the system will wait before...")
+- Background about the domain, existing systems, third-party products, vendors, or technologies
+- Assumptions, predictions, benefits, risks, and rationale
+- Headings, titles, captions, and table of contents entries
+</not_requirements>
+
+<guidelines>
+- Judge by meaning, not keywords. The question is: is this a specific, binding statement about the system to be built, or is it describing, summarizing, defining, or explaining?
+- "shall", "must", and "should" statements are almost always requirements; the main exception is the Overall Description items listed above.
+- "will", "can", and "may" are split roughly half and half. They indicate a requirement when they state a specific capability or behavior of the system, and not when they summarize the product, describe people or the domain, predict, or narrate a scenario.
+- Short fragments with no verb can be requirements when they name a specific system feature (e.g., "Ability to report per library and per system.").
+- If the text contains at least one requirement, classify it as a requirement.
+- The text was extracted automatically and may be a fragment, start mid-sentence, or contain IDs, field codes (e.g., "REF _Ref377264767 \h"), garbled characters (e.g., "ï‚·"), or grammar errors. Ignore these artifacts and judge the content.
+</guidelines>
+
+<examples>
+
+<example>
+<source>npac.doc</source>
+<text>NPAC SMS shall provide tolerance to communication link outages and offer alternate routing for such outages.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>OE-4:  If web-browser based, Management Processes shall be accessible through Microsoft Internet Explorer (v.6.0 and later) and Mozilla Firefox (v.2.0 and later).</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>inventory.pdf</source>
+<text>request can be made by any authorised user.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>inventory.pdf</source>
+<text>A user can have one of the following role: ï‚· University administrators, ï‚· Faculty administrators, ï‚· Department administrators, ï‚· Inventory administrators: users that can be delegated by any administrative level to work and on the applications assigned permission can varies from one user to another depending on its assigned tasks.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>virtual ed.doc</source>
+<text>In the event of scheduled maintenance, the students/staff will be notified at least 24 hours in-advance.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>clarus high.doc</source>
+<text>The Clarus system will collect data from contributing members, organize and qualify the data, and then publish the data for use by service providers and other members of the network.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>Ability to see where your report is in the queue of reports waiting to run.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>npac.doc</source>
+<text>The amount of time the NPAC SMS will wait to restart the logon process after a user has exceeded the Failed_Login_Attempts tunable.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>inventory-2.0.pdf</source>
+<text>The Split Item link is only present if user is a Manager, Director or Inventory Administrator.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>multi-mahjong.pdf</source>
+<text>Another user, Sally, also runs the MultiMahjongClient program, enters her details and selects to join an existing game (4.2.7) from the dialogue box.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>2009 - library.doc</source>
+<text>The system supports (but does not require) streamlined staff login methods, for example staff member swipes a card to log into a terminal or the staff member logs into a terminal by using his/her individual login and password.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>split merge.pdf</source>
+<text>The purpose of this project is to provide an easy way to handle pdf files efficiently and free through a simple graphical interface.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>philips.doc</source>
+<text>Show emoticons in incoming and outgoing messages.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>inventory.pdf</source>
+<text>The use case describes the approving of requests that an Inventory Admin can do.</text>
+Answer: <FALSE>
+</example>
+
+<example>
+<source>inventory-2.0.pdf</source>
+<text>Users should be able to view their current wish line online and remove entries from it.</text>
+Answer: <TRUE>
+</example>
+
+<example>
+<source>dii.htm</source>
+<text>DDL- Data Definition Language.</text>
+Answer: <FALSE>
+</example>
+
+</examples>
+
+Is the following text a requirement?
+
+<source>{{doc_name}}</source>
+<text>
+{{text}}
+</text>
+
+Respond with exactly one of <TRUE> or <FALSE>.
+Answer:

@@ -1,0 +1,23 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.",<TRUE>
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,<TRUE>
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.",<TRUE>
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,<TRUE>
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,<TRUE>
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,<TRUE>
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.",<TRUE>
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,<TRUE>
+False,True,False,1157,It will also be possible to compare a user-defined set of metadata values.,"To determine if the text is a requirement, we need to analyze its phrasing. 
+
+The phrase ""It will also be possible to..."" describes a future capability, feature, or option that the system will support. In technical and requirements engineering contexts, statements indicating what a system *can* do or *will be able* to do often represent functional capabilities (sometimes referred to as enabling requirements or system features), but strictly speaking, ""will be possible"" is a statement of capability rather than a mandatory constraint (which typically uses ""shall"" or ""must""). 
+
+However, in many documentation standards, statements outlining necessary system features are treated as functional requirements. Let's look closer: does it mandate a function? Yes, it specifies that the feature to compare user-defined metadata values must be provided.
+
+Therefore, within the context of technical specifications:
+
+<TRUE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.","To determine if the text is a requirement, let's analyze its function. The sentence defines or describes what ""organizational requirements deal with"" in the context of a technical or security document (such as ISO/IEC 27001 or NIST standards). It is a descriptive statement explaining a category of requirements rather than a direct, actionable mandate (e.g., ""The organization shall..."" or ""Personnel must complete...""). 
+
+Therefore, it is a descriptive definition rather than a normative requirement itself.
+
+Answer: <FALSE>"

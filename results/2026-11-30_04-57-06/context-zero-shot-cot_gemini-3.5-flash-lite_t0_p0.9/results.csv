@@ -1,0 +1,81 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.","To determine if the text is a requirement, let's analyze it step-by-step:
+
+1. **Analyze the subject and action:** The text states, ""The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature...""
+2. **Identify mandatory keywords:** In systems engineering and requirements engineering, the modal verb **""shall""** is universally used to denote a mandatory, binding requirement that the system must fulfill. 
+3. **Evaluate the context:** The text specifies a functional capability that the ""DigitalHome System"" must provide (controlling temperature, humidity, lights, security, and small appliances using specific devices).
+
+Therefore, the text defines a system requirement.
+
+Answer: <TRUE>"
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,"To determine if the text is a requirement, we can analyze its wording and context:
+
+1. The text states: ""The CT **shall** (3.2.2.2.2) also contain time-outs and vote masks.""
+2. In technical specifications and systems engineering documents (such as NASA standards), the modal verb ""**shall**"" is universally used to denote a mandatory requirement. 
+3. The inclusion of a section reference (3.2.2.2.2) further indicates it is part of a structured requirements document.
+
+Therefore, the text is a requirement.
+
+Answer: <TRUE>"
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.","To determine if the text is a requirement, let's analyze it step-by-step:
+
+1. **Analyze the phrasing**: The text uses the mandatory modal verb ""shall"" (""System Initialization shall [SRS215] call...""). In systems engineering and requirements management, ""shall"" is the standard keyword used to denote a binding, mandatory requirement.
+2. **Analyze the structure**: The text includes a specific requirement tag (`[SRS215]`), which is typically used in technical documents and Software Requirements Specifications (SRS) to uniquely identify a requirement.
+3. **Analyze the content**: It specifies a mandatory behavior for the ""System Initialization"" function (calling an application initialization function to perform specific setup tasks).
+
+Therefore, the text is indeed a requirement.
+
+<TRUE>"
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,"To determine if the text is a requirement, let's analyze its phrasing and context:
+
+1. **Analysis of the text**: ""Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.""
+2. **Identification of intent**: This sentence describes a specific capability, function, or feature that the system must provide to its users (NLM staff). In software engineering and technical documentation, statements detailing what the system ""allows"" or ""enables"" users to do typically specify functional requirements.
+3. **Conclusion**: Since it defines a necessary function of the system, it functions as a requirement.
+
+<TRUE>"
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,"To determine if the text is a requirement, let's analyze it step-by-step:
+
+1. **Analyze the wording:** The text uses the mandatory modal verb ""shall"" (""...shall [SRS250] fit within...""). In systems engineering and technical specifications, ""shall"" is the standard keyword used to denote a binding, mandatory requirement.
+2. **Analyze the identifier:** The text includes a specific requirement tag `[SRS250]`, which stands for Software/System Requirement Specification.
+3. **Analyze the content:** It defines a strict constraint/limit on the system (FTSS data must fit within a telemetry budget of 5000 bits per second).
+
+Therefore, the text is indeed a formal requirement.
+
+Answer: <TRUE>"
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,"To determine if the text is a requirement, let's analyze its phrasing and context:
+
+1. The text states: ""FTSS **shall** (3.3.5.35) notify the applications...""
+2. In technical and engineering specifications (such as NASA documents), the modal verb ""**shall**"" is universally used to denote a mandatory requirement that the system must fulfill. 
+3. The inclusion of a specific section identifier `(3.3.5.35)` further supports that this is a formalized requirement from a requirements document.
+
+Therefore, the text is a requirement.
+
+Answer: <TRUE>"
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.","To determine if the text is a requirement, let's analyze its wording:
+- The text uses the modal verb ""shall"" (""the Center **shall** be able to support...""). 
+- In technical specifications, requirements engineering, and standards documents, the word ""shall"" is the standard keyword used to indicate a mandatory requirement.
+
+Therefore, the statement specifies a mandatory capability that the Center must implement.
+
+<TRUE>"
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,"To determine if the text is a requirement, let's look at its wording:
+- The text uses the modal verb ""shall"", which is the standard language used in technical specifications and engineering standards to denote a mandatory requirement.
+- The phrase ""shall (3.2.3.1.2.3) be designed"" clearly dictates an obligatory design constraint.
+
+Therefore, the statement is a requirement.
+
+Answer: <TRUE>"
+True,False,False,1157,It will also be possible to compare a user-defined set of metadata values.,"To determine if the text is a requirement, let's analyze its phrasing and context:
+
+1. **Analyze the phrasing:** The sentence uses the future tense (""It will also be possible to..."") rather than mandatory modal verbs typically used for requirements in technical standards (such as ""shall,"" ""must,"" or ""required""). 
+2. **Determine the function:** Phrasing like ""it will be possible to"" or ""can be used to"" generally describes a capability, feature, or potential function of a system rather than a strict obligation or mandatory constraint that a compliant implementation must fulfill.
+3. **Conclusion:** Because it describes a system capability rather than a mandatory rule, it is not a formal requirement.
+
+Answer: <FALSE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.","To determine if the text is a requirement, let's analyze its content and context:
+
+1. **Analyze the sentence:** ""Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.""
+2. **Identify the function:** This sentence defines or describes what ""organizational requirements"" encompass (policies, personnel roles, training, security). It does not mandate a specific action, constraint, or function that the system or organization *must* implement or satisfy (which would typically use words like ""shall,"" ""must,"" or ""should""). Instead, it is a descriptive statement explaining a category of requirements.
+3. **Conclusion:** Because it is a definition/description rather than a mandatory obligation or specification, it is not a requirement statement itself.
+
+Answer: <FALSE>"

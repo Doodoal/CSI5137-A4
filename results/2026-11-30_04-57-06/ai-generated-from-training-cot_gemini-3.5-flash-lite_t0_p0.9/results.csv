@@ -1,0 +1,39 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.","- The text uses the mandatory obligation term ""shall"".
+- It specifies a concrete capability that the system being built must provide (""allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances"").
+- It is a binding rule regarding the system's functional features, not a high-level overview, assumption, use-case narrative, or descriptive metadata.
+- Therefore, it qualifies as a software requirement.
+
+<TRUE>"
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,"The text specifies a mandatory obligation (""shall"") regarding the internal contents and functionality (""time-outs and vote masks"") of a specific system component (""The CT""), which is a testable and binding requirement for the system being built.
+
+<TRUE>"
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.","The text explicitly states an obligation (""shall"") and prescribes a specific behavior that the system must execute during initialization (calling an application initialization function to perform specific tasks, create sockets, and initialize modes and memory). It is a binding, verifiable requirement for the system's operation.
+
+<TRUE>"
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,"The text describes a specific capability that the system being built must provide (allowing NLM staff to perform quality control via a GUI). It functions as a feature fragment / item in a requirements list, defining a concrete system function rather than a high-level overview, assumption, or user description. Therefore, it is a requirement.
+
+<TRUE>"
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,"The text contains a clear obligation (""shall"") and specifies a concrete performance constraint (fitting within an allocated budget of 5000 bits per second) for a specific system data output (FTSS data provided for telemetry). It is a verifiable, binding technical requirement for the system being built.
+
+<TRUE>"
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,"The text uses the mandatory obligation term ""shall"" to specify a concrete, binding behavior that the system (FTSS) must perform (notifying applications 1 second before memory re-alignment and re-integration of an FCP). This is a specific system functionality and not an overview, constraint ID prefix, or definition. Therefore, it qualifies as a requirement.
+
+<TRUE>"
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.","The text explicitly states an obligation (""shall be able to support the following device control command for a Reversible Lane"") and specifies concrete parameters and data fields required for that functionality. This is a specific, binding statement about what the system must provide.
+
+<TRUE>"
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,"- The text contains the modal verb ""shall"", which typically denotes a mandatory obligation or binding requirement in a specification.
+- It specifies a concrete, verifiable engineering constraint regarding the mechanical core of conduction-cooled boards (designing them in accordance with IEEE 1101.2).
+- It does not fall into any of the non-requirement categories (such as being an overall description, use-case narrative, assumption, or definition).
+- Therefore, it is a specific binding rule about the system's design and construction.
+
+<TRUE>"
+False,True,False,1157,It will also be possible to compare a user-defined set of metadata values.,"The text states that ""It will also be possible to compare a user-defined set of metadata values."" This describes a specific capability that the system being built must provide or support for its users, making it a functional requirement rather than a high-level product summary, user description, or non-functional constraint.
+
+<TRUE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.","The text provides a high-level definition or description of what ""organizational requirements"" encompass within the context of the document or domain. It does not state a specific binding obligation, behavior, capability, or rule for the system being built. Instead, it serves as an introductory or explanatory statement about a category of requirements. 
+
+Therefore, it is not a requirement.
+
+<FALSE>"

@@ -1,0 +1,65 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,750,"The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.","Step 1: Analyze the text. The text states that ""The DigitalHome System shall allow a web-ready computer, cell phone or PDA to control a home's temperature, humidity, lights, security, and the state of small appliances.""
+Step 2: Check for obligation/constraint. It uses the modal verb ""shall"" to specify a mandatory capability that the system must provide.
+Step 3: Check if it's a high-level product overview or system behavior. While it describes a major function, it is specific and binding (""shall allow... to control..."") regarding the system's external interfaces and capabilities, making it a functional requirement rather than merely an introductory summary or description of the document itself.
+Step 4: Determine if it is verifiable. Yes, one can test whether a web-ready computer, cell phone, or PDA can successfully control the specified home systems.
+
+<TRUE>"
+True,True,True,275,The CT shall (3.2.2.2.2) also contain time-outs and vote masks.,"Step 1: Analyze the text. The text states that ""The CT shall (3.2.2.2.2) also contain time-outs and vote masks.""
+Step 2: Determine its nature. It uses the mandatory modal ""shall"" and specifies a concrete design/component requirement for the system (""The CT shall ... contain time-outs and vote masks""). 
+Step 3: Check against exclusions. It is not an operating environment constraint, assumption, high-level product overview, or a narrative scenario; it is a specific, binding statement about what the system component must provide/contain.
+Step 4: Conclusion. It is a verifiable requirement.
+
+<TRUE>"
+True,True,True,13,"System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.","Step 1: Analyze the text. The text states that ""System Initialization shall [SRS215] call an application initialization function to allow the application to (at least) create tasks, create communication sockets, initialize the vehicle mode, and initialize memory alignment allowance.""
+Step 2: Determine if it is a binding statement about system behavior. The use of ""shall"" along with specific functional actions (""call an application initialization function to allow..."") indicates a precise, mandatory behavior the system must perform during initialization.
+Step 3: Check against exclusion criteria. It is not an operating environment constraint, a high-level product overview, a scenario narrative, or a document description. It dictates a specific internal system action.
+Step 4: Conclude that it is a valid requirement.
+
+<TRUE>"
+True,True,True,845,Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.,"Step 1: Analyze the text. The text states ""Allows NLM staff to display and perform manual/visual quality control assurance on staged SIPs via a user-friendly GUI interface.""
+Step 2: Evaluate its nature. This describes a specific capability that the system must provide (allowing staff to perform quality control through a GUI). Following the guidelines, stated capabilities (""users can..."", ""Allows [user] to..."") count as requirements. 
+Step 3: Check exclusions. It is not an overall description item (like operating environment, assumption, or constraint), a high-level product overview, or a narrative/scenario description. It is a concrete functional capability of the system.
+
+<TRUE>"
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,"Step 1: Analyze the text for its core meaning and intent. The text specifies a binding technical constraint (""shall fit within the allocated budget of 5000 bits per second"") regarding a system data output (FTSS data provided for telemetry). 
+
+Step 2: Check for exclusionary conditions. The text is not an operating environment description, a design constraint prefixed by standard metadata like OE- or CO-, a high-level product overview, a user scenario, or a definition. It is a specific, verifiable performance/capacity constraint imposed on the system's telemetry data.
+
+Step 3: Determine if it qualifies as a requirement. Because it imposes a binding, testable technical rule on the system's behavior/capacity, it fits the definition of a requirement.
+
+<TRUE>"
+True,True,True,445,FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.,"Step 1: Analyze the text. The text states that ""FTSS shall (3.3.5.35) notify the applications that memory re-alignment and re-integration of an FCP is going to occur in 1 second.""
+Step 2: Determine if it is a binding statement about what the system must do. The text specifies a concrete behavior and notification mechanism that the FTSS system must perform under specific conditions (1 second prior to memory re-alignment).
+Step 3: Check against exclusions. It is not an overall description item (like an assumption, constraint, or operating environment), a high-level product purpose overview, or a narrative scenario. It is a specific, testable system behavior requirement.
+
+<TRUE>"
+True,True,True,564,"To support Reversible Lane control in other centers, the Center shall be able to support the following device control command for a Reversible Lane: Network identifier (owner of reversible lane), Reversible Lane Identifier, Username, Password,  Plan, Duration.","Step 1: Analyze the text. The text states that ""the Center shall be able to support the following device control command for a Reversible Lane: Network identifier..., Reversible Lane Identifier, Username, Password, Plan, Duration.""
+Step 2: Determine if it is a specific, binding statement about what the system must provide or do. The use of ""shall be able to support"" indicates a mandatory system capability and operational constraint regarding device control commands.
+Step 3: Check against exclusion criteria. It is not an operating environment description, a design constraint ID, user documentation, background information, or a high-level product overview. It is a concrete functional capability that the system must provide.
+Step 4: Conclude whether it is a requirement. Since it defines a mandatory technical capability of the system, it is a valid requirement.
+
+<TRUE>"
+True,True,True,325,The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.,"Step 1: Analyze the text. The text states: ""The conduction-cooled boards’ mechanical core shall (3.2.3.1.2.3) be designed in accordance with IEEE 1101.2.""
+Step 2: Evaluate whether it is a requirement. It imposes a design constraint on the system's hardware components (the conduction-cooled boards' mechanical core), dictating a specific standard they must adhere to. Although design constraints are sometimes excluded if they fall under general project constraints, this is a specific, binding, and verifiable technical requirement regarding the system's physical implementation.
+Step 3: Determine the classification. Since it is a specific binding statement about what the system must be/provide, it is a requirement.
+
+<TRUE>"
+False,True,False,1157,It will also be possible to compare a user-defined set of metadata values.,"To determine whether the text is a requirement, let's analyze it:
+
+1. **Meaning and Intent:** The statement (""It will also be possible to compare a user-defined set of metadata values."") describes a specific capability that the system must provide to its users. 
+2. **Form and Context:** Although it uses the word ""will"" rather than ""shall,"" it describes a functional capability of the software (comparing a user-defined set of metadata values). 
+3. **Exclusions:** It is not an operating environment description, a design constraint, user documentation, an assumption, a dependency, a high-level product overview, or a use-case narrative. It is a specific, verifiable system capability.
+
+Therefore, the text is a requirement.
+
+<TRUE>"
+True,False,False,1487,"Organizational requirements deal with policies regarding external parties involved with the system, personnel roles, training, and security needs.","Let's analyze the text step-by-step:
+
+1. **Content and Meaning:** The text defines or describes what ""Organizational requirements"" deal with in a general, high-level context (policies regarding external parties, personnel roles, training, and security needs).
+2. **Function in the SRS:** This is an introductory, explanatory, or definitional statement about a category of requirements. It provides background information about the document's structure or terminology rather than specifying a concrete behavior, capability, or constraint that the system under construction must implement.
+3. **Verifiability:** It cannot be tested as a system function or feature; it is merely informative text about document definitions/background.
+
+Therefore, the text is not a requirement.
+
+<FALSE>"

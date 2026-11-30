@@ -1,0 +1,7 @@
+Name: ai-generated-from-training-direct_gemini-3.5-flash-lite_t0_p0.9
+Prompt: ../prompts\ai-generated-from-training-direct.txt
+Model: gemini/gemini-3.5-flash-lite
+Temperature: 0
+Top-p: 0.9
+Evaluated: 10
+Skipped rows: []

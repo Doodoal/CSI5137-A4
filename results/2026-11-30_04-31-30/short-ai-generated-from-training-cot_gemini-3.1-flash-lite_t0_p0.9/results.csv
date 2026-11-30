@@ -1,0 +1,151 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.","The text describes a specific, conditional behavior of the system (""System Initialization"") regarding the configuration of a virtual group based on the status of hardware components (FCRs). It defines a precise rule for system operation that is both binding and verifiable. It is not a high-level overview, a constraint on the environment, or a narrative description.
+
+<TRUE>"
+True,True,True,541,"The Center shall support the following information about each lane closure: network identifier, lane closure ID, closure description, starting roadway, starting cross street, latitude/longitude of starting location, ending roadway, ending cross street, latitude/longitude of ending location, direction of roadway, link identifier, current status, update type, affected lanes, lane closure source, contact, days closed, start time of day, end time of day, start date of series, end date of series.","The text specifies a mandatory data requirement for the system (""The Center shall support...""). It lists specific data fields that the system must be capable of storing or processing for a defined entity (""lane closure""). This is a functional requirement because it defines a specific capability of the system that is verifiable against the system's data model or interface. It is not a high-level overview, a constraint, or background information; it is a concrete requirement regarding the system's data handling capabilities.
+
+<TRUE>"
+False,True,False,1150,"While doing a migration, we shall be able to detect and avoid duplicate documents. ","The text specifies a functional capability that the system must possess during a migration process. It defines a clear, verifiable behavior (detecting and avoiding duplicate documents) that the system is obligated to perform. It is not a high-level overview, a constraint, or background information, but rather a specific requirement for the system's migration functionality.
+
+<TRUE>"
+True,True,True,571,"The Center shall support the following status information about each Park and Ride Lot: Network identifier (owner of lot), Park and Ride Lot Identifier, Park and Ride Lot Name, Location (latitude/location), Status, Capacity, Utilization, Entrance, Restrictions, Special Capabilities.","The text specifies a mandatory capability of the system (""The Center shall support...""). It defines a concrete set of data attributes that the system must maintain for a specific entity (Park and Ride Lot). This is a functional requirement because it describes a specific behavior and data management capability that is verifiable and binding. It is not a high-level overview, a constraint, or background information.
+
+<TRUE>"
+False,False,True,761,"A single thermostat shall be placed in an enclosed space (e.g., a room in the house) for which the air temperature is to be controlled.","The text specifies a physical placement constraint for a system component (the thermostat). While it uses the word ""shall,"" it describes a design constraint or installation requirement rather than a functional behavior of the software system itself. In the context of software requirements engineering, requirements regarding the physical placement of hardware components are typically categorized as design constraints or environmental requirements, rather than system requirements for the software being developed.
+
+<FALSE>"
+False,True,False,1075,The data from these interfaces will communicate with the existing system in a “system specific” format. ,"The text describes how data from specific interfaces must interact with the existing system. It defines a mandatory behavior for the system's data processing logic (the requirement to use a ""system specific"" format). This is a verifiable technical specification of system behavior rather than a high-level overview or background information.
+
+<TRUE>"
+True,True,True,662,"Repackaging will allow pre and post record, file and job operations","The text describes a specific functional capability of the system (""Repackaging"") to perform defined operations (""pre and post record, file and job operations""). It defines a concrete system behavior that the software must provide, rather than describing a high-level goal, a document property, or a narrative scenario. It is a verifiable statement of system functionality.
+
+<TRUE>"
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.","The text specifies a precise technical constraint on the system's memory management behavior (""only 4 Megabytes... shall be re-aligned""). It defines a specific limit on a system function (re-alignment) during a specific operation. This is a binding, verifiable constraint on the system's internal behavior, rather than a high-level overview, background information, or a design constraint (like an operating environment or hardware platform).
+
+<TRUE>"
+True,True,True,237,FTSS shall [SRS225] provide an API call to allow applications to send a status message to FDIR running on the FCP.,"The text specifies a functional capability that the system (FTSS) must provide. It describes a concrete system behavior (providing an API call for sending status messages) that is both binding and verifiable. It is not a high-level overview, a constraint, or a background narrative; it is a specific technical requirement for the system's interface.
+
+<TRUE>"
+True,True,True,778,"A DigitalHome system shall be able to activate both light and sound alarms: one sound alarm and one light alarm subsystem, with multiple lights.","The text specifies a functional capability that the DigitalHome system must possess: the ability to trigger specific alarm subsystems (light and sound). It describes a concrete system behavior that is testable and binding, rather than providing background information, a high-level overview, or a design constraint. Therefore, it constitutes a functional requirement.
+
+<TRUE>"
+True,True,True,1012,Objects in the repository are accessible for computational use/machine accessibility such as data mining or automated document retrieval.,"The text describes a functional capability of the system (""Objects in the repository are accessible...""). It specifies a required behavior of the system regarding how data must be exposed for external processes (data mining or automated retrieval). This is a binding statement about what the system must provide, which is verifiable through testing the accessibility of the repository objects. It is not a high-level overview, a constraint, or a narrative.
+
+<TRUE>"
+True,False,False,1528,WIST - Weather Information for Surface Transportation.,"The provided text, ""WIST - Weather Information for Surface Transportation,"" is a title or a definition of an acronym. It describes what the system is or what the acronym stands for, rather than specifying a functional capability, behavior, or constraint that the system must implement. It is informative background information rather than a binding requirement.
+
+<FALSE>"
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.","The text specifies the required contents of the ""FCP state"" within the system. It defines a mandatory composition for a system component, which is a specific, binding technical requirement. It is verifiable by inspecting the memory and register allocation of the FCP. Because it dictates what the system must include in its state representation, it qualifies as a requirement.
+
+<TRUE>"
+True,True,True,380,"The FTPP system shall (3.3.2.27) configure the Radstone processor to halt processing if any of the MPE tests, mentioned in Table 3.3.2.1, FCP IBIT Table, fail.","The text describes a specific, binding behavior that the FTPP system must perform: configuring a hardware component (the Radstone processor) to execute a specific safety action (halting processing) based on a defined condition (failure of MPE tests). This is a concrete, verifiable system requirement regarding error handling and system safety. It is not a high-level overview, a constraint, or background information.
+
+<TRUE>"
+True,True,True,964,The Repository System keeps an audit trail of all actions.,"The text describes a specific functional capability of the system: the maintenance of an audit trail for all actions. This is a binding statement regarding system behavior that is both testable and defines what the system must provide. It is not a high-level overview, a constraint, or a narrative description of a user scenario.
+
+<TRUE>"
+False,False,True,879,Conforms to NLM security policies and requirements to ensure the appropriate level of protection for the AIPs.,"The text describes a compliance constraint (""Conforms to NLM security policies""). In requirements engineering, a statement that a system must adhere to external standards or policies is a design constraint rather than a functional requirement describing what the system must do, provide, or allow. It describes a property of the system's development or architecture (a constraint) rather than a specific system behavior or capability. Therefore, it falls under the category of design constraints.
+
+<FALSE>"
+True,True,True,771,Up to eight humidistats shall be placed in rooms throughout the home.,"The text specifies a concrete configuration requirement for the system's physical deployment (""Up to eight humidistats shall be placed...""). It defines a specific constraint on the system's capacity and installation, which is a binding, verifiable requirement regarding the system's hardware interface and setup. It is not a high-level overview, a document artifact, or a background description.
+
+<TRUE>"
+True,False,False,1070,This C2C infrastructure implements a repository for traffic data and provides a mechanism to exchange device control information between TMCs.,"The provided text describes the high-level purpose and architectural function of the C2C infrastructure. It functions as a general overview or summary of what the system is intended to be, rather than a specific, verifiable functional requirement detailing how the system must behave or what it must provide in a specific context. It lacks the specificity required for a binding requirement and instead serves as a descriptive statement about the system's main function.
+
+<FALSE>"
+True,True,True,240,FTSS shall [SRS227] route messages to the proper virtual group(s) and socket.,"The text specifies a functional behavior of the FTSS system: it must route messages to specific destinations (virtual groups and sockets). This is a binding, verifiable statement about a system capability rather than a high-level overview, background information, or a design constraint.
+
+<TRUE>"
+False,False,True,122,"Initial BIT constitutes a series of self-tests provided by the manufacturer of the equipment being tested. Note that by configuring the network elements to automatically enter ISYNC on Power Up, there is no opportunity to perform IBIT on the NEs.","The provided text describes the nature of ""Initial BIT"" (Built-In Test) and explains a technical consequence of a specific configuration (that automatic ISYNC on Power Up prevents IBIT). It does not mandate that the system must perform a specific action, nor does it define a required capability or behavior for the system being built. Instead, it provides background information and a technical observation regarding the interaction between two system states. Therefore, it is informative rather than a binding requirement.
+
+<FALSE>"
+True,True,True,496,"Following a processor recovery, during which time is frozen, the FTSS software shall (3.3.10.17) account for the frozen time and update SEP to its proper value.","The text describes a specific, mandatory behavior of the FTSS software in response to a defined system event (processor recovery). It specifies a functional requirement: the software must perform a calculation (accounting for frozen time) and an update (setting the SEP to its proper value). This is a verifiable, binding system behavior rather than a high-level overview, background information, or a constraint on the environment.
+
+<TRUE>"
+True,True,True,785,"DigitalHome Planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.","The text describes a specific functional capability that the system must provide to the user. It defines a clear, verifiable behavior: the system must allow the user to configure preset parameters (temperature, humidity, security, and appliance status) based on time periods. This is a binding statement about what the system must do, rather than a high-level overview, a constraint, or background information.
+
+<TRUE>"
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,"The text describes a specific functional behavior of the FTSS system: the initialization of memory locations from non-volatile memory. This is a binding, verifiable instruction regarding what the system must do during its operation. It is not a high-level overview, a constraint, or background information; it is a concrete system requirement.
+
+<TRUE>"
+True,True,True,935,Schedules and performs file migrations.,"The text ""Schedules and performs file migrations"" describes a specific functional capability of the system. It defines an action the system must be able to perform, which is a verifiable behavior. It is not a high-level overview, a constraint, or a narrative, but rather a concrete statement of system functionality.
+
+<TRUE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"The text describes the purpose or high-level function of the system (""Establishes workflows and business processes""). It does not define a specific, verifiable behavior, capability, or constraint that the system must implement. Instead, it provides a high-level overview of the system's role within an organization. Therefore, it is not a requirement.
+
+<FALSE>"
+True,False,False,1363,"This document provides a high-level statement of the Library’s requirements, as known in December 2006. ","The text describes the nature and purpose of the document itself. It is an introductory statement explaining that the document serves as a high-level overview of requirements, rather than defining a specific capability, behavior, or constraint of the system being built. Therefore, it is informative rather than a binding requirement.
+
+<FALSE>"
+True,True,True,438,"The FDIR shall (3.3.5.14) reset and retry the failed entity, such as an FCP or an NE, to perform this discrimination.","The text describes a specific functional behavior of the FDIR (Fault Detection, Isolation, and Recovery) system. It mandates that the system must perform a specific action (reset and retry) under defined conditions (a failed entity). This is a binding, verifiable system behavior rather than a high-level overview, background information, or a constraint on the environment.
+
+<TRUE>"
+True,True,True,104,One task is allowed to receive messages from this queue. ,"The text describes a specific behavioral constraint on the system's messaging architecture. It defines a rule regarding how many tasks are permitted to interact with a specific queue, which is a functional constraint on the system's operation. It is a binding statement about what the system must allow (or limit), making it a verifiable requirement.
+
+<TRUE>"
+True,False,False,1074,"In order to create the C2C infrastructure, interfaces to the existing systems will be created. ","The text describes a high-level project goal or an architectural approach (""In order to create the C2C infrastructure..."") rather than a specific, verifiable functional requirement for the system. It describes an intent to build interfaces as part of a broader infrastructure project, which functions as an overview or background statement rather than a binding specification of system behavior.
+
+<FALSE>"
+True,False,False,1384,"This level may be sub-divided into location level access when materials are only available via specific work stations or areas, such as the NLM Reading Room due to subscription or purchase requirements and licenses.","The provided text describes a potential organizational structure or a classification scheme for access levels. It explains a scenario (""when materials are only available..."") rather than defining a specific functional behavior or a mandatory system capability. It functions as a descriptive narrative or a definition of a business rule/context rather than a binding requirement for the system's implementation. Therefore, it is informative rather than a verifiable system requirement.
+
+<FALSE>"
+False,False,True,201,"Memory alignment occurs when a channel has been out of synchrony for some amount of time and then re-synchronizes with the other channels. The amount of time the channel is out of synchrony depends on the recovery mechanism. It could take as much as 4.5 minutes for the channel to be recovered and re-aligned (1.5 minutes per attempt for 3 attempts). The channel that is being brought back into synchrony is the ""target"" channel.","The provided text describes the technical process of ""memory alignment"" and explains the timing and logic behind how a channel re-synchronizes. It functions as a background explanation or a definition of a system behavior rather than a binding requirement specifying what the system must do or provide. It does not mandate a specific performance requirement or functional capability; instead, it describes an existing operational characteristic or scenario. Therefore, it is informative rather than prescriptive.
+
+<FALSE>"
+True,True,True,775,"A DigitalHome system shall use wireless signals to communicate, through the master control unit, with the humidistats.","The text specifies a mandatory technical behavior for the DigitalHome system: it must use wireless signals for communication between the master control unit and the humidistats. This is a specific, binding functional requirement that describes how the system must perform its communication task, and it is verifiable through testing. It is not a high-level overview, a constraint, or background information.
+
+<TRUE>"
+True,False,False,1403,It is therefore important that a suitable set of security controls and procedures is achieved. ,"The text expresses a general goal or a statement of importance regarding security controls. It does not define a specific, binding behavior, capability, or constraint that the system must implement. It is an informative statement about the desired state of security rather than a verifiable requirement for the system's functionality or design.
+
+<FALSE>"
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,"The text ""Redundancy Management picks up where it left off in these attempts"" describes a narrative or a high-level operational behavior of a system component. It does not define a specific, verifiable functional requirement, constraint, or capability that the system must provide. Instead, it reads like a descriptive statement about the system's internal logic or a scenario narrative. It lacks the specificity required to be a binding requirement.
+
+<FALSE>"
+True,True,True,705,The subject header must consist of a character string containing ‘ERS – ‘ prefixed to the contents of the GBRRN attribute of the Electronic Logbook data being transmitted. The GBRRN attribute is defined in the UK XML/XSD. ,"The text specifies a precise technical constraint on how the system must format the subject header of a transmission. It defines a mandatory rule for data construction (""must consist of..."") that is directly verifiable against the system's output. It is not a high-level overview, a design constraint, or a background narrative; it is a specific functional requirement for the system's data transmission behavior.
+
+<TRUE>"
+True,True,True,212,"In all error cases, Support Services shall [SRS222] attempt to choose an error-free FCC-MPCC path, switching back and forth between channels if necessary.","The text describes a specific, mandatory behavior of the system (""Support Services"") when handling error conditions. It defines a concrete logic for error recovery (choosing an error-free path and switching channels), which is a functional requirement. It is not a high-level overview, a constraint, or background information; it is a verifiable instruction for system operation.
+
+<TRUE>"
+True,True,True,863,Is able to recognize required descriptive elements.,"The text ""Is able to recognize required descriptive elements"" describes a specific functional capability of the system. It defines a behavior that the system must perform (recognizing elements) and is a verifiable requirement regarding the system's processing logic. It is not a high-level overview, a constraint, or a narrative description.
+
+<TRUE>"
+True,True,True,53,"This means that the time from the 50 Hz timer interrupt to the start of the first task in the 50 Hz rate group will be less than or equal to 1 millisecond, assuming 27 packets of data need to be delivered.","The text specifies a precise performance constraint (latency) for the system's task scheduling mechanism. It defines a measurable behavior (time from interrupt to task start) that the system must adhere to under a specific load condition (27 packets). This is a verifiable performance requirement rather than a high-level overview or background information.
+
+<TRUE>"
+True,True,True,1054,"Once ingested, metadata should be stored in a single common format. This format should be one that ensures against data loss, and allows a variety of access/distribution options, such as all the schemes mentioned above.","The text specifies a mandatory behavior for the system regarding how it must handle metadata after ingestion. It defines a functional requirement for the storage mechanism (a single common format) and establishes quality attributes (data loss prevention and support for multiple access/distribution options). These are specific, binding, and verifiable system behaviors rather than high-level goals or background information.
+
+<TRUE>"
+True,True,True,837,Accommodates a resubmitted SIP in case of errors resulting from the SIP submission.,"The text describes a specific functional capability of the system: the ability to handle a resubmitted SIP (Session Initiation Protocol) when errors occur during the initial submission process. This is a concrete, verifiable behavior that the system must provide to ensure data integrity and user workflow continuity. It is not a high-level overview, a constraint, or a narrative description, but rather a specific requirement for system functionality.
+
+<TRUE>"
+True,True,True,460,A transmit packet queue and a receive packet queue shall (3.3.6.7) be maintained for each task or Communication ID (CID).,"The text specifies a concrete system behavior: the maintenance of specific data structures (transmit and receive packet queues) for each task or Communication ID. This is a binding functional requirement that dictates how the system must manage its internal data processing, which is verifiable through system inspection. It is not a high-level overview, a constraint, or background information.
+
+<TRUE>"
+True,False,False,1311,"Scoreboard – That part of the network element that acts as the message scheduler. Among other things, the scoreboards in the redundant NEs, acting as a group, collectively decide when messages are ready to be sent.","The provided text defines a term (""Scoreboard"") and describes its general purpose and role within a network element. It functions as a glossary definition or a high-level descriptive overview rather than a specific, binding requirement for system behavior. It does not specify a capability that the system must implement, but rather explains what a component is and how it conceptually operates. Therefore, it is informative rather than normative.
+
+<FALSE>"
+True,True,True,350,"The flight NE shall (3.2.3.1.3.4.1) be designed to be capable of complying with all the performance requirements specified herein after being subjected to a total of six impact shocks, consisting of six shocks (one in each opposite direction) along each of three orthogonal axes.","The text specifies a mandatory performance capability for the flight NE (a system component). It defines a specific condition (being subjected to six impact shocks) under which the system must maintain its performance requirements. This is a binding, verifiable technical requirement regarding the system's robustness and operational capability, rather than a high-level overview, design constraint, or background information.
+
+<TRUE>"
+True,True,True,359,"For acceptance testing, the flight NE shall (3.2.3.1.3.12.1.3) meet the following temperature requirement while operating, 32 F to 132 F (0 C to 55.6 C) at the card edge.","The text specifies a concrete performance constraint (temperature range) that the system (the flight NE) must satisfy during operation. It defines a specific, measurable, and binding technical requirement for the system's hardware or environmental capability, which is intended for verification during acceptance testing. It is not a high-level overview, a design constraint, or a narrative description.
+
+<TRUE>"
+False,False,True,987,Develops new AIP designs in response to migration goals.,"The text ""Develops new AIP designs in response to migration goals"" describes a high-level activity or a goal of a development process rather than a specific, verifiable capability or behavior of the system being built. It reads as a project objective or a description of a task performed by the development team, rather than a functional requirement for the software itself. Therefore, it is not a requirement.
+
+<FALSE>"
+False,False,True,913,Ensures data integrity for version upgrades and format migration.,"The text ""Ensures data integrity for version upgrades and format migration"" describes a high-level goal or a general property of the system rather than a specific, verifiable functional requirement. It functions as a statement of purpose or a high-level objective for the system's maintenance processes, lacking the concrete behavioral detail required to be classified as a specific system requirement.
+
+<FALSE>"
+True,True,True,226,The largest single block of data transmitted on the VME Bus by the FTSS shall [SRS223] transmit in no longer than 100 microseconds.,"The text specifies a performance constraint (a maximum time limit) for a specific system function (data transmission on the VME Bus by the FTSS). It defines a clear, measurable, and binding behavior that the system must adhere to. It is not a high-level overview, a constraint on the environment, or a narrative description; it is a concrete technical requirement.
+
+<TRUE>"
+True,False,False,1518,OMB - Office of Management and Budget.,"The provided text is a definition of an acronym (""OMB""). It does not describe a system capability, behavior, or constraint on the software being built. It is purely informative and serves as a glossary entry rather than a functional or non-functional requirement.
+
+<FALSE>"
+True,False,False,1332,Editorial changes to TEI recommendations in Policies Section 6.2.,"The text describes an editorial task or a change to a document rather than a functional capability, behavior, or constraint of the software system being built. It refers to the maintenance of documentation (""Policies Section 6.2"") rather than a requirement for the system's operation or design. Therefore, it is informative or administrative in nature.
+
+<FALSE>"
+True,True,True,899,"Has capability to generate database update confirmation, statistical and error reports to Ingest.","The text describes a specific functional capability of the system (""generate database update confirmation, statistical and error reports""). It defines a concrete behavior that the system must perform in relation to the ""Ingest"" component. It is not a high-level overview, a constraint, or a narrative, but rather a specific, verifiable system function.
+
+<TRUE>"
