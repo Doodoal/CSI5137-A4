@@ -1,0 +1,9 @@
+Name: ai-generated-from-training-cot_gemini-3.5-flash_t0_p0.9_re-high
+Prompt: ../prompts\ai-generated-from-training-cot.txt
+Model: gemini/gemini-3.5-flash
+Temperature: 0
+Top-p: 0.9
+Params: {"reasoning_effort": "high"}
+Evaluated: 30
+Skipped rows (unparsable answer): []
+Unavailable rows (model busy): []

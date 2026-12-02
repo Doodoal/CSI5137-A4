@@ -1,0 +1,90 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.","The text defines a specific functional capability that the system must provide regarding report generation, fitting the form of a capability fragment (""Has capability to...""). A tester could easily verify this behavior against the delivered system.
+
+<TRUE>"
+True,False,False,1508,MADIS - Meteorological Assimilation Data Ingest System.,"This text is a title or naming definition introducing the system acronym and name, functioning as document scaffolding rather than prescribing system behavior.
+
+<FALSE>"
+True,False,False,1233,"A DH Technician is specially trained by DigitalHomeOwner to be familiar with the functionality, architecture, and operation of the DH system product.","This sentence describes the training and background of a human role (a DH Technician) rather than prescribing a behavior, capability, or property of the software system itself. 
+
+<FALSE>"
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,"The sentence uses the mandatory modal ""shall"" and directly prescribes a specific functional capability and behavior of the system (FTSS). A tester can readily write an acceptance test to verify that the memory locations are properly initialized from non-volatile memory.
+
+<TRUE>"
+True,False,False,1264,Section 3.5 identifies internal data requirements.,"This sentence describes the content of a document section (""Section 3.5 identifies..."") rather than prescribing a behavior, capability, or property of the system itself. It is a piece of document scaffolding and pointer information.
+
+<FALSE>"
+True,True,True,791,"The month report shall provide the day and time for which any security breaches occurred, that is, when the security alarms were activated.","The sentence uses the modal verb ""shall"" to prescribe a specific reporting capability and data output that the system must provide, which can be directly tested by an acceptance test. 
+
+<TRUE>"
+True,True,True,480,The re-align function shall (3.3.8.13) be allowed only when permitted by the Vehicle/Mission Manager.,"The sentence uses the modal verb ""shall"" to prescribe a specific access control behavior for the system regarding the re-align function. This is a testable system requirement.
+
+<TRUE>"
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.","The sentence uses the mandatory modal ""shall"" and explicitly prescribes a concrete operational rule and constraint for the system's memory allocation behavior during re-alignment. This is a testable requirement of the delivered system.
+
+<TRUE>"
+True,True,True,376,"After successfully completing IBIT, the software shall (3.3.2.3) continue with the initialization of VxWorks and FTSS software.","The text explicitly uses the mandatory modal verb ""shall"" to prescribe specific system behavior regarding the initialization sequence following IBIT. It is a testable requirement placed upon the software itself.
+
+<TRUE>"
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,"The sentence explicitly uses the modal verb ""shall"" and prescribes a specific, testable technical behavior for the scheduler system regarding the issuance of interrupts. Therefore, it is a firm system requirement.
+
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"The sentence uses the modal verb ""must"" to prescribe a mandatory data transmission behavior for the system, which is testable and directly specifies system functionality.
+
+<TRUE>"
+True,True,True,587,Yellow - speeds between TBD and TBD MPH. Red – speeds below TBD MPH.,"The text defines visual color-coding rules and speed thresholds (Yellow and Red) for the system's display or monitoring functions, which function as data/content specifications or UI rules for how the system must present speed information. A tester could verify whether the system correctly applies these color-coded speed ranges.
+
+<TRUE>"
+True,False,False,1319,"Activities occurring during this time include but are not limited to IBIT, ISYNC, TNR, processors synchronization, task create and initialization, definition and initialization of Communications Services sockets, etc.","The text describes activities or events that occur during a specific operational time frame (""Activities occurring during this time include but are not limited to..."") rather than prescribing a mandatory capability or behaviour of the system itself. It serves as background or procedural description rather than a testable system requirement.
+
+<FALSE>"
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.","The text explicitly uses the modal verb ""shall"" to prescribe a mandatory capability and behavior for the system (the FCP state) regarding what it must include. A tester could readily verify this against the delivered system.
+
+<TRUE>"
+False,False,True,154,The virtual group configuration defines the mapping of physical hardware to virtual group(s). ,"The sentence is a descriptive statement explaining a conceptual definition (""The virtual group configuration defines..."") rather than prescribing a mandatory system behavior, capability, or function. It acts more like an introductory or explanatory definition than a testable system requirement.
+
+<FALSE>"
+True,True,True,182,"Redundancy Management shall [SRS117] reintegrate a processor that is temporarily disabled during a time when alignment was not permitted, when alignment is subsequently permitted. ","The text explicitly uses the mandatory modal ""shall"" and specifies a concrete system behaviour for Redundancy Management to execute under specific conditions. A tester could readily write an acceptance test to verify this capability.
+
+<TRUE>"
+True,True,True,21,"System Initialization, from hardware reset to starting of the 50 Hz timer, shall [SRS015] take no longer than 1.5 minutes.","The text explicitly uses the modal verb ""shall"" to prescribe a mandatory performance capability and timing constraint for the system (""System Initialization... shall take no longer than 1.5 minutes""). A tester could easily verify this against the delivered system.
+
+<TRUE>"
+True,True,True,245,The FTSS shall [SRS231] provide an API call to retrieve the current minor frame number sent from the FCP over the VME interface. Note that the NEFU ICP will not have this information since it does not have an FCP processor.,"The sentence contains the explicit modal verb ""shall"" and prescribes a specific technical capability that the system (the FTSS) must provide (an API call to retrieve the minor frame number). Therefore, it is a testable system requirement.
+
+<TRUE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"The sentence describes a high-level purpose or objective (""Establishes workflows..."") rather than prescribing a specific, testable capability or behavior of the system itself. 
+
+<FALSE>"
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,"The text specifies a necessary quality and behavior of the system regarding data integrity during transfers, acting as a functional capability fragment. A tester could write a verification test to confirm this level of assurance is met.
+
+<TRUE>"
+True,True,True,561,"To support School Zone control in other centers, the Center shall be able to support the following device control command for a School Zone: network identifier (owner of school zone), School Zone Identifier, Username, Password, Plan","The sentence explicitly uses the modal verb ""shall"" and defines a specific capability that the system must support (processing device control commands for a School Zone). It is a testable statement prescribing system behaviour.
+
+<TRUE>"
+True,True,True,138,Continuous BIT shall [SRS093] execute on the FCP virtual group.,"The sentence uses the modal verb ""shall"" to prescribe a specific, testable execution behaviour for the system (Continuous BIT on the FCP virtual group). Therefore, it is a requirement.
+
+<TRUE>"
+True,False,False,1416,Association of Research Libraries. SPEC Kit 292: Institutional Repositories (2006),"Reasoning: This text is a bibliographic citation or reference entry (""Association of Research Libraries. SPEC Kit 292...""), which falls under document scaffolding and references rather than a system requirement.
+<FALSE>"
+True,False,False,1483,"The requirements in this section specify static and dynamic capacity for the number of users, connections, and other performance related factors. ","This sentence describes the contents and purpose of the section rather than prescribing a specific behavior, capability, or property of the system itself. It is a piece of document scaffolding / introductory text.
+
+<FALSE>"
+True,True,True,372,"The FTSS software and the VxWorks operating system, together, shall (3.3.1.3) take up no more than 3 Megabytes of ROM, when loaded into FCP or ICP memory.","The sentence uses the modal ""shall"" and prescribes a specific, testable resource constraint on the software system's memory footprint. 
+
+<TRUE>"
+True,True,True,709,"Each file should have the suffix of .xml, e.g. A1234520090623000001.xml.","The sentence specifies a concrete data rule regarding the file format and naming convention that the system must process or generate. This is a testable data specification for the system's behavior.
+
+<TRUE>"
+True,False,False,1065,"Major new additions included: Ramp Meters Highway Advisory Radio (HAR), Traffic Signals Environmental Sensor Stations (ESS), High Occupancy Vehicle (HOV) Lanes, Parking Lots, School Zones, Railroad Crossings, Reversible Lanes, Dynamic Lanes, Transit.","The text is a historical or descriptive summary of major new additions included in a previous phase or general overview of the system, rather than a prescriptive requirement for the delivered system. It lacks modal verbs or concrete testable system behaviours.
+
+<FALSE>"
+True,False,False,1221,"The DH web server communicates, through a home wireless gateway device, with the sensor and controller devices in the home.","The sentence describes architectural communication behavior between the web server and home devices, acting as a high-level system description or background rather than a strict, testable prescriptive capability of the system itself. 
+
+<FALSE>"
+True,True,True,10,The FCP shall [SRS296] configure ICP simplex virtual groups for each channel in the FCP virtual group.,"The sentence uses the strong modal verb ""shall"" and prescribes a specific, testable system function/behavior for the FCP component. 
+
+<TRUE>"
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.","The text explicitly prescribes a mandatory behavior for the system (""System Initialization shall..."") using the modal verb ""shall"" and specifies a concrete, testable configuration rule for the FCP virtual group based on active FCRs. 
+
+<TRUE>"

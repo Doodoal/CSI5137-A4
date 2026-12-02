@@ -1,0 +1,21 @@
+subset,experiment,short,n,req_share,accuracy,accuracy_lo,accuracy_hi
+no modal · Req,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,332,1.0,0.6837349397590361,0.6318552766143056,0.7314113683925451
+no modal · Req,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,332,1.0,0.6234939759036144,0.5702438792012243,0.6739189477705934
+no modal · Req,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,332,1.0,0.6716867469879518,0.6194608814590095,0.7199849999408348
+no modal · Req,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,332,1.0,0.7379518072289156,0.6881202082362922,0.7823398730020884
+no modal · Req,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,332,1.0,0.6265060240963856,0.5733036681927588,0.6768143496808106
+has modal · Req,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,726,1.0,0.9573002754820936,0.9400291544168542,0.9697574738639188
+has modal · Req,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,726,1.0,0.9586776859504132,0.9416232061598818,0.9709037432904116
+has modal · Req,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,726,1.0,0.9338842975206612,0.9134291268432008,0.9497720415557255
+has modal · Req,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,726,1.0,0.9848484848484849,0.9730741129176022,0.991518938753579
+has modal · Req,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,726,1.0,0.9793388429752066,0.9661920088181729,0.9874397581749265
+no modal · Not_Req,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,341,0.0,0.9384164222873901,0.907693987912317,0.9593711295550983
+no modal · Not_Req,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,341,0.0,0.9384164222873901,0.907693987912317,0.9593711295550983
+no modal · Not_Req,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,341,0.0,0.9442815249266863,0.9146219577316582,0.9640426930798028
+no modal · Not_Req,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,341,0.0,0.8563049853372434,0.815100514981568,0.8895711356692078
+no modal · Not_Req,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,341,0.0,0.9237536656891495,0.8906273371204231,0.9474389469868779
+has modal · Not_Req,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,135,0.0,0.7111111111111111,0.6296526217148781,0.780887576322167
+has modal · Not_Req,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,135,0.0,0.7333333333333333,0.6530377880086051,0.8007171677165499
+has modal · Not_Req,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,135,0.0,0.6888888888888889,0.606480237432592,0.7608452029163429
+has modal · Not_Req,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,135,0.0,0.2962962962962963,0.22577025681102209,0.37809446438130284
+has modal · Not_Req,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,135,0.0,0.4222222222222222,0.34218996102220445,0.5065583870694105

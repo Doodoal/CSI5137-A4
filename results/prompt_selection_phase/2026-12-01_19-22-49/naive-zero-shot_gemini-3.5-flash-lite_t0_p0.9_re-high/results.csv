@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,363,The NE shall (3.2.3.2.3) support at least 6 virtual groups.,<TRUE>
+True,True,True,320,The operating temperature range for the prototype NEs shall (3.2.3.1.1.3) be from 0 to 32.2º C at the inlet to the cooling fans.,Answer: <TRUE>
+True,True,True,324,It shall (3.2.3.1.2.2) be able to be installed in an Air Transportable Rack (ATR) Chassis with .8 pitch spacing card slots.,<TRUE>
+True,True,True,332,Test points shall (3.2.3.1.2.10) be made available at the P2 connector for examining the operational status of the NE.,<TRUE>
+False,True,False,1469,"Each approach focuses on all types of materials in the Library’s collections including but not limited to printed monographs and journals, manuscripts and archives, prints and photographs, and audiovisuals.",<TRUE>
+True,True,True,917,Submission volumes and schedules are managed and monitored.,<TRUE>
+True,True,True,513,"Finally, for software exceptions only, the FTPP system shall (3.3.12.3) then “jump back” to the initialization point for the offending task.",<TRUE>
+True,True,True,43,"The scheduler shall [SRS027] give tasks priority values according to their rate - the higher the rate, the higher the priority.",<TRUE>
+True,True,True,210,Support Services shall [SRS299] switch to the redundant MPCC device to continue telemetry and/or remote commanding operations. Note that there are only two CTCs. CTC1 is connected to FCC1 and FCC3. CTC2 is connected to FCC2 and FCC4.,<TRUE>
+True,False,False,1348,Preserving digital material presents a different set of technological challenges from those of preserving analog material. ,<FALSE>
+True,True,True,238,"FTSS shall [SRS226] provide ""immediate"" message passing services in the form of ""pipes"".",<TRUE>
+True,True,True,58,The scheduler shall [SRS198] execute all the tasks in each of the rate groups that have been installed in the current mode.,<TRUE>
+True,False,False,1331,Prepared by the NLM Digital Repository Working Group,<FALSE>
+True,True,True,878,Monitors and ensures that AIPs are not corrupted during transfers.,<TRUE>
+True,False,False,1228,"Although the general user is not familiar with the technical features of the DH system, he/she is familiar with the use of a web interface and can perform simple web operations (logging in and logging out, browsing web pages, and submitting information and requests via a web interface).",<FALSE>
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,<FALSE>
+True,False,False,1265,Section 3.6 identifies the adaptation requirements.,<FALSE>
+True,True,True,308,The NE shall (3.2.2.7.1) place a timestamp in the input information block of each packet successfully delivered to an FCP or ICP.,<TRUE>
+True,True,True,565,"The Center shall support the following status information about each Dynamic Lane: Network identifier (owner of dynamic lane), Link Identifier, Dynamic Lane Identifier, Dynamic Lane Name, Indicator Status, Failure State, Plan, Type, Transition Time.",<TRUE>
+True,True,True,142,Continuous BIT shall [SRS096] diagnose the faulty FCR within 1 second after detecting a failure.,<TRUE>
+True,True,True,980,Provides advice on the application of these IP designs and migration plans to specific repository holdings and submissions.,<TRUE>
+False,True,False,1412,As new standards are developed NLM will need to review them for use by the repository.,<TRUE>
+True,True,True,909,Keeps an audit trail of all actions.,Answer: <TRUE>
+False,True,False,1370,A crucial feature of a digital repository created and maintained by NLM will be providing the various access levels required by the different types of users. ,<TRUE>
+True,True,True,84,"Communication services shall [SRS048] provide ""immediate"" message passing services in the form of ""pipes"". ",<TRUE>
+False,True,False,1281,"The following documents of the exact issue shown, or current issue if not shown, form a part of this specification to the extent specified herein. ",<TRUE>
+True,True,True,702,The ELSS must provide Electronic Logbook data for transmission to the UK fisheries administrations’ ERS system in accordance with the frequency requirements defined below (Section 5.1).,<TRUE>
+True,False,False,1273,Section 3.14 identifies training-related requirements.,<FALSE>
+True,False,False,1503,IEEE - Institute of Electrical and Electronic Engineers.,<FALSE>
+True,True,True,939,"Develops multiple preservation strategies dependent upon, and specific to, the nature of digital material.",<TRUE>
+True,True,True,741,"Product MUST provide data capture screens for the entry C of the logbook, transhipment and landing declaration data that is required to be transmitted to the UK fisheries administrations’ ERS system.",<TRUE>
+True,True,True,864,Recognizes and documents relations among files.,<TRUE>
+False,True,False,1242,"As part of the final project report the development team will describe their efforts to minimize costs, including price comparisons between DH elements and comparable/competitive elements.",<TRUE>
+True,True,True,835,"Other problems will allow rejection of entire package or part of a package, depending on content.",<TRUE>
+True,True,True,494,The SEP shall (3.3.10.15) be able to increment to at least 1 day without rolling over.,<TRUE>
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,<FALSE>
+True,True,True,1000,"NLM System Administration/Programming Access: Provides an NLM Administrative/Programming Level, ultimate rights to the system, required for its management, development, and for assigning appropriate rights to users.",<TRUE>
+True,True,True,686,"The ELSS Report Types to be transmitted from a vessel are: Departure (DEP), Fishing Activity (FAR), Relocation of Catch (RLC), Transhipment (TRA), Entry into Zone (COE), Exit from Zone (COX), Control Point Area (GBRCON), Discard (DIS), Prior Notification of Arrival to Port (PNO), End of Fishing (EOF), Return to Port (RTP), Landing Declaration (LAN).",<TRUE>
+False,False,True,163,All the possible configuration changes are shown in REF _Ref504962431 Figure 3‑2.,<FALSE>
+True,True,True,880,Keeps an audit trail of all actions.,<TRUE>
+True,False,False,1481,See Sections 7.4.4 and 7.5 for more details on specific policy areas.,<FALSE>
+True,True,True,406,During start up the FCP watchdog timer shall (3.3.2.45) be active.,<TRUE>
+True,True,True,855,Keeps an audit trail of all actions.,<TRUE>
+True,True,True,389,"On each ICP/PMC1553, the FTPP system shall (3.3.2.34) configure the Radstone firmware to perform the IBIT tests shown in Table 3.3.2.3, ICP/PMC1553 IBIT Table.",Answer: <TRUE>
+True,True,True,141,"The presence test shall [SRS184] also ascertain that all processors are executing the same 50 Hz, 10 Hz and 1 Hz frames.",<TRUE>
+True,False,False,1398,"Lack of standards for file types (e.g., e-books).",<FALSE>
+True,True,True,195,"During alignment, Redundancy Management shall [SRS126] update MET (and, by extension, SEP).",<TRUE>
+True,True,True,524,Each interrupt shall (3.4.1.2.7) be preceded by the FCP writing the information listed in 3.4.1.1.1-6 to a shared memory block over the VME backplane bus to its counterpart ICP.,<TRUE>
+True,True,True,471,"The Memory Management software shall (3.3.8.2) periodically ""scrub"" volatile and read/write memory in the FCP.",<TRUE>
+True,True,True,722,All deletions must be easily identifiable within the ELSS user interface.,<TRUE>

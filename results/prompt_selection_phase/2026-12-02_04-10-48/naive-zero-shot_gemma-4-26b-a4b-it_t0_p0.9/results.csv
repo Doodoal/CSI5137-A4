@@ -1,0 +1,31 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,600,"Once an Center is selected, the user shall be able to select a CCTV from a list and provide the following information: Target CCTV, Device control including, Pan, Tilt, Zoom.",<TRUE>
+True,True,True,63,Tasks in a rate group must suspend on a scheduler API call at the top of their execution loop.,<TRUE>
+True,True,True,1017,Provides full text searching.,<TRUE>
+False,True,False,1173,"status codes - a frequency table of status codes, with options to show breakdown by host, domain, crawl, etc.",<TRUE>
+True,False,False,1442,"Other intermediary versions may be discarded, and in some cases all versions may need to be retained.",<FALSE>
+True,True,True,629,The workflow system shall have a configurable management strategy for migration from ARCs to WARCs.,<TRUE>
+True,True,True,658,It shall be possible to repackage WARC files by filtering records based on MIME-Types.,<TRUE>
+True,True,True,724,"The ELSS must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report.",<TRUE>
+True,True,True,11,"The FCP shall [SRS297] wait up to 15 seconds, after configuring the ICP virtual groups, for communication to start from the ICP. ",<TRUE>
+False,False,True,631,Migration configurations can be built with a Web User Interface.,<FALSE>
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,<TRUE>
+True,True,True,414,The Scheduler shall (3.3.4.5) place processing time bounds on all rate groups to ensure that no rate group monopolizes the FCC's processor.,<TRUE>
+True,True,True,222,FTSS shall [SRS304] provide status data to the application about each FCC-MPCC RS-422 link to the CTC used for command data.,<TRUE>
+True,False,False,1247,"Although the system to be developed is a “proof of concept” system intended to help Homeowner Inc. to make marketing and development decisions, the following sections describe operational environment concerns and constraints; some of them are related to issues of long-term production and marketing of a DigitalHome product.",<FALSE>
+False,False,True,728,Once operational the UK XML/XSD allows for a test message to be sent to the UK fisheries administrations’ ERS system.,<FALSE>
+False,True,False,1447,NLM will assign permanence ratings to objects stored in the NLM Digital Repository.,<TRUE>
+False,False,True,1008,Access conditions may be specific to a digital object.,<FALSE>
+False,True,False,1379,"General public, including both United States users and international users. ",<TRUE>
+True,True,True,922,"Audits system operations, performance and usage.",<TRUE>
+True,False,False,1257,"Section 1 - Scope: identifies the CSCI that this specification pertains to, provides an overview of FTSS, and provides an overview of this specification.",<FALSE>
+True,True,True,626,"The tools shall provide logging facilities, for example, to follow command progression, i.e. process duration, output levels, etc.",<TRUE>
+True,True,True,449,It shall (3.3.5.22) be possible to perform voted VMEbus resets via the NEs.,<TRUE>
+True,True,True,145,RAM scrub shall [SRS043] actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM.,<TRUE>
+True,True,True,607,"Once an Center is selected, the user shall be able to select a Dynamic Lane from a list and provide the following information: Target Dynamic Lane, Plan.",<TRUE>
+True,True,True,504,Load modules of the four FCPs shall (3.3.11.1) be identical.,<TRUE>
+False,True,False,1117,Will facilitate circulation and sharing of all useful information between this project and other ongoing relevant work on WARC usage run by the IIPC Preservation WG and the IIPC Technical Committee.,<TRUE>
+True,True,True,466,Communications services shall (3.3.6.13) provide a version of Immediate Message Services between rate groups within the FCP that bypasses the NE and that can be used to control and monitor inter-rate group communications.,<TRUE>
+True,True,True,57,The scheduler shall [SRS037] provide a method to schedule tasks at a set rate and in a set order within the rate group.,<TRUE>
+True,True,True,888,Maintains the integrity of the Data Management database which contains both metadata and system information.,<TRUE>
+True,True,True,812,The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read. ,<TRUE>

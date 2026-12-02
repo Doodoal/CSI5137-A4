@@ -1,0 +1,91 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,600,"Once an Center is selected, the user shall be able to select a CCTV from a list and provide the following information: Target CCTV, Device control including, Pan, Tilt, Zoom.","The sentence uses the modal ""shall"" to specify a testable system capability allowing the user to select a CCTV and provide specific control inputs (Pan, Tilt, Zoom).
+
+<TRUE>"
+True,True,True,63,Tasks in a rate group must suspend on a scheduler API call at the top of their execution loop.,"The sentence uses the modal verb ""must"" to specify a mandatory behavior of the system's software tasks during execution, which can be directly verified through testing.
+
+<TRUE>"
+True,True,True,1017,Provides full text searching.,"The sentence specifies a concrete system capability (full-text search) that the system must provide.
+
+<TRUE>"
+False,True,False,1173,"status codes - a frequency table of status codes, with options to show breakdown by host, domain, crawl, etc.","This sentence specifies a concrete feature and data specification that the system must provide (a frequency table of status codes with breakdown filtering options), which is testable functionality.
+
+<TRUE>"
+True,False,False,1442,"Other intermediary versions may be discarded, and in some cases all versions may need to be retained.","This sentence expresses permissive possibilities and conditional outcomes (""may be discarded"", ""may need to be retained"") rather than prescribing a firm, testable behavior or function that the system must perform.
+
+<FALSE>"
+True,True,True,629,The workflow system shall have a configurable management strategy for migration from ARCs to WARCs.,"The sentence uses the modal verb ""shall"" to prescribe a specific, testable capability for the workflow system regarding a configurable management strategy.
+
+<TRUE>"
+True,True,True,658,It shall be possible to repackage WARC files by filtering records based on MIME-Types.,"The sentence uses the modal ""shall"" to prescribe a specific capability that the system must provide (repackaging WARC files via MIME-Type filtering), which is concrete and testable.
+
+<TRUE>"
+True,True,True,724,"The ELSS must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report.","The sentence specifies a mandatory functional behavior of the system (ELSS) using the modal verb ""must"" and describes a testable requirement.
+
+<TRUE>"
+True,True,True,11,"The FCP shall [SRS297] wait up to 15 seconds, after configuring the ICP virtual groups, for communication to start from the ICP. ","The sentence uses the modal verb ""shall"" to specify a concrete, testable timing constraint and behavior required of the system (FCP).
+
+<TRUE>"
+True,True,True,631,Migration configurations can be built with a Web User Interface.,"The sentence specifies a concrete feature and system capability, indicating that the system provides a Web User Interface for building migration configurations, which can be verified through acceptance testing.
+
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"The sentence uses the modal verb ""must"" to specify a mandatory data transmission behavior of the system, which can be verified with an acceptance test.
+
+<TRUE>"
+True,True,True,414,The Scheduler shall (3.3.4.5) place processing time bounds on all rate groups to ensure that no rate group monopolizes the FCC's processor.,"The sentence uses the modal verb ""shall"" to prescribe a concrete, testable functional behavior that the system's Scheduler must perform.
+
+<TRUE>"
+True,True,True,222,FTSS shall [SRS304] provide status data to the application about each FCC-MPCC RS-422 link to the CTC used for command data.,"The sentence uses the modal verb ""shall"" to prescribe a specific capability of the FTSS system (providing status data about the RS-422 link), which is a concrete and testable functional requirement.
+
+<TRUE>"
+True,False,False,1247,"Although the system to be developed is a “proof of concept” system intended to help Homeowner Inc. to make marketing and development decisions, the following sections describe operational environment concerns and constraints; some of them are related to issues of long-term production and marketing of a DigitalHome product.","This sentence provides meta-information about the document structure and background context (""the following sections describe...""), rather than prescribing concrete system capabilities or behaviors.
+
+<FALSE>"
+True,True,True,728,Once operational the UK XML/XSD allows for a test message to be sent to the UK fisheries administrations’ ERS system.,"The sentence describes a specific functional capability of the system (allowing test messages to be sent to the ERS system), which can be verified through acceptance testing.
+
+<TRUE>"
+False,True,False,1447,NLM will assign permanence ratings to objects stored in the NLM Digital Repository.,"The sentence describes a concrete behavior that the NLM system must perform (assigning permanence ratings to stored objects), making it a testable functional capability of the system.
+
+<TRUE>"
+False,False,True,1008,Access conditions may be specific to a digital object.,"The sentence is a descriptive statement about a domain rule or data model property using the permissive modal ""may"", rather than a prescriptive capability or constraint on the system that can be directly tested.
+
+<FALSE>"
+True,False,False,1379,"General public, including both United States users and international users. ","This text describes a target user class or audience rather than a system capability, behaviour, or constraint. Therefore, it is an actor/user description and not a system requirement.
+
+<FALSE>"
+True,True,True,922,"Audits system operations, performance and usage.","The text is a capability fragment specifying functional behavior that the system performs (auditing operations, performance, and usage), which can be tested.
+
+<TRUE>"
+True,False,False,1257,"Section 1 - Scope: identifies the CSCI that this specification pertains to, provides an overview of FTSS, and provides an overview of this specification.","This sentence is document scaffolding that describes what the section contains rather than specifying a capability or behavior of the system itself.
+
+<FALSE>"
+True,True,True,626,"The tools shall provide logging facilities, for example, to follow command progression, i.e. process duration, output levels, etc.","The sentence uses the prescriptive modal ""shall"" to specify a mandatory capability (logging facilities) that the tools must provide, which is a testable system requirement.
+
+<TRUE>"
+True,True,True,449,It shall (3.3.5.22) be possible to perform voted VMEbus resets via the NEs.,"The sentence uses the modal verb ""shall"" to prescribe a specific functional capability that the system must support (performing voted VMEbus resets via the NEs), making it a testable requirement.
+
+<TRUE>"
+True,True,True,145,RAM scrub shall [SRS043] actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM.,"The sentence uses the mandatory modal ""shall"" to prescribe specific, testable behavior for the system's RAM scrub function.
+
+<TRUE>"
+True,True,True,607,"Once an Center is selected, the user shall be able to select a Dynamic Lane from a list and provide the following information: Target Dynamic Lane, Plan.","The sentence uses the normative phrase ""shall be able to"" to specify a concrete functionality and UI capability provided by the system, which can be verified with an acceptance test.
+
+<TRUE>"
+True,True,True,504,Load modules of the four FCPs shall (3.3.11.1) be identical.,"The sentence uses the modal verb ""shall"" to prescribe a testable property that the system's load modules must possess.
+
+<TRUE>"
+True,False,False,1117,Will facilitate circulation and sharing of all useful information between this project and other ongoing relevant work on WARC usage run by the IIPC Preservation WG and the IIPC Technical Committee.,"This sentence describes a project-level goal or scope statement regarding collaboration and information sharing between projects, rather than a testable capability or behavior required of the system itself.
+
+<FALSE>"
+True,True,True,466,Communications services shall (3.3.6.13) provide a version of Immediate Message Services between rate groups within the FCP that bypasses the NE and that can be used to control and monitor inter-rate group communications.,"The sentence uses the modal ""shall"" to prescribe a specific capability (""provide a version of Immediate Message Services..."") that the system's communication services must perform, making it a testable system requirement.
+
+<TRUE>"
+True,True,True,57,The scheduler shall [SRS037] provide a method to schedule tasks at a set rate and in a set order within the rate group.,"The sentence explicitly uses ""shall"" to prescribe a functional capability of the scheduler component, which is a testable requirement on the system.
+
+<TRUE>"
+True,True,True,888,Maintains the integrity of the Data Management database which contains both metadata and system information.,"This statement describes a capability and responsibility of the system—maintaining the integrity of a specific database—and presents a testable system function.
+
+<TRUE>"
+True,True,True,812,The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read. ,"The sentence uses ""shall"" to prescribe specific required content that must be included in the delivered user documentation.
+
+<TRUE>"

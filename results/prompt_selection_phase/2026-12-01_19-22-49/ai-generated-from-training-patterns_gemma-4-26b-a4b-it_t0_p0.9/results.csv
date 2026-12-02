@@ -1,0 +1,151 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,363,The NE shall (3.2.3.2.3) support at least 6 virtual groups.,"The sentence uses the modal ""shall"" to prescribe a specific capability (supporting at least 6 virtual groups) for the system component ""NE"", which is a testable requirement.
+
+<TRUE>"
+True,True,True,320,The operating temperature range for the prototype NEs shall (3.2.3.1.1.3) be from 0 to 32.2º C at the inlet to the cooling fans.,"The sentence uses the modal ""shall"" to prescribe a specific, testable property (the operating temperature range) for a system component (the prototype NEs).
+
+<TRUE>"
+True,True,True,324,It shall (3.2.3.1.2.2) be able to be installed in an Air Transportable Rack (ATR) Chassis with .8 pitch spacing card slots.,"The sentence uses the modal ""shall"" to prescribe a specific physical capability and property of the system, which is a testable requirement.
+
+<TRUE>"
+True,True,True,332,Test points shall (3.2.3.1.2.10) be made available at the P2 connector for examining the operational status of the NE.,"The sentence uses the modal ""shall"" to prescribe a specific physical or functional property of the system (the availability of test points at a specific connector), which is a testable requirement.
+
+<TRUE>"
+True,False,False,1469,"Each approach focuses on all types of materials in the Library’s collections including but not limited to printed monographs and journals, manuscripts and archives, prints and photographs, and audiovisuals.","The sentence describes the scope or focus of various ""approaches"" rather than prescribing a specific capability, behavior, or property of a software system. It functions as background or scope information rather than a requirement.
+
+<FALSE>"
+True,True,True,917,Submission volumes and schedules are managed and monitored.,"The sentence specifies a concrete system capability and behavior using the present tense, describing what the system does.
+
+<TRUE>"
+True,True,True,513,"Finally, for software exceptions only, the FTPP system shall (3.3.12.3) then “jump back” to the initialization point for the offending task.","The sentence uses the modal ""shall"" to prescribe a specific behavior of the FTPP system in response to software exceptions, which is a testable system capability.
+
+<TRUE>"
+True,True,True,43,"The scheduler shall [SRS027] give tasks priority values according to their rate - the higher the rate, the higher the priority.","The sentence uses the modal ""shall"" to prescribe a specific rule for the system component (the scheduler), which defines a concrete behavior that can be tested.
+
+<TRUE>"
+True,True,True,210,Support Services shall [SRS299] switch to the redundant MPCC device to continue telemetry and/or remote commanding operations. Note that there are only two CTCs. CTC1 is connected to FCC1 and FCC3. CTC2 is connected to FCC2 and FCC4.,"The text contains a prescriptive ""shall"" statement that specifies a system capability (switching to a redundant device), which is a clear requirement.
+
+<TRUE>"
+True,False,False,1348,Preserving digital material presents a different set of technological challenges from those of preserving analog material. ,"The sentence provides background information and context regarding the nature of digital preservation rather than prescribing a specific system capability, behavior, or property.
+
+<FALSE>"
+True,True,True,238,"FTSS shall [SRS226] provide ""immediate"" message passing services in the form of ""pipes"".","The sentence uses the modal ""shall"" to prescribe a specific capability (message passing services via ""pipes"") that the system (FTSS) must provide.
+
+<TRUE>"
+True,True,True,58,The scheduler shall [SRS198] execute all the tasks in each of the rate groups that have been installed in the current mode.,"The sentence uses the modal ""shall"" to prescribe a specific behavior of a system component (the scheduler), which is a testable functional requirement.
+
+<TRUE>"
+True,False,False,1331,Prepared by the NLM Digital Repository Working Group,"The sentence identifies the authors of the document and does not prescribe any system capability, behavior, or property.
+
+<FALSE>"
+True,True,True,878,Monitors and ensures that AIPs are not corrupted during transfers.,"The sentence describes a concrete system capability and behavior (monitoring and ensuring data integrity) in the present tense, which is a testable requirement.
+
+<TRUE>"
+True,False,False,1228,"Although the general user is not familiar with the technical features of the DH system, he/she is familiar with the use of a web interface and can perform simple web operations (logging in and logging out, browsing web pages, and submitting information and requests via a web interface).","The sentence describes the user's characteristics and existing knowledge (actor description/background context) rather than prescribing a specific behavior, capability, or property of the system.
+
+<FALSE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"The sentence describes the high-level purpose or scope of the repository/document rather than prescribing a specific, testable system capability or behavior.
+
+<FALSE>"
+True,False,False,1265,Section 3.6 identifies the adaptation requirements.,"The sentence describes the structure and content of the document itself rather than prescribing a capability or behavior of the system.
+
+<FALSE>"
+True,True,True,308,The NE shall (3.2.2.7.1) place a timestamp in the input information block of each packet successfully delivered to an FCP or ICP.,"The sentence uses the modal ""shall"" to prescribe a specific, testable behavior for the NE (a system component) regarding data handling.
+
+<TRUE>"
+True,True,True,565,"The Center shall support the following status information about each Dynamic Lane: Network identifier (owner of dynamic lane), Link Identifier, Dynamic Lane Identifier, Dynamic Lane Name, Indicator Status, Failure State, Plan, Type, Transition Time.","The sentence uses the modal ""shall"" to prescribe a specific capability of the system (""The Center"") and provides a detailed list of data fields, which constitutes a concrete data specification.
+
+<TRUE>"
+True,True,True,142,Continuous BIT shall [SRS096] diagnose the faulty FCR within 1 second after detecting a failure.,"The sentence uses the modal ""shall"" to prescribe a specific functional behavior and timing constraint for the Continuous BIT system component. It is a testable statement describing a system capability.
+
+<TRUE>"
+False,False,True,980,Provides advice on the application of these IP designs and migration plans to specific repository holdings and submissions.,"The sentence lacks a subject and describes a high-level service or purpose (""Provides advice..."") rather than a specific, testable system behavior or property. It functions as a summary or a description of a service's scope.
+
+<FALSE>"
+True,False,False,1412,As new standards are developed NLM will need to review them for use by the repository.,"The sentence describes an obligation on the organization (NLM) to perform a manual review process, rather than a capability or behavior of the software system itself.
+
+<FALSE>"
+True,True,True,909,Keeps an audit trail of all actions.,"The sentence specifies a concrete system capability (maintaining an audit trail) using a present-tense capability fragment, which is a valid form of a requirement.
+
+<TRUE>"
+True,False,False,1370,A crucial feature of a digital repository created and maintained by NLM will be providing the various access levels required by the different types of users. ,"The sentence is a high-level overview statement that introduces a capability rather than prescribing a specific, testable requirement.
+
+<FALSE>"
+True,True,True,84,"Communication services shall [SRS048] provide ""immediate"" message passing services in the form of ""pipes"". ","The sentence uses the modal ""shall"" to prescribe a specific capability (message passing services via ""pipes"") that the system's communication services must provide.
+
+<TRUE>"
+True,False,False,1281,"The following documents of the exact issue shown, or current issue if not shown, form a part of this specification to the extent specified herein. ","The sentence describes the scope and composition of the specification document itself rather than prescribing any behavior, capability, or property of the system.
+
+<FALSE>"
+True,True,True,702,The ELSS must provide Electronic Logbook data for transmission to the UK fisheries administrations’ ERS system in accordance with the frequency requirements defined below (Section 5.1).,"The sentence uses the modal ""must"" to prescribe a specific capability of the system (ELSS) to provide data for transmission.
+
+<TRUE>"
+True,False,False,1273,Section 3.14 identifies training-related requirements.,"The sentence describes the structure and content of the document itself rather than prescribing a capability or behavior of the system.
+
+<FALSE>"
+True,False,False,1503,IEEE - Institute of Electrical and Electronic Engineers.,"The text is an acronym expansion/definition and does not prescribe any system behavior, capability, or property.
+
+<FALSE>"
+True,True,True,939,"Develops multiple preservation strategies dependent upon, and specific to, the nature of digital material.","The sentence is a capability fragment that describes a specific function or behavior of the system (developing preservation strategies), which is a recognized form of a requirement.
+
+<TRUE>"
+True,True,True,741,"Product MUST provide data capture screens for the entry C of the logbook, transhipment and landing declaration data that is required to be transmitted to the UK fisheries administrations’ ERS system.","The sentence uses the strong modal ""MUST"" to prescribe a specific capability (data capture screens) that the product must provide.
+
+<TRUE>"
+True,True,True,864,Recognizes and documents relations among files.,"The sentence describes a specific system capability and behavior using present-tense verbs, which qualifies as a requirement according to the provided rules.
+
+<TRUE>"
+True,False,False,1242,"As part of the final project report the development team will describe their efforts to minimize costs, including price comparisons between DH elements and comparable/competitive elements.","The sentence describes an obligation on the development team to complete a project report, rather than a capability, behavior, or property of the software system itself.
+
+<FALSE>"
+True,True,True,835,"Other problems will allow rejection of entire package or part of a package, depending on content.","The sentence describes a specific system behavior/rule regarding how the system handles certain conditions (rejection of packages). A tester could verify this behavior by checking if the system correctly rejects either the whole or part of a package based on the content of the ""problems.""
+
+<TRUE>"
+True,True,True,494,The SEP shall (3.3.10.15) be able to increment to at least 1 day without rolling over.,"The sentence uses the modal ""shall"" to prescribe a specific capability of the system (the SEP), which is a testable behavior.
+
+<TRUE>"
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,"The sentence is a narrative statement that provides context or background rather than prescribing a specific, testable system behavior or capability.
+
+<FALSE>"
+True,True,True,1000,"NLM System Administration/Programming Access: Provides an NLM Administrative/Programming Level, ultimate rights to the system, required for its management, development, and for assigning appropriate rights to users.","The text describes a system capability (the provision of a specific access level with specific rights), which functions as a capability fragment.
+
+<TRUE>"
+True,True,True,686,"The ELSS Report Types to be transmitted from a vessel are: Departure (DEP), Fishing Activity (FAR), Relocation of Catch (RLC), Transhipment (TRA), Entry into Zone (COE), Exit from Zone (COX), Control Point Area (GBRCON), Discard (DIS), Prior Notification of Arrival to Port (PNO), End of Fishing (EOF), Return to Port (RTP), Landing Declaration (LAN).","The sentence specifies the exact data content (the specific ELSS Report Types) that the system must support for transmission, which constitutes a data specification.
+
+<TRUE>"
+False,False,True,163,All the possible configuration changes are shown in REF _Ref504962431 Figure 3‑2.,"The sentence is a reference to a figure within the documentation rather than a prescription of system behavior or capability.
+
+<FALSE>"
+True,True,True,880,Keeps an audit trail of all actions.,"The sentence specifies a concrete system capability (maintaining an audit trail) using a present-tense capability fragment, which is a valid form of a requirement.
+
+<TRUE>"
+True,False,False,1481,See Sections 7.4.4 and 7.5 for more details on specific policy areas.,"The sentence is a cross-reference to other sections of the document, which falls under the category of document scaffolding and statements about the document rather than a prescription of system behavior.
+
+<FALSE>"
+True,True,True,406,During start up the FCP watchdog timer shall (3.3.2.45) be active.,"The sentence uses the modal ""shall"" to prescribe a specific state (being active) for a system component (the FCP watchdog timer) during a specific event (start up), which is a testable system requirement.
+
+<TRUE>"
+True,True,True,855,Keeps an audit trail of all actions.,"The sentence specifies a concrete system capability (maintaining an audit trail) using a present-tense capability fragment, which is a valid form of a requirement.
+
+<TRUE>"
+True,True,True,389,"On each ICP/PMC1553, the FTPP system shall (3.3.2.34) configure the Radstone firmware to perform the IBIT tests shown in Table 3.3.2.3, ICP/PMC1553 IBIT Table.","The sentence uses the modal ""shall"" to prescribe a specific, testable behavior of the FTPP system, which is a clear indication of a requirement.
+
+<TRUE>"
+True,True,True,141,"The presence test shall [SRS184] also ascertain that all processors are executing the same 50 Hz, 10 Hz and 1 Hz frames.","The sentence uses the modal ""shall"" to prescribe a specific functional behavior for the ""presence test"" component of the system, which is a concrete and testable requirement.
+
+<TRUE>"
+True,False,False,1398,"Lack of standards for file types (e.g., e-books).","The sentence describes a problem or a piece of background context (the absence of standards) rather than prescribing a specific capability, behavior, or property that the system must possess.
+
+<FALSE>"
+True,True,True,195,"During alignment, Redundancy Management shall [SRS126] update MET (and, by extension, SEP).","The sentence uses the modal ""shall"" to prescribe a specific behavior (updating MET and SEP) for a system component (Redundancy Management) during a specific state (alignment).
+
+<TRUE>"
+True,True,True,524,Each interrupt shall (3.4.1.2.7) be preceded by the FCP writing the information listed in 3.4.1.1.1-6 to a shared memory block over the VME backplane bus to its counterpart ICP.,"The sentence uses the modal ""shall"" to prescribe a specific, testable behavior of the system components (FCP and ICP) regarding data transfer and interrupt handling.
+
+<TRUE>"
+True,True,True,471,"The Memory Management software shall (3.3.8.2) periodically ""scrub"" volatile and read/write memory in the FCP.","The sentence uses the modal ""shall"" to prescribe a specific, testable behavior (periodically scrubbing memory) for a system component (the Memory Management software).
+
+<TRUE>"
+True,True,True,722,All deletions must be easily identifiable within the ELSS user interface.,"The sentence uses the modal ""must"" to prescribe a specific property of the system's user interface regarding how deletions are presented.
+
+<TRUE>"

@@ -1,0 +1,3 @@
+name,prompt,model,temperature,top_p,reasoning_effort,params,accuracy,precision,recall,f1_score,tp,fp,fn,tn,total,skipped,unavailable
+ai-generated-from-training-patterns_gemma-4-26b-a4b-it_t0_p0.9,../prompts/ai-generated-from-training-patterns.txt,gemini/gemma-4-26b-a4b-it,0,0.9,default,{},0.8585858585858586,0.8571428571428571,0.8888888888888888,0.8727272727272727,48,8,6,37,99,0,1
+naive-zero-shot_gemma-4-26b-a4b-it_t0_p0.9,../prompts/naive-zero-shot.txt,gemini/gemma-4-26b-a4b-it,0,0.9,default,{},0.75,0.704225352112676,0.9259259259259259,0.7999999999999999,50,21,4,25,100,0,0

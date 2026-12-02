@@ -1,0 +1,61 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,1224,The prototype DH software system will be situated in a simulated environment. ,"This sentence describes the deployment context and scope of the prototype rather than prescribing a concrete, testable capability or behaviour of the system. Its use of ""will"" is informative background about the operating environment, not a requirement.
+<FALSE>"
+True,True,True,792,The month report shall provide a section that indicates the periods of time when the DH System was not in operation..,"This sentence uses the mandatory modal verb ""shall"" to specify concrete, testable content that a system-generated report must include.
+<TRUE>"
+True,True,True,493,"The SEP shall (3.3.10.14) have a resolution of 20 msec. for 50 Hz tasks, 100 msec for 10 Hz tasks, and 1 second for 1 Hz tasks.","The sentence uses ""shall"" to prescribe a concrete, testable timing resolution property for the SEP system component across different task frequencies.
+<TRUE>"
+True,True,True,662,"Repackaging will allow pre and post record, file and job operations","This sentence prescribes a concrete, testable system capability using ""will allow,"" specifying that the repackaging feature must support pre and post record, file, and job operations.
+<TRUE>"
+True,True,True,477,"Even though memory scrubbing is performed locally and the errors would not be congruent, the recording of errors shall (3.3.8.10) be congruent.","This sentence uses the mandatory modal verb ""shall"" (along with a requirement identifier) to prescribe a specific, testable system behaviour regarding how errors are recorded. It describes the delivered system itself and does not fall under any exclusions.
+<TRUE>"
+True,False,False,1494,DOT - Department of Transportation.,"This is an acronym definition (glossary entry) rather than a prescriptive statement about system behaviour or capabilities.
+<FALSE>"
+True,True,True,670,"Provide a ‘‘diff‘‘ tool to compare WARC sets based on defined criteria (e.g., timestamp, hostname, etc.).","This sentence is an imperative capability statement prescribing a concrete tool and functionality the delivered system must provide, which is testable.
+<TRUE>"
+True,True,True,922,"Audits system operations, performance and usage.","This is a capability bullet that prescribes a concrete system function (auditing operations, performance, and usage) rather than document scaffolding or background context.
+<TRUE>"
+False,False,True,963,"NLM monitors information standards, including metadata standards and data interface standards.","This sentence describes an ongoing organizational activity of NLM (background/business context) rather than prescribing a testable capability or behaviour of a delivered software system.
+<FALSE>"
+True,True,True,280,"The ISYNC procedure shall (3.2.2.3.4) terminate when all 5 NEs are synchronized, four NEs are synchronized (when only four NEs are powered), or after the time-out period.","This sentence uses the mandatory modal verb ""shall"" to specify concrete, testable termination conditions for a system procedure (the ISYNC procedure). It directly prescribes required system behaviour and does not fall under any exclusion categories.
+<TRUE>"
+True,False,False,1099,"In parallel, Hanzo have developed an extension to WARC Tools that provides full-text and metadata search of WARC files, known as “Search Tools”, which is also available as free software, here: http://code.google.com/p/search-tools/  .","This sentence provides background information about an existing external tool (""Search Tools"") developed by Hanzo and where to find it, rather than prescribing a capability or behaviour for the system under specification.
+<FALSE>"
+True,True,True,829,"Conversion needs only to preserve content, not the look, feel and experience of the original.","This sentence uses prescriptive language (""needs ... to"") to specify a concrete functional criterion for the system's conversion capability, defining what must be preserved.
+<TRUE>"
+True,False,False,1222,"The product is based on the Digital Home High Level Requirements Definition [HLRD 2010] is intended as a prototype, which will allow business decisions to be made about future development of a commercial product. ","This sentence describes the background, purpose, and business context of the product (being a prototype to inform future commercial development) rather than prescribing a testable system capability or behaviour.
+<FALSE>"
+True,True,True,211,Support Services shall [SRS242] continue to close and reopen a faulty MPCC device until status shows that the device has recovered.,"This sentence uses the mandatory modal verb ""shall"" along with a requirement identifier ([SRS242]) to prescribe a concrete, testable behavior of the Support Services subsystem.
+<TRUE>"
+False,False,True,12,The application can use this time on the ICP to initialize I/O boards.,"This sentence uses the permissive modal ""can"" to provide an informative note or design suggestion about what the application is able to do during a previously mentioned time interval, rather than prescribing a mandatory, testable system requirement.
+<FALSE>"
+True,False,False,1296,"Fault Containment Region (FCR) – A set of hardware that meets the following criteria: Electrical Isolation, Independent Power, Independent Clocking and, if necessary, physical separation. ","This sentence is a glossary definition explaining the term ""Fault Containment Region (FCR)"" rather than prescribing a system capability or behaviour. Definitions and glossary entries are not requirements.
+<FALSE>"
+True,True,True,618,The C2C shall be able to operate in test mode. ,"The sentence uses the mandatory modal verb ""shall"" to prescribe a specific, testable capability of the system (C2C) to operate in test mode.
+<TRUE>"
+True,True,True,676,The ELSS must capture all data necessary for recording the fishing activities undertaken by a UK fishing vessel.,"The sentence uses the strong modal verb ""must"" to prescribe a core capability of the system (the ELSS) regarding data capture. It describes what the delivered system is expected to do rather than serving as background, narration, or an obligation on people.
+<TRUE>"
+True,True,True,866,Transfers the AIPs to Archival Storage.,"This present-tense capability fragment specifies a concrete system function (transferring AIPs to Archival Storage) that can be tested against the delivered system.
+<TRUE>"
+True,True,True,287,"If no new NE is observed, the functioning NEs shall (3.2.2.4.6) return to the operational mode within 500 microseconds.","The sentence uses the mandatory modal ""shall"" (along with a requirement reference) to specify a concrete, testable timing behaviour for the system components (""the functioning NEs"").
+<TRUE>"
+False,True,False,1131,Migration tool to migrate content from a collection of ARC files to WARC files.,"This sentence is a capability fragment specifying a concrete tool and functionality the system must provide (migrating content from ARC files to WARC files), which is testable against the delivered system.
+<TRUE>"
+True,True,True,936,Keeps an audit trail of all actions.,"This is a present-tense capability fragment that specifies a concrete, testable system behaviour (maintaining an audit trail of all actions).
+<TRUE>"
+True,True,True,54,The FTSS software shall [SRS278] provide an API call that provides the application program the minor frame number.,"The sentence uses the modal verb ""shall"" (along with an explicit requirement identifier `[SRS278]`) to prescribe a concrete, testable capability of the FTSS software.
+<TRUE>"
+True,False,False,1509,MDSS - Maintenance Decision Support System.,"This text is an acronym definition/glossary entry explaining what ""MDSS"" stands for, rather than a prescriptive statement about system behaviour or capabilities.
+<FALSE>"
+True,False,False,1116,Will provide ARC files as test data.,"This sentence describes a project or stakeholder commitment to supply test data rather than a capability or behaviour of the delivered system. Because it is an obligation on people/the project rather than a system specification, it is not a requirement.
+<FALSE>"
+True,True,True,534,The FTSS software shall (3.4.2.8) deliver to the requisite NASA application program commands received from both CTCs.,"The sentence uses the mandatory modal verb ""shall"" with the system (""The FTSS software"") as the subject to prescribe a concrete, testable behavior: delivering commands received from both CTCs to the requisite NASA application program.
+<TRUE>"
+True,True,True,745,Product MUST use English (UK) localization for all UK C Electronic Logbook features.,"The sentence uses the mandatory modal ""MUST"" with the product as the subject to specify a concrete, testable localization property for specific features.
+<TRUE>"
+True,False,False,1069,The TxDOT C2c project initially connected the DFW TxDOT Traffic Management Centers (TMCs). ,"This sentence is a past-tense background statement describing the history of the project rather than prescribing a system capability or behaviour. It provides context and is not testable as a requirement.
+<FALSE>"
+False,False,True,711,"It is recognised that communications methods, other than email, are available for data transmission. ","This sentence is an informative background statement acknowledging a general fact about available communication methods rather than prescribing any specific capability or behaviour for the system. It is not testable against the delivered system.
+<FALSE>"
+True,True,True,597,"Once an Center is selected, the user shall be able to select a DMS from a list and provide the following information: Target DMS, Message to be displayed, Beacons On/Off.","The sentence uses the modal phrase ""the user shall be able to"" to prescribe a concrete, testable system capability and specific input fields. It describes expected system functionality rather than background or document scaffolding.
+<TRUE>"

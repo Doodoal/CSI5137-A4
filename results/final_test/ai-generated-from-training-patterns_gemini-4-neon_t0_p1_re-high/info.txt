@@ -1,0 +1,9 @@
+Name: ai-generated-from-training-patterns_gemini-4-neon_t0_p1_re-high
+Prompt: ../prompts/ai-generated-from-training-patterns.txt
+Model: gemini/gemini-4-neon
+Temperature: 0
+Top-p: 1
+Params: {"reasoning_effort": "high"}
+Evaluated: 1534
+Skipped rows (unparsable answer): []
+Unavailable rows (model busy): []

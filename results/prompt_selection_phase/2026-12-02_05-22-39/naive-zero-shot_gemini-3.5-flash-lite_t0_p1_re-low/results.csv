@@ -1,0 +1,89 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,1330,Policies and Functional Requirements Specification,<FALSE>
+True,True,True,1031,Provides quick response time.,<TRUE>
+True,True,True,455,FTSS shall (3.3.5.37) provide an API call which allows the application to take an FCR out of the permanently failed state and place it back in the initial recovery state.,<TRUE>
+True,True,True,283,An NE that fails to synchronize with other NEs during ISYNC after a pre-defined time-out period shall (3.2.2.4.1) then enter TNR microcode.,<TRUE>
+True,True,True,793,"Displays of environmental conditions (temperature, humidity, contact sensors and power switches) shall be updated at least every two seconds.",<TRUE>
+True,True,True,813,This shall include information on limitations and constraints on parameter settings and sensor reading accuracy.,"The text uses the modal verb ""shall,"" which is standard in specifications and standards to denote a mandatory provision.
+
+<TRUE>"
+True,True,True,855,Keeps an audit trail of all actions.,<TRUE>
+True,False,False,1530,The arrows in this diagram do not indicate data flows; they show the subject-object orientation of the relationship.,<FALSE>
+True,True,True,699,"Generation of hard copies of the Electronic Logbook required when fishing in 3rd country or Regional Fisheries waters, e.g. NAFO, Faroese and Norwegian waters.",<TRUE>
+True,True,True,496,"Following a processor recovery, during which time is frozen, the FTSS software shall (3.3.10.17) account for the frozen time and update SEP to its proper value.",<TRUE>
+True,True,True,951,Keeps an audit trail of all actions.,<TRUE>
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,<TRUE>
+False,False,True,170,"Note that the NE is allowed to remain in the configuration and no recovery will take place. Note also that the failed NEFU could be diagnosed using any method, including (but not limited to) ICP presence test, or NE syndrome analysis.",<FALSE>
+False,False,True,20,This will allow the interrupt handler to initiate normal activities.,"To determine if the text is a requirement, let's analyze its phrasing:
+- The sentence uses ""This will allow..."", which describes a future state, capability, or consequence of a design/implementation. 
+- Requirements typically use mandatory modal verbs such as ""shall"", ""must"", or sometimes ""should"". 
+- ""Will"" usually indicates a statement of fact, description, or design rationale rather than a binding requirement (which would typically be phrased as ""The system shall allow..."" or ""The interrupt handler shall initiate..."").
+
+Therefore, this text is descriptive (explaining what a mechanism does) rather than a strict requirement.
+
+Answer: <FALSE>"
+True,True,True,398,"If the failed FCP has not synced in 2.5 seconds, after the surviving triplex has detected the loss of the FCP, then the surviving triplex shall (3.3.2.6) send a voted VMEbus reset through the NE to the failed FCP.",<TRUE>
+True,False,False,1341,Dozens of digital collections which require long-term management and preservation have already been created by the History of Medicine Division. ,<FALSE>
+True,False,False,1516,NWS - National Weather Service.,<FALSE>
+True,True,True,492,The SEP shall (3.3.10.13) measure real-time from this event with an accuracy of at most 50 Parts Per Million (PPM).,<TRUE>
+False,False,True,920,Monitors functionality of the entire repository.,"To determine if the text ""Monitors functionality of the entire repository."" is a requirement:
+
+A requirement typically specifies what a system, product, or person *must* do (often using modal verbs like ""shall"" or ""should"", or phrased as a mandate). The given text is written in the present tense (""Monitors..."") which is characteristic of a job description duty, a system capability description, or a feature list, rather than a formal functional requirement statement (which would usually read ""The system shall monitor...""). 
+
+Therefore, it is phrasing a duty or capability rather than a strict requirement specification.
+
+Answer: <FALSE>"
+True,True,True,1013,Retains access to metadata for deleted or retracted content. (Access may restricted to NLM staff only).,<TRUE>
+True,True,True,386,"The FTPP system shall (3.3.2.32) configure the Radstone processor to continue processing if any of the Power-up tests or Initial BIT tests mentioned in Table 3.3.2.2, ICP IBIT Table, fail.",<TRUE>
+True,True,True,513,"Finally, for software exceptions only, the FTPP system shall (3.3.12.3) then “jump back” to the initialization point for the offending task.",<TRUE>
+True,True,True,34,The scheduler shall [SRS195] support up to 5 vehicle modes.,<TRUE>
+True,True,True,659,It shall be possible to repackage WARC files by filtering records based on size.,<TRUE>
+True,True,True,704,Data is required to be emailed as an xml document attached to an email with a standard Subject header and sent to the email address of the UK fisheries administrations’ ERS system.,<TRUE>
+True,True,True,781,"The Appliance Manager shall be able to manage up to one hundred 115 volt, 10 amp power switches.",<TRUE>
+True,True,True,841,Keeps an audit trail of all actions.,<TRUE>
+True,True,True,1038,Generation function accepts a dissemination request.,<TRUE>
+True,True,True,601,"Once an Center is selected, the user shall be able to select a Ramp Meter from a list and provide the following information: Target Ramp Meter, Plan.",<TRUE>
+True,False,False,1092,Section 2 defines the requirements of the system. Acronyms are defined in Appendix A.,<FALSE>
+True,True,True,481,Memory Management software shall (3.3.8.14) include (but not be limited to) memory scrubbing and memory realignment.,<TRUE>
+True,False,False,1450,NLM expects to use separate software for web harvesting. ,<FALSE>
+True,False,False,1514,NOAA - National Oceanic and Atmospheric Administration.,<FALSE>
+True,False,False,1356,The Purpose and Scope of this Document.,<FALSE>
+True,True,True,139,Continuous BIT shall [SRS094] reset the processor’s built-in watchdog timer at 50 Hz. A failure to reset the watchdog timer within the allotted time (nominally 1.6 seconds) will generate a processor reset.,<TRUE>
+True,False,False,1218,"These document were prepared by the DigitalHomeOwner Division, in consultation with the Marketing Division of HomeOwner Inc.",<FALSE>
+True,True,True,933,"Deletes AIPs from the repository. This may require the removal of the digital object’s files, and the retention of associated metadata, or the removal of both the files and metadata.",<TRUE>
+True,False,False,1479,"The preservation planning section of the functional requirements outlines the policy areas that need to be developed including monitoring changes in technology, evaluating the content in the archive, participating in standards development and developing migration plans, including goals, methods and schedules. ","To determine if the text is a requirement, let's analyze its phrasing and purpose. 
+
+The sentence states: *""The preservation planning section of the functional requirements outlines the policy areas that need to be developed including...""*
+
+This statement is descriptive rather than prescriptive. It describes what a specific section of a document (""the functional requirements"") does or contains (i.e., it outlines policy areas), rather than mandating a specific function, behavior, or constraint that a system or product must implement. Therefore, it is a statement about the document's structure, not a system requirement itself.
+
+<FALSE>"
+True,True,True,30,The scheduler shall [SRS017] provide an API call to install a task into a rate group. The API call is invoked during system initialization.,<TRUE>
+True,True,True,208,"Memory alignment shall [SRS294] reset the watchdog timer such that, in the absence of a fault, the timer never expires and resets the processor.",<TRUE>
+True,True,True,761,"A single thermostat shall be placed in an enclosed space (e.g., a room in the house) for which the air temperature is to be controlled.",<TRUE>
+True,False,False,1060,Expanded the requirements for device status.,<FALSE>
+True,True,True,923,Sends requests for system information to Data Management and receives reports.,"To determine if the text is a requirement, let's analyze its structure and intent. 
+
+The phrase ""Sends requests for system information to Data Management and receives reports"" describes a specific function, capability, or action that a system, component, or actor must perform. In system engineering and requirements analysis, statements structured with active verbs defining system behaviors (often starting with shall-less functional descriptions) are treated as functional requirements.
+
+<TRUE>"
+True,True,True,552,"The Center shall support the following status information about each HAR: network identifier (owner of HAR), HAR Identifier, HAR name, location (latitude/longitude), status, current message, Current Message Text.",<TRUE>
+True,True,True,1021,"Search results display should include: Date sort display, Relevancy ranking display, Author alphabetic display, Source alphabetic display.",<TRUE>
+True,True,True,11,"The FCP shall [SRS297] wait up to 15 seconds, after configuring the ICP virtual groups, for communication to start from the ICP. ",<TRUE>
+True,True,True,784,"If a user changes the state of power switch device manually, the device shall remain in that state until the end of the planned or default time period, at which time the planned or default setting will be used for the next time period.",<TRUE>
+True,True,True,493,"The SEP shall (3.3.10.14) have a resolution of 20 msec. for 50 Hz tasks, 100 msec for 10 Hz tasks, and 1 second for 1 Hz tasks.",<TRUE>
+False,False,True,242,Sockets are non-blocking and place the burden of polling on the application task.,"To determine if the text is a requirement, let's analyze its nature: 
+""Sockets are non-blocking and place the burden of polling on the application task.""
+
+This statement is a **descriptive factual statement** about how the sockets are designed or how they behave in a specific system, rather than a mandatory directive (which typically uses words like ""shall"", ""should"", ""must"", or ""will"") imposing an obligation on a system or developer. 
+
+Therefore, it is a statement of fact/architecture, not a requirement.
+
+<FALSE>"
+True,False,False,1477,A key area identified that will need policy development is migration strategies and methodologies. ,"To determine if the text is a requirement, let's analyze its phrasing:
+
+""A key area identified that will need policy development is migration strategies and methodologies.""
+
+This sentence states an observation or a finding (""A key area identified"") and a future need (""that will need policy development""). However, it lacks mandatory language (such as ""shall,"" ""must,"" or ""will be required to"") directed at a specific actor to perform an action. Instead, it is a declarative statement identifying a gap or an area for future work, often found in audit reports, assessments, or recommendations, rather than a strict system or functional requirement. 
+
+<FALSE>"

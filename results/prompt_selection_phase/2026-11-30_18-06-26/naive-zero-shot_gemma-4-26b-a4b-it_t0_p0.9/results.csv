@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1,"Whenever a power-on reset occurs, System Initialization shall [SRS194] perform the following functions.",<TRUE>
+True,True,True,453,"Intentional powering down of an FCP, ICP, or NE shall (3.3.5.32) not be classified as a fault.",<TRUE>
+True,True,True,956,Interacts with repository users and content providers to track changes in their service requirements and available product technologies.,<TRUE>
+True,True,True,779,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be activated.",<TRUE>
+True,False,False,1429,Technical Evaluation of Selected Open Source Repository Solutions in New Zealand (2006),<FALSE>
+True,True,True,966,Develops and recommends strategies and best practices to enable the repository to anticipate technology trends that would require migration of some current repository holdings or new submissions.,<TRUE>
+False,True,False,1234,"A DH Technician will have rights beyond the DH General User, capable of setting up and making changes in the configuration of the system (e.g.,setting system parameters and establishing user accounts), and starting and stopping operation of the DH System.",<TRUE>
+True,False,False,1343,NLM’s preservation program has embraced digitization as a preservation method to replace microfilming. ,<FALSE>
+True,True,True,625,"The tools shall be compliant with Java development environments, by using web services, RESTful API’s, etc.",<TRUE>
+True,True,True,686,"The ELSS Report Types to be transmitted from a vessel are: Departure (DEP), Fishing Activity (FAR), Relocation of Catch (RLC), Transhipment (TRA), Entry into Zone (COE), Exit from Zone (COX), Control Point Area (GBRCON), Discard (DIS), Prior Notification of Arrival to Port (PNO), End of Fishing (EOF), Return to Port (RTP), Landing Declaration (LAN).",<TRUE>
+True,False,False,1475,NLM has published an approved metadata schema based on Dublin Core (http://www.nlm.nih.gov/tsd/cataloging/metafilenew.html). ,<FALSE>
+True,True,True,268,The FTPP system shall (3.1.21) monitor for the presence of new channels at a 1 Hz periodic rate.,<TRUE>
+True,False,False,1199,This statement will be referred to as the ELSS Product Profile.,<FALSE>
+False,False,True,727,All requests should be made by contacting the Validation Authority by email in the first instance.,<FALSE>
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,<TRUE>
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,<TRUE>
+True,True,True,1041,The prepared DIP response is placed in the staging area and a message is generated and sent to Coordinate Access Activities that the DIP is ready for delivery.,<TRUE>
+True,True,True,417,It shall (3.3.4.8) be possible to alter the execution sequence of tasks within a rate group as a function of mission mode.,<TRUE>
+True,True,True,591,"The map shall be capable of displaying the following for a DMS: Location, Current Message.",<TRUE>
+False,False,True,12,The application can use this time on the ICP to initialize I/O boards.,<FALSE>
+True,True,True,859,Is able to validate specified metadata elements,<TRUE>
+False,True,False,1441,"At a minimum, the original normalized object, the most recent migrated version and the next-to-the-last migrated version will be kept. ",<TRUE>
+True,True,True,302,"They shall (3.2.2.6.6) include indications of scoreboard vote errors, Output Buffer Not Empty (OBNE) time-outs, and Input Buffer Not Full (IBNF) time-outs, as follows.",<TRUE>
+True,False,False,1423,National Library of New Zealand. National Digital Heritage Archive Programme Business Requirements Specification (2005),<FALSE>
+True,True,True,235,"After initial synchronization, the FCPs shall [SRS168] remain synchronized until a hardware fault occurs. For example, asymmetric I/O calls will not be allowed to induce a large enough skew to force the FCPs to desynchronize.",<TRUE>
+True,True,True,974,Produces profiles of those standards that are sent to Administration as proposals on their potential usage.,<TRUE>
+True,True,True,74,"In the second case, NASA has determined that however the memory protection function is implemented, the policy will be to restart the task that is executing when a memory violation (exception) is detected.",<TRUE>
+True,True,True,52,The scheduler shall [SRS034] take no longer than 1 millisecond to execute scheduler and Time Services FTSS overhead tasks in each rate group. ,<TRUE>
+True,False,False,1317,Software Exceptions.- Any exception mapped to a VxWorks signal.,<FALSE>
+True,True,True,856,Converts data as described in 7.1.1.10.,<TRUE>
+True,True,True,444,"Additionally, FDIR shall (3.3.5.20) reinitialize and integrate an FCP if permitted by the Vehicle/Mission Manager.",<TRUE>
+True,True,True,911,Maintains configuration management of the system hardware and software.,<TRUE>
+True,True,True,602,"Once an Center is selected, the user shall be able to select a HAR from a list and provide the following information: Target HAR, Text to be sent to the HAR.",<TRUE>
+True,False,False,1197,"This document provides the UK Fishing Vessel’s Electronic Logbook Functional Requirements Specification, published by the UK Fisheries Department for the Electronic Logbook Software System (ELSS) Approval Programme.",<FALSE>
+True,True,True,969,Receives performance information from Administration.,<TRUE>
+True,True,True,1019,Provides proximity searching.,<TRUE>
+True,True,True,929,"Submits change requests, procedures and tools to Archive Information Update.",<TRUE>
+True,True,True,508,"Upon occurrence of an exception, the FTPP system shall (3.3.12.1) log the error and include all context data relevant to the exception e.g. the contents of the Machine State Register (MSR) and the machine status Save/Restore Registers (SRR0 & SRR1).",<TRUE>
+True,True,True,640,"The migration workflow shall be able to call external tools and services (e.g., database queries, shell commands, web service).",<TRUE>
+True,True,True,877,Keeps an audit trail of all actions.,<TRUE>
+True,True,True,238,"FTSS shall [SRS226] provide ""immediate"" message passing services in the form of ""pipes"".",<TRUE>
+False,True,False,1245,"However, the simulated environment will be realistic and adhere to the physical properties and constraints of an actual home and to real sensors and controllers.",<TRUE>
+False,False,True,203,Processor state includes all registers. It also includes those timers used by FTSS.,<FALSE>
+False,False,True,801,"Although there are no specific safety requirements, high system reliability is important to insure there are no system failures in carrying out user requests. ",<FALSE>
+True,True,True,1042,"If special processing is required, the Generate function accesses data objects in staging storage and applies the requested processes.",<TRUE>
+True,True,True,227,All FTSS data provided for telemetry (as specified in the requirements) shall [SRS250] fit within the allocated budget of 5000 bits per second.,<TRUE>
+True,True,True,793,"Displays of environmental conditions (temperature, humidity, contact sensors and power switches) shall be updated at least every two seconds.",<TRUE>
+True,False,False,1159,"This is provided mainly for rapid verification of large collections, advisable when confidence in the process is high.",<FALSE>
+True,False,False,1364,The requirements are based upon the Reference Model for an Open Archival Information System (OAIS). ,<FALSE>
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.",<TRUE>

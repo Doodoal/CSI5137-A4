@@ -1,0 +1,9 @@
+Name: naive-zero-shot_gemini-4-neon_t0_p1_re-low
+Prompt: ../prompts/naive-zero-shot.txt
+Model: gemini/gemini-4-neon
+Temperature: 0
+Top-p: 1
+Params: {"reasoning_effort": "low"}
+Evaluated: 30
+Skipped rows (unparsable answer): []
+Unavailable rows (model busy): []

@@ -201,25 +201,34 @@ def plot_comparison_heatmap(summary_df, path):
     plt.close(fig)
 
 
-def plot_parameter_sweep(summary_df, param, path):
-    """One line per (prompt, model) showing how each metric changes with `param`."""
+def plot_parameter_sweep(summary_df, param, path, other_params=()):
+    """One line per (prompt, model) showing how each metric changes with `param`.
+    Works for numeric values (temperature) and labels (reasoning_effort = low/high)."""
     df = summary_df.copy()
     df["config"] = (df["prompt"].map(lambda p: os.path.splitext(os.path.basename(p))[0])
                     + " | " + df["model"].map(lambda m: m.split("/")[-1]))
     configs = list(dict.fromkeys(df["config"]))  # stable order of first appearance
 
-    other = "top_p" if param == "temperature" else "temperature"
-    if df[other].nunique() > 1:  # keep lines comparable: hold the other parameter fixed
-        df = df[df[other] == df[other].iloc[0]]
+    for other in other_params:  # keep lines comparable: hold every other swept param fixed
+        if other != param and other in df and df[other].nunique() > 1:
+            df = df[df[other] == df[other].iloc[0]]
+
+    numeric = pd.api.types.is_numeric_dtype(df[param])
+    levels = sorted(df[param].unique()) if numeric else list(dict.fromkeys(df[param]))  # grid order
+    position = {v: i for i, v in enumerate(levels)}
 
     fig, axes = plt.subplots(1, len(METRICS), figsize=(4 * len(METRICS), 3.8), sharey=True)
     for ax, metric in zip(axes, METRICS):
         for k, config in enumerate(configs):
-            sub = df[df["config"] == config].sort_values(param)
-            ax.plot(sub[param], sub[metric], marker="o", markersize=7, linewidth=2,
+            sub = df[df["config"] == config]
+            x = sub[param] if numeric else sub[param].map(position)
+            sub = sub.assign(_x=x).sort_values("_x")
+            ax.plot(sub["_x"], sub[metric], marker="o", markersize=7, linewidth=2,
                     color=SERIES_COLORS[k % len(SERIES_COLORS)], label=config)
         ax.set_title(METRIC_LABELS[metric], loc="left")
         ax.set_xlabel(param)
+        if not numeric:
+            ax.set_xticks(range(len(levels)), labels=[str(v) for v in levels])
         ax.set_ylim(0, 1.02)
         ax.grid(axis="y", color="#e5e5e5", linewidth=0.8)
         _style_axes(ax)
@@ -232,16 +241,17 @@ def plot_parameter_sweep(summary_df, param, path):
     plt.close(fig)
 
 
-def plot_comparison(summary_df, output_dir):
-    """Save every comparison plot that makes sense for this grid. Returns the paths written."""
+def plot_comparison(summary_df, output_dir, sweep_params=("temperature", "top_p")):
+    """Save every comparison plot that makes sense for this grid. Returns the paths written.
+    A sweep plot is made for each param in sweep_params that takes more than one value."""
     paths = [os.path.join(output_dir, "comparison_bars.png"),
              os.path.join(output_dir, "comparison_heatmap.png")]
     plot_comparison_bars(summary_df, paths[0])
     plot_comparison_heatmap(summary_df, paths[1])
 
-    for param in ("temperature", "top_p"):
-        if summary_df[param].nunique() > 1:
+    for param in sweep_params:
+        if param in summary_df and summary_df[param].nunique() > 1:
             path = os.path.join(output_dir, f"sweep_{param}.png")
-            plot_parameter_sweep(summary_df, param, path)
+            plot_parameter_sweep(summary_df, param, path, other_params=sweep_params)
             paths.append(path)
     return paths

@@ -1,0 +1,27 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,494,The SEP shall (3.3.10.15) be able to increment to at least 1 day without rolling over.,<TRUE>
+True,False,False,1473,The group recommends the use of the TEI DTD in addition to the NLM Book and NLM Historical Book DTDs for encoding certain text materials. A more detailed justification is included in the report accompanying these requirements.,<FALSE>
+True,True,True,652,"To validate that the migration succeeded, arc_warc_verify will use the METADATA included in the newly generated WARC files to match records with their corresponding ARC files (see FR4, and FR5).",<TRUE>
+True,True,True,693,The ELSS must use English (UK) localizations for all UK Electronic Logbook features.,<TRUE>
+True,True,True,785,"DigitalHome Planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.",<TRUE>
+False,False,True,688,The data definitions and associated lists of valid codes are incorporated in the UK XML/XSD definitions.,"To determine if the text is a requirement, let's analyze its phrasing and context. 
+
+The sentence states: *""The data definitions and associated lists of valid codes are incorporated in the UK XML/XSD definitions.""* 
+This sentence describes a factual state of where data definitions and valid codes are located or integrated. It does not use mandatory language typically found in requirements (such as ""shall,"" ""must,"" ""will,"" or ""should""), nor does it impose an obligation on a system, developer, or user. Instead, it is a declarative statement of fact or a design reference.
+
+Therefore, it is not a requirement.
+
+<FALSE>"
+True,True,True,258,"From the time that the NE failure has been identified, and the NE is recoverable, to the time the NE is recovered shall (3.1.11) be no more than 1.5 minutes.",<TRUE>
+True,True,True,243,"FTSS shall [SRS230] only allow a single task residing on each specified virtual group to ""open"" the respective end of the pipe.","To determine if the text is a requirement, we look for key indicators such as modal verbs (like ""shall"") and unique identifiers (like ""[SRS230]"") which are standard in requirements engineering to denote a mandatory rule or constraint. 
+
+Since the text uses ""shall"" and includes a requirement tag, it is a formal requirement.
+
+Answer: <TRUE>"
+True,False,False,1361,"Digital projects, as well as databases, which manage resources that are not part of Library Operations’ collecting responsibility (e.g., the UMLS, Visible Human, image library projects in LHC) are outside the scope of these requirements.",<FALSE>
+True,False,False,1350,The NLM Digital Repository is envisioned as one or more electronic storage systems within which digitized and born-digital objects created or acquired by NLM reside. ,<FALSE>
+True,True,True,166,"If the FCP is configured as a triplex, and if the NEFU is not still active (3 NEs active total), and another failure in the FCP FCR is diagnosed, Redundancy Management shall [SRS284] mask out the processors on the failed FCR. ",<TRUE>
+False,False,True,125,FTSS IBIT executes on the Flight Control Processors (FCPs) at system initialization. ,"To determine if the text is a requirement, we look at the language used. The statement describes a functional behavior or design implementation (""executes on the Flight Control Processors (FCPs) at system initialization"") rather than stating a mandatory obligation or constraint using modal verbs typically found in requirements (such as *shall*, *must*, or *will*). Instead, it reads like a technical description or a design fact.
+
+<FALSE>"
+False,True,False,1444,The system design and architecture should minimize duplicate data entry of any metadata for objects in the NLM Digital Repository.,<TRUE>

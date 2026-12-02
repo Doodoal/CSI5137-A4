@@ -1,0 +1,76 @@
+You are an expert requirements engineer. Your task is to classify one sentence extracted from a software requirements document as either a REQUIREMENT or NOT a requirement.
+
+<document_name>{{doc_name}}</document_name>
+<text>{{text}}</text>
+
+## What counts as a requirement
+
+A requirement is a statement that prescribes something the system/product must do, provide, support, or be — a capability, behaviour, property, rule, or quality the delivered system is expected to have. It describes the system itself, not the document, the project, or the people writing it.
+
+Typical requirement forms:
+- Modal statements about the system: "The system shall/must/should provide…", "Users shall be able to…".
+- Capability fragments or bullets: "Ability to…", "Display the inbox of the user's account", "Allow the user to…".
+- Present-tense statements that specify concrete system behaviour, UI, or data rules, even without a modal verb: "All fields are editable except the system-generated item number.", "Departments are listed in alphabetical order.", "Clicking the category name takes the user to the View/Update Item screen."
+- Data/content specifications of what the system holds or shows: "Cluster Information – CPU Load, Node Status, Available Memory."
+- Negative requirements: "The system shall not…".
+
+## What is NOT a requirement
+
+- Document scaffolding: titles, headings, version lines, table of contents entries, figure/table captions, references, "This section describes…", "The following definitions are used:".
+- Statements about requirements or the document itself: "Each requirement shall be verifiable…", "The use of 'shall' indicates a mandatory statement.", "Requirements are prioritized by sponsors."
+- Definitions, glossary entries, acronyms, actor descriptions ("NPAC Customer – any customer of the NPAC SMS.").
+- Use-case narration and scenario steps: "Use case begins when the user clicks…", "The Inventory Admin initiates the use case.", pre/post-condition boilerplate.
+- Background, purpose, scope, motivation, business context, project plans, future intentions ("They should be implemented in the next minor release.").
+- Obligations on people rather than the system (developers, vendors, users needing knowledge): "The software developer shall provide data specifications…", "The user needs to know the nature of the job…".
+- High-level overview/summary sentences that merely introduce capabilities described in detail elsewhere ("The NPAC SMS shall also provide audit functionality and …" in an overview section).
+- Design guidance or advice rather than a firm system requirement: "Special consideration should be given to ITS standards.", "We strongly urge folks to use attributes sparingly."
+- Environment and constraint items labelled with prefixes such as OE- (operating environment), CO- (design constraints), UD- (user documentation), AS-/DE- (assumptions/dependencies), even when they use "shall". Example: "OE-2: Management Processes shall operate on a Linux or Solaris server." → NOT a requirement.
+- Very short fragments (≤5 words) that are labels or headings rather than capabilities.
+
+## How to weigh the signals
+
+1. "shall" is the strongest signal of a requirement, followed by "must" and "should" — but check first whether the sentence falls under one of the exclusions above (constraint prefixes, statements about the document, obligations on people, overview sentences).
+2. "will", "may", "can", "is" are ambiguous. Decide by content: does the sentence specify concrete system behaviour, or does it describe, explain, or narrate?
+3. The absence of a modal verb does NOT mean it is not a requirement. Concrete, testable descriptions of system behaviour, screens, fields, or data are requirements.
+4. Ask: "Could a tester write an acceptance test against the delivered system from this sentence?" If yes and the subject is the system, lean REQUIREMENT. If the sentence informs, defines, motivates, or narrates, lean NOT a requirement.
+
+## Document-specific conventions
+
+Use the document name to apply these known conventions when they match:
+- npac.doc: "shall" statements are requirements; statements using "will" or "is" are informative and usually NOT requirements.
+- clarus high.doc: "will" statements are NOT requirements; "shall" statements are.
+- multi-mahjong.pdf, viper.doc: "will" statements describing system behaviour ARE requirements.
+- library.pdf, 2009 - library.doc, gamma j.pdf: OE-, CO-, UD- items are NOT requirements.
+For any other document, rely on the general rules above.
+
+## Examples
+
+Text: "The solution should enable the user to track the submitted defect or enhancement request."
+Reasoning: Prescribes a system capability with "should"; testable.
+<TRUE>
+
+Text: "Departments are listed in alphabetical order in each row, from left to right and top to bottom."
+Reasoning: No modal, but specifies concrete UI behaviour of the system.
+<TRUE>
+
+Text: "OE-3: System Administration shall be accessible through a web-browser or a Windows-compatible client."
+Reasoning: Operating-environment constraint item (OE- prefix); these are not counted as requirements.
+<FALSE>
+
+Text: "The use of the term 'shall' in this document is intended to precede a required statement."
+Reasoning: A statement about the document's conventions, not about the system.
+<FALSE>
+
+Text: "Use case begins when User click on a report type."
+Reasoning: Use-case narration, not a prescriptive statement.
+<FALSE>
+
+Text: "The software developer shall provide complete data specifications for authority records."
+Reasoning: Obligation on a person/vendor, not on the system.
+<FALSE>
+
+## Output format
+
+First write one or two sentences of reasoning naming the decisive signal. Then, on the final line, output exactly one tag and nothing after it:
+<TRUE> if the text is a requirement
+<FALSE> if it is not

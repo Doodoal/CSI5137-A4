@@ -1,0 +1,136 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1,"Whenever a power-on reset occurs, System Initialization shall [SRS194] perform the following functions.","The sentence uses the strong modal ""shall"" to prescribe a specific behavior of the ""System Initialization"" component in response to a trigger, and it includes a requirement identifier ([SRS194]).
+
+<TRUE>"
+True,True,True,956,Interacts with repository users and content providers to track changes in their service requirements and available product technologies.,"The sentence is a capability fragment that describes a specific system behavior (interacting with users and providers to track changes), which qualifies as a requirement even in the absence of a modal verb.
+
+<TRUE>"
+True,True,True,779,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be activated.","The sentence uses the modal ""shall"" to prescribe a specific behavior of the alarm system in response to certain conditions, making it a testable functional requirement.
+
+<TRUE>"
+True,False,False,1429,Technical Evaluation of Selected Open Source Repository Solutions in New Zealand (2006),"The text is a title or heading for the document, which falls under the category of document scaffolding.
+
+<FALSE>"
+False,False,True,966,Develops and recommends strategies and best practices to enable the repository to anticipate technology trends that would require migration of some current repository holdings or new submissions.,"The sentence describes a high-level business objective or an organizational responsibility rather than a specific capability, behavior, or property of the software system.
+
+<FALSE>"
+True,False,False,1343,NLM’s preservation program has embraced digitization as a preservation method to replace microfilming. ,"The sentence describes the business context and motivation behind the preservation program's strategy rather than prescribing a specific capability, behavior, or property of a system.
+
+<FALSE>"
+True,True,True,625,"The tools shall be compliant with Java development environments, by using web services, RESTful API’s, etc.","The sentence uses the modal ""shall"" to prescribe a specific technical property (compliance with Java environments via web services and RESTful APIs) for the tools, which is a testable system capability.
+
+<TRUE>"
+True,True,True,686,"The ELSS Report Types to be transmitted from a vessel are: Departure (DEP), Fishing Activity (FAR), Relocation of Catch (RLC), Transhipment (TRA), Entry into Zone (COE), Exit from Zone (COX), Control Point Area (GBRCON), Discard (DIS), Prior Notification of Arrival to Port (PNO), End of Fishing (EOF), Return to Port (RTP), Landing Declaration (LAN).","The sentence specifies the exact data content (the specific ELSS Report Types) that the system must support for transmission, which constitutes a data specification.
+
+<TRUE>"
+True,False,False,1475,NLM has published an approved metadata schema based on Dublin Core (http://www.nlm.nih.gov/tsd/cataloging/metafilenew.html). ,"The sentence provides background information and context regarding an external entity (NLM) and its existing metadata schema, rather than prescribing a specific capability, behavior, or property for the system.
+
+<FALSE>"
+True,True,True,268,The FTPP system shall (3.1.21) monitor for the presence of new channels at a 1 Hz periodic rate.,"The sentence uses the modal ""shall"" to prescribe a specific, testable behavior (monitoring for new channels at a 1 Hz rate) of the FTPP system.
+
+<TRUE>"
+True,False,False,1199,This statement will be referred to as the ELSS Product Profile.,"The sentence is a statement about the document/statement itself rather than a prescription of system behavior or capability. It serves as a naming convention or definition for the text.
+
+<FALSE>"
+False,False,True,727,All requests should be made by contacting the Validation Authority by email in the first instance.,"The sentence describes a procedural obligation for people (how to make requests) rather than a capability, behavior, or property of the software system itself.
+
+<FALSE>"
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,"The sentence describes a specific system capability and quality property (data integrity assurance during transfer) that can be verified through testing.
+
+<TRUE>"
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,"The sentence uses the modal ""shall"" to prescribe a specific, testable behavior and timing constraint for a system component (the scheduler).
+
+<TRUE>"
+True,True,True,1041,The prepared DIP response is placed in the staging area and a message is generated and sent to Coordinate Access Activities that the DIP is ready for delivery.,"The sentence specifies concrete system behavior (data placement and message generation) using present-tense statements, which describes a functional capability of the system.
+
+<TRUE>"
+True,True,True,417,It shall (3.3.4.8) be possible to alter the execution sequence of tasks within a rate group as a function of mission mode.,"The sentence uses the modal ""shall"" to prescribe a specific system capability (altering task execution sequences based on mission mode), which is a testable system behavior.
+
+<TRUE>"
+True,True,True,591,"The map shall be capable of displaying the following for a DMS: Location, Current Message.","The sentence uses the modal ""shall"" to prescribe a specific capability of the system (the map) and specifies the exact data to be displayed, making it a testable requirement.
+
+<TRUE>"
+True,True,True,12,The application can use this time on the ICP to initialize I/O boards.,"The sentence describes a specific capability and behavior of the application (initializing I/O boards during a specific time), which is a testable system function.
+
+<TRUE>"
+True,True,True,859,Is able to validate specified metadata elements,"The sentence describes a specific system capability (the ability to validate metadata), which fits the definition of a capability fragment. A tester could verify this behavior against the system.
+
+<TRUE>"
+True,True,True,302,"They shall (3.2.2.6.6) include indications of scoreboard vote errors, Output Buffer Not Empty (OBNE) time-outs, and Input Buffer Not Full (IBNF) time-outs, as follows.","The sentence uses the modal ""shall"" to prescribe specific system behaviors (providing indications of errors and timeouts), which is a clear, testable requirement.
+
+<TRUE>"
+False,True,False,1423,National Library of New Zealand. National Digital Heritage Archive Programme Business Requirements Specification (2005),"The sentence uses the modal ""shall"" to prescribe a specific capability (searching and retrieving) of the system, which is a testable requirement.
+
+<TRUE>"
+True,True,True,235,"After initial synchronization, the FCPs shall [SRS168] remain synchronized until a hardware fault occurs. For example, asymmetric I/O calls will not be allowed to induce a large enough skew to force the FCPs to desynchronize.","The sentence uses the strong modal ""shall"" to prescribe a specific behavior and property of the FCPs (the system components), which is a testable requirement.
+
+<TRUE>"
+True,True,True,974,Produces profiles of those standards that are sent to Administration as proposals on their potential usage.,"The sentence describes a specific functional capability of the system (producing profiles) using a present-tense statement, which specifies concrete system behavior.
+
+<TRUE>"
+True,True,True,74,"In the second case, NASA has determined that however the memory protection function is implemented, the policy will be to restart the task that is executing when a memory violation (exception) is detected.","The sentence specifies a concrete system behavior (restarting a task upon a memory violation) that serves as a rule for the system's operation.
+
+<TRUE>"
+True,True,True,52,The scheduler shall [SRS034] take no longer than 1 millisecond to execute scheduler and Time Services FTSS overhead tasks in each rate group. ,"The sentence uses the modal ""shall"" to prescribe a specific, testable performance constraint on a system component (the scheduler).
+
+<TRUE>"
+True,False,False,1317,Software Exceptions.- Any exception mapped to a VxWorks signal.,"The text consists of a heading followed by a definition of a term (""Software Exceptions""), which falls under the exclusions for document scaffolding and definitions.
+
+<FALSE>"
+True,True,True,856,Converts data as described in 7.1.1.10.,"The sentence describes a specific system capability (data conversion) and provides a reference to the specific rules governing that behavior, making it a testable functional requirement.
+
+<TRUE>"
+True,True,True,444,"Additionally, FDIR shall (3.3.5.20) reinitialize and integrate an FCP if permitted by the Vehicle/Mission Manager.","The sentence uses the modal ""shall"" to prescribe a specific behavior (reinitializing and integrating an FCP) for a system component (FDIR), which is a testable system requirement.
+
+<TRUE>"
+True,True,True,911,Maintains configuration management of the system hardware and software.,"The sentence describes a functional capability (configuration management) that the system is expected to perform, which constitutes a requirement.
+
+<TRUE>"
+True,True,True,602,"Once an Center is selected, the user shall be able to select a HAR from a list and provide the following information: Target HAR, Text to be sent to the HAR.","The sentence uses the modal ""shall"" to prescribe a specific user capability and system behavior, including the requirement to provide specific data fields, which is a clear indicator of a functional requirement.
+
+<TRUE>"
+True,False,False,1197,"This document provides the UK Fishing Vessel’s Electronic Logbook Functional Requirements Specification, published by the UK Fisheries Department for the Electronic Logbook Software System (ELSS) Approval Programme.","The sentence describes the purpose and scope of the document itself rather than prescribing any behavior, capability, or property of the system.
+
+<FALSE>"
+True,True,True,969,Receives performance information from Administration.,"The sentence describes a concrete system behavior (receiving data) using a present-tense statement, which qualifies as a functional capability.
+
+<TRUE>"
+True,True,True,1019,Provides proximity searching.,"The sentence is a capability fragment that describes a specific function the system provides, which constitutes a testable system behavior.
+
+<TRUE>"
+True,True,True,929,"Submits change requests, procedures and tools to Archive Information Update.","The sentence specifies a concrete system behavior/capability in the present tense, describing exactly what is being submitted and to which destination, making it a testable functional requirement.
+
+<TRUE>"
+True,True,True,508,"Upon occurrence of an exception, the FTPP system shall (3.3.12.1) log the error and include all context data relevant to the exception e.g. the contents of the Machine State Register (MSR) and the machine status Save/Restore Registers (SRR0 & SRR1).","The sentence uses the modal ""shall"" to prescribe a specific behavior (logging an error with specific context data) for the FTPP system, which is a testable system requirement.
+
+<TRUE>"
+True,True,True,640,"The migration workflow shall be able to call external tools and services (e.g., database queries, shell commands, web service).","The sentence uses the modal ""shall"" to prescribe a specific capability of the migration workflow, which is a system component. It describes a testable functional behavior of the system.
+
+<TRUE>"
+True,True,True,877,Keeps an audit trail of all actions.,"The sentence specifies a concrete system capability (maintaining an audit trail) using a present-tense capability fragment, which is a valid form of a requirement.
+
+<TRUE>"
+True,True,True,238,"FTSS shall [SRS226] provide ""immediate"" message passing services in the form of ""pipes"".","The sentence uses the modal ""shall"" to prescribe a specific capability (message passing services via ""pipes"") that the system (FTSS) must provide.
+
+<TRUE>"
+True,False,False,1245,"However, the simulated environment will be realistic and adhere to the physical properties and constraints of an actual home and to real sensors and controllers.","The sentence uses the ambiguous modal ""will"" and begins with ""However,"" which indicates it is part of a descriptive narrative providing context or scope rather than a prescriptive requirement. It describes the general nature and characteristics of the simulated environment rather than specifying a concrete, testable system behavior or property.
+
+<FALSE>"
+True,True,True,203,Processor state includes all registers. It also includes those timers used by FTSS.,"The sentence specifies the concrete data and content that constitutes the processor state, which is a system property and a data specification.
+
+<TRUE>"
+False,False,True,801,"Although there are no specific safety requirements, high system reliability is important to insure there are no system failures in carrying out user requests. ","The sentence provides motivation and business context regarding the importance of system reliability rather than prescribing a specific, testable system capability or property.
+
+<FALSE>"
+True,True,True,1042,"If special processing is required, the Generate function accesses data objects in staging storage and applies the requested processes.","The sentence describes a specific, concrete behavior of a system component (the Generate function) using present-tense verbs, which constitutes a functional requirement.
+
+<TRUE>"
+True,False,False,1159,"This is provided mainly for rapid verification of large collections, advisable when confidence in the process is high.","The sentence describes the purpose and motivation for a feature rather than prescribing a specific system capability, behavior, or rule. It falls under the category of background or business context.
+
+<FALSE>"
+True,False,False,1364,The requirements are based upon the Reference Model for an Open Archival Information System (OAIS). ,"The sentence is a statement about the requirements and their basis, rather than a prescription of a specific system capability, behavior, or property.
+
+<FALSE>"
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.","The sentence describes a specific system capability (the various modes of report generation) in the form of a capability fragment, which is a recognized requirement type.
+
+<TRUE>"

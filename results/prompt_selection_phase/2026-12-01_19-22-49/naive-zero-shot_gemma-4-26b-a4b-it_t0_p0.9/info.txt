@@ -1,0 +1,9 @@
+Name: naive-zero-shot_gemma-4-26b-a4b-it_t0_p0.9
+Prompt: ../prompts/naive-zero-shot.txt
+Model: gemini/gemma-4-26b-a4b-it
+Temperature: 0
+Top-p: 0.9
+Params: {}
+Evaluated: 50
+Skipped rows (unparsable answer): []
+Unavailable rows (model busy): []

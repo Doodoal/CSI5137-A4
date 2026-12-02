@@ -1,0 +1,4 @@
+- Feed Results.csv to AI to generate prompt.
+- Feed training data to AI; have it identify patterns and generate prompt from it
+- Since ai-generated-promt from training can lead to overfitting, have ai reduce it to 1/3 of its og length, retainin only essential information
+- Have AI identify edge/misleading cases

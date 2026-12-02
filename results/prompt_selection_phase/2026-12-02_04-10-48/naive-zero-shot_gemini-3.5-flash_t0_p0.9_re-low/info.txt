@@ -1,0 +1,9 @@
+Name: naive-zero-shot_gemini-3.5-flash_t0_p0.9_re-low
+Prompt: ../prompts\naive-zero-shot.txt
+Model: gemini/gemini-3.5-flash
+Temperature: 0
+Top-p: 0.9
+Params: {"reasoning_effort": "low"}
+Evaluated: 30
+Skipped rows (unparsable answer): []
+Unavailable rows (model busy): []

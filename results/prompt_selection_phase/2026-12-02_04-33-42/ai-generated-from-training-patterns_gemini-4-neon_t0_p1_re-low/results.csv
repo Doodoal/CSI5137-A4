@@ -1,0 +1,61 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.","This is a capability fragment that specifies concrete, testable reporting behaviour the system must support (ad-hoc, automatic, calendar-triggered, and event-triggered report generation). Therefore, it is a requirement.
+<TRUE>"
+True,False,False,1508,MADIS - Meteorological Assimilation Data Ingest System.,"This sentence is an acronym definition/glossary entry rather than a statement prescribing system behavior or capabilities.
+<FALSE>"
+True,False,False,1233,"A DH Technician is specially trained by DigitalHomeOwner to be familiar with the functionality, architecture, and operation of the DH system product.","This sentence is an actor description explaining the training and background of a user role (DH Technician), rather than prescribing any capability or behaviour of the system itself.
+<FALSE>"
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,"The sentence uses the mandatory modal verb ""shall"" along with a requirement identifier ([SRS200]) to prescribe a concrete, testable behavior of the FTSS system.
+<TRUE>"
+True,False,False,1264,Section 3.5 identifies internal data requirements.,"This sentence is document scaffolding that describes what another section of the document covers, rather than prescribing a system capability or behavior.
+<FALSE>"
+True,True,True,791,"The month report shall provide the day and time for which any security breaches occurred, that is, when the security alarms were activated.","The sentence uses the mandatory modal verb ""shall"" to prescribe concrete, testable content that a system output (the monthly report) must provide.
+<TRUE>"
+True,True,True,480,The re-align function shall (3.3.8.13) be allowed only when permitted by the Vehicle/Mission Manager.,"This sentence uses the mandatory modal verb ""shall"" (with an embedded requirement number) to prescribe a concrete, testable constraint on the system's re-align function.
+<TRUE>"
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.","The sentence uses ""shall"" with an explicit requirement identifier (`[SRS259]`) to prescribe a concrete, testable memory management constraint on the FTSS/VxWorks system.
+<TRUE>"
+True,True,True,376,"After successfully completing IBIT, the software shall (3.3.2.3) continue with the initialization of VxWorks and FTSS software.","The sentence uses the modal verb ""shall"" with ""the software"" as the subject to prescribe a concrete, testable system behavior during initialization. It does not fall under any of the exclusion categories.
+<TRUE>"
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,"The sentence uses the mandatory modal ""shall"" (along with an explicit requirement identifier `[SRS191]`) to specify concrete, testable timing behaviour of the system's scheduler.
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"This sentence uses the mandatory modal verb ""must"" to prescribe a specific system behaviour regarding the timing of ELSS data transmission. It is a testable requirement on the system rather than document scaffolding or background information.
+<TRUE>"
+True,True,True,587,Yellow - speeds between TBD and TBD MPH. Red – speeds below TBD MPH.,"This specifies concrete UI/display rules for how the system color-codes speed ranges (even without a modal verb and with TBD placeholders). It prescribes testable system behaviour rather than merely providing background or definitions.
+<TRUE>"
+True,False,False,1319,"Activities occurring during this time include but are not limited to IBIT, ISYNC, TNR, processors synchronization, task create and initialization, definition and initialization of Communications Services sockets, etc.","This sentence is an informative description explaining examples of activities that occur during a certain phase, using open-ended phrasing (""include but are not limited to... etc."") rather than prescribing a concrete, testable requirement.
+<FALSE>"
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.","The sentence uses the mandatory modal verb ""shall"" to prescribe a concrete, testable property of the system's FCP state (what memory and hardware elements it must include). It does not fall under any of the exclusion categories.
+<TRUE>"
+False,False,True,154,The virtual group configuration defines the mapping of physical hardware to virtual group(s). ,"This sentence is an informative definition explaining what the virtual group configuration is, rather than a prescriptive or testable requirement specifying system behavior.
+<FALSE>"
+True,True,True,182,"Redundancy Management shall [SRS117] reintegrate a processor that is temporarily disabled during a time when alignment was not permitted, when alignment is subsequently permitted. ","The sentence uses the mandatory modal verb ""shall"" (accompanied by the requirement identifier ""[SRS117]"") to prescribe a specific, testable behavior for the system's Redundancy Management component.
+<TRUE>"
+True,True,True,21,"System Initialization, from hardware reset to starting of the 50 Hz timer, shall [SRS015] take no longer than 1.5 minutes.","The sentence uses the mandatory modal ""shall"" (with requirement ID `[SRS015]`) to prescribe a concrete, testable performance requirement for system initialization time.
+<TRUE>"
+True,True,True,245,The FTSS shall [SRS231] provide an API call to retrieve the current minor frame number sent from the FCP over the VME interface. Note that the NEFU ICP will not have this information since it does not have an FCP processor.,"The sentence uses ""shall"" (with a requirement identifier `[SRS231]`) to prescribe a concrete, testable system capability: the FTSS providing an API call to retrieve the current minor frame number. The appended explanatory note does not change its status as a system requirement.
+<TRUE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"This sentence is a high-level statement of organizational responsibility, actor role, or project scope (""Establishes workflows and business processes..."") rather than a concrete, testable capability prescribed for the software system.
+<FALSE>"
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,"This is a capability fragment specifying a concrete reliability/integrity property that the system must provide during internal Archival Storage data transfers. It describes a testable system behaviour rather than background or document scaffolding.
+<TRUE>"
+True,True,True,561,"To support School Zone control in other centers, the Center shall be able to support the following device control command for a School Zone: network identifier (owner of school zone), School Zone Identifier, Username, Password, Plan","The sentence uses the mandatory modal ""shall"" to prescribe a concrete, testable capability of the system (""the Center"") along with specific data parameters for a device control command.
+<TRUE>"
+True,True,True,138,Continuous BIT shall [SRS093] execute on the FCP virtual group.,"The sentence uses the mandatory modal verb ""shall"" along with a requirement identifier (`[SRS093]`) to prescribe concrete, testable system behavior regarding where Continuous BIT must execute.
+<TRUE>"
+True,False,False,1416,Association of Research Libraries. SPEC Kit 292: Institutional Repositories (2006),"This is a bibliographic reference citing an external publication, which falls under document scaffolding rather than a system specification.
+<FALSE>"
+True,False,False,1483,"The requirements in this section specify static and dynamic capacity for the number of users, connections, and other performance related factors. ","This sentence is document scaffolding that introduces and summarizes what the requirements in the section cover, rather than prescribing a specific, testable system capability or property.
+<FALSE>"
+True,True,True,372,"The FTSS software and the VxWorks operating system, together, shall (3.3.1.3) take up no more than 3 Megabytes of ROM, when loaded into FCP or ICP memory.","The sentence uses ""shall"" to prescribe a concrete, testable memory constraint on the software system (FTSS software and VxWorks OS). None of the exclusions apply.
+<TRUE>"
+True,True,True,709,"Each file should have the suffix of .xml, e.g. A1234520090623000001.xml.","This sentence uses ""should"" to prescribe a concrete, testable data and file-naming rule for the system.
+<TRUE>"
+True,False,False,1065,"Major new additions included: Ramp Meters Highway Advisory Radio (HAR), Traffic Signals Environmental Sensor Stations (ESS), High Occupancy Vehicle (HOV) Lanes, Parking Lots, School Zones, Railroad Crossings, Reversible Lanes, Dynamic Lanes, Transit.","This is a past-tense background or summary statement listing major new additions rather than prescribing a concrete, testable capability or behavior for the system.
+<FALSE>"
+True,False,False,1221,"The DH web server communicates, through a home wireless gateway device, with the sensor and controller devices in the home.","This sentence is a high-level architectural overview describing how system components interact, rather than a prescriptive, testable requirement. It provides informative context without a modal verb or concrete behavioral specification.
+<FALSE>"
+True,True,True,10,The FCP shall [SRS296] configure ICP simplex virtual groups for each channel in the FCP virtual group.,"The sentence uses the mandatory modal verb ""shall"" with an explicit requirement identifier ([SRS296]) to prescribe a concrete, testable behavior of the system component (FCP).
+<TRUE>"
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.","The sentence uses the mandatory modal verb ""shall"" (along with an explicit requirement identifier `[SRS010]`) to specify concrete, testable system behavior during System Initialization.
+<TRUE>"

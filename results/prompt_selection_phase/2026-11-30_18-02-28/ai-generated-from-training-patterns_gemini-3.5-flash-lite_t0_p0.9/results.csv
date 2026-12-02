@@ -1,0 +1,44 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,494,The SEP shall (3.3.10.15) be able to increment to at least 1 day without rolling over.,"This sentence uses the prescriptive modal ""shall"" and defines a specific capability and behavior of the system (the SEP) regarding its incrementing functionality. It is directly testable as a system requirement.
+
+<TRUE>"
+False,False,True,242,Sockets are non-blocking and place the burden of polling on the application task.,"This sentence is a descriptive statement explaining how sockets function and placing an architectural design characteristic or technical fact about them. It does not prescribe a specific behaviour, capability, or quality that the delivered system itself must provide or enforce.
+
+<FALSE>"
+True,False,False,1473,The group recommends the use of the TEI DTD in addition to the NLM Book and NLM Historical Book DTDs for encoding certain text materials. A more detailed justification is included in the report accompanying these requirements.,"The text discusses a recommendation made by a group and refers to background information or a report accompanying the requirements, rather than prescribing a behavior, capability, or property of the system itself. Therefore, it is background/project information rather than a system requirement.
+
+<FALSE>"
+True,True,True,652,"To validate that the migration succeeded, arc_warc_verify will use the METADATA included in the newly generated WARC files to match records with their corresponding ARC files (see FR4, and FR5).","The sentence describes a specific functional behavior and processing capability of the system component (`arc_warc_verify`), stating what it will do using metadata to match records. This specifies a concrete system operation that can be tested.
+
+<TRUE>"
+True,True,True,693,The ELSS must use English (UK) localizations for all UK Electronic Logbook features.,"The sentence uses the mandatory modal ""must"" to prescribe a specific localization behavior for the system's electronic logbook features, which is a testable system requirement.
+
+<TRUE>"
+True,True,True,360,"The ESS random vibration Power Spectral Density for the flight NE shall (3.2.3.1.3.12.2.1) be as follows: Total 10.8 grms …[  Frequency, Hz  Level g2/Hz 20 0.015  20-50 +3 dB/Octave  50-800  0.09 800-2000  -3 dB/Octave 2000 0.015","The text prescribes a specific, mandatory engineering property (the Power Spectral Density) that the flight NE system must exhibit, using the prescriptive modal verb ""shall"" along with exact technical parameters. A tester can verify this against the delivered hardware/system.
+
+<TRUE>"
+True,True,True,785,"DigitalHome Planner shall provide a user with the capability to direct the system to set various preset home parameters (temperature, humidity, security contacts, and on/off appliance/light status) for certain time periods.","Reasoning: The sentence explicitly prescribes a mandatory system capability using the modal verb ""shall"", defining a specific feature the DigitalHome Planner must provide to the user. A tester could easily write a verification test based on this statement.
+<TRUE>"
+False,False,True,688,The data definitions and associated lists of valid codes are incorporated in the UK XML/XSD definitions.,"The text provides background information about where data definitions and valid codes are incorporated, functioning as a reference or description of an external standard rather than specifying a function or behavior of the system itself. 
+
+<FALSE>"
+True,True,True,258,"From the time that the NE failure has been identified, and the NE is recoverable, to the time the NE is recovered shall (3.1.11) be no more than 1.5 minutes.","The text contains the mandatory modal ""shall"" and specifies a precise, testable timing performance requirement for the system's recovery process. 
+
+<TRUE>"
+True,True,True,243,"FTSS shall [SRS230] only allow a single task residing on each specified virtual group to ""open"" the respective end of the pipe.","The sentence explicitly uses the mandatory modal verb ""shall"" and defines a specific, testable functional behavior of the system (FTSS). 
+
+<TRUE>"
+True,False,False,1361,"Digital projects, as well as databases, which manage resources that are not part of Library Operations’ collecting responsibility (e.g., the UMLS, Visible Human, image library projects in LHC) are outside the scope of these requirements.","Reasoning: This sentence defines the boundaries and scope of the project (""are outside the scope of these requirements""), which is background/scope information rather than a prescriptive capability or behavior of the system itself.
+<FALSE>"
+True,False,False,1350,The NLM Digital Repository is envisioned as one or more electronic storage systems within which digitized and born-digital objects created or acquired by NLM reside. ,"The text describes the high-level vision, background, and conceptual purpose of the NLM Digital Repository rather than prescribing a concrete, testable system capability or behavior. Therefore, it serves as background context rather than a functional requirement.
+
+<FALSE>"
+True,True,True,166,"If the FCP is configured as a triplex, and if the NEFU is not still active (3 NEs active total), and another failure in the FCP FCR is diagnosed, Redundancy Management shall [SRS284] mask out the processors on the failed FCR. ","The text explicitly prescribes mandatory system behavior using the modal verb ""shall"" directed at a specific system component (""Redundancy Management shall mask out the processors...""), and it can be directly tested by a verification engineer.
+
+<TRUE>"
+True,True,True,125,FTSS IBIT executes on the Flight Control Processors (FCPs) at system initialization. ,"This sentence describes concrete, automatic system behavior occurring at a specific time (system initialization) on specific processors, which is directly testable as a system capability. 
+
+<TRUE>"
+False,True,False,1444,The system design and architecture should minimize duplicate data entry of any metadata for objects in the NLM Digital Repository.,"The sentence specifies a prescriptive functional property of the system (""The system design and architecture should minimize..."") aimed at preventing duplicate data entry, which is a testable system capability and behaviour. 
+
+<TRUE>"

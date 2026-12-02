@@ -1,0 +1,147 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,363,The NE shall (3.2.3.2.3) support at least 6 virtual groups.,"The sentence uses the explicit modal ""shall"" to prescribe a concrete, testable capacity of the system (""The NE shall... support at least 6 virtual groups""), making it a system requirement.
+
+<TRUE>"
+True,True,True,320,The operating temperature range for the prototype NEs shall (3.2.3.1.1.3) be from 0 to 32.2º C at the inlet to the cooling fans.,"The sentence explicitly uses the modal verb ""shall"" to prescribe a mandatory physical and environmental property (operating temperature range) for the prototype NEs system. A tester could easily verify this against the delivered hardware.
+
+<TRUE>"
+True,True,True,324,It shall (3.2.3.1.2.2) be able to be installed in an Air Transportable Rack (ATR) Chassis with .8 pitch spacing card slots.,"The sentence uses the modal verb ""shall"" and prescribes a specific physical and mechanical property that the delivered system must possess (the ability to be installed in a specified chassis type and spacing). This is a testable system constraint/capability.
+
+<TRUE>"
+True,True,True,332,Test points shall (3.2.3.1.2.10) be made available at the P2 connector for examining the operational status of the NE.,"The sentence uses the modal verb ""shall"" to mandate a specific hardware/interface capability (test points made available at the P2 connector) for the system or its sub-assembly, which is directly testable.
+
+<TRUE>"
+True,False,False,1469,"Each approach focuses on all types of materials in the Library’s collections including but not limited to printed monographs and journals, manuscripts and archives, prints and photographs, and audiovisuals.","The text describes the scope and focus of different approaches regarding the library's collections rather than prescribing a specific behavior, capability, or function that the delivered system must provide. It serves as background or domain context rather than a testable system requirement.
+
+<FALSE>"
+True,True,True,917,Submission volumes and schedules are managed and monitored.,"Reasoning: The sentence describes a functional capability and system behavior regarding submission volumes and schedules, implicitly prescribing that the system must provide this management and monitoring functionality. A tester could write an acceptance test to verify this feature.
+
+<TRUE>"
+True,True,True,513,"Finally, for software exceptions only, the FTPP system shall (3.3.12.3) then “jump back” to the initialization point for the offending task.","The sentence explicitly uses the mandatory modal verb ""shall"" and prescribes a specific, testable internal behavior for the FTPP system when handling software exceptions. Therefore, it is a definitive system requirement.
+
+<TRUE>"
+True,True,True,43,"The scheduler shall [SRS027] give tasks priority values according to their rate - the higher the rate, the higher the priority.","The sentence explicitly uses the modal ""shall"" and prescribes a specific internal system behavior and rule for the scheduler component regarding task prioritization. A tester could easily verify this behavior against the delivered software.
+
+<TRUE>"
+True,True,True,210,Support Services shall [SRS299] switch to the redundant MPCC device to continue telemetry and/or remote commanding operations. Note that there are only two CTCs. CTC1 is connected to FCC1 and FCC3. CTC2 is connected to FCC2 and FCC4.,"The sentence contains an explicit modal requirement directed at the system component (""Support Services shall switch...""), specifying a concrete operational behavior and response to a condition. 
+
+<TRUE>"
+True,False,False,1348,Preserving digital material presents a different set of technological challenges from those of preserving analog material. ,"Reasoning: This sentence describes general background information regarding digital versus analog preservation, rather than prescribing a specific behavior, capability, or property of the system to be delivered. 
+<FALSE>"
+True,True,True,238,"FTSS shall [SRS226] provide ""immediate"" message passing services in the form of ""pipes"".","The sentence explicitly prescribes a mandatory system capability (""shall provide"") for the FTSS software component, specifically defining its message passing service behavior. A tester could readily write a test case to verify that FTSS delivers this functionality.
+
+<TRUE>"
+True,True,True,58,The scheduler shall [SRS198] execute all the tasks in each of the rate groups that have been installed in the current mode.,"The text explicitly uses the modal verb ""shall"" to prescribe a specific, testable runtime behavior of the system's scheduler. Therefore, it is a functional requirement.
+
+<TRUE>"
+True,False,False,1331,Prepared by the NLM Digital Repository Working Group,"This sentence is a piece of document metadata (document scaffolding) indicating authorship, rather than a description of system behavior or capability. 
+
+<FALSE>"
+True,True,True,878,Monitors and ensures that AIPs are not corrupted during transfers.,"The sentence describes a continuous system capability and behavior—monitoring and ensuring the integrity of AIPs during transfers—which is testable and directly prescribes a function the delivered system must perform.
+
+<TRUE>"
+True,False,False,1228,"Although the general user is not familiar with the technical features of the DH system, he/she is familiar with the use of a web interface and can perform simple web operations (logging in and logging out, browsing web pages, and submitting information and requests via a web interface).","The text describes the background, skills, and familiarity of the general user regarding web interfaces rather than prescribing a specific behavior, capability, or function that the system must provide. Therefore, it serves as contextual actor/user description rather than a system requirement.
+
+<FALSE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"The sentence describes a high-level purpose, background, or scope item (""Establishes workflows and business processes..."") rather than prescribing a concrete capability, behaviour, or function that the delivered software system itself must implement or support. Therefore, it is not a system requirement.
+
+<FALSE>"
+True,False,False,1265,Section 3.6 identifies the adaptation requirements.,"This sentence merely describes document structure and points the reader to another part of the text (""Section 3.6 identifies...""), rather than prescribing a behavior or capability of the system itself. 
+
+<FALSE>"
+True,True,True,308,The NE shall (3.2.2.7.1) place a timestamp in the input information block of each packet successfully delivered to an FCP or ICP.,"The text explicitly uses the modal verb ""shall"" to prescribe a specific, testable behavior that the system (the NE) must perform regarding packet delivery and timestamps. A tester could easily verify this behavior against the delivered software.
+
+<TRUE>"
+True,True,True,565,"The Center shall support the following status information about each Dynamic Lane: Network identifier (owner of dynamic lane), Link Identifier, Dynamic Lane Identifier, Dynamic Lane Name, Indicator Status, Failure State, Plan, Type, Transition Time.","Reasoning: The sentence explicitly prescribes system functionality using the mandatory modal verb ""shall"" to define data support capabilities for each Dynamic Lane. It is testable and focuses directly on the system's behaviour and data rules.
+<TRUE>"
+True,True,True,142,Continuous BIT shall [SRS096] diagnose the faulty FCR within 1 second after detecting a failure.,"The sentence explicitly uses the modal verb ""shall"" to prescribe a mandatory system behavior (diagnosing the faulty FCR within 1 second after detecting a failure), which can be directly tested by a verification engineer.
+
+<TRUE>"
+False,False,True,980,Provides advice on the application of these IP designs and migration plans to specific repository holdings and submissions.,"Reasoning: The text provides advisory guidance (""Provides advice on..."") rather than specifying a firm, testable system capability or behaviour. This falls under design guidance or descriptive context rather than a mandatory requirement.
+
+<FALSE>"
+True,False,False,1412,As new standards are developed NLM will need to review them for use by the repository.,"This sentence describes an obligation or future intention regarding the organization's (NLM's) business processes rather than prescribing a specific capability, behavior, or function of the software system itself. Therefore, it falls under the background, purpose, or project workflow exclusion rather than being a system requirement.
+
+<FALSE>"
+True,True,True,909,Keeps an audit trail of all actions.,"This sentence is a capability fragment written in the imperative form (""Keeps""), which describes a concrete system behaviour (maintaining an audit trail) that can be directly tested against the delivered software.
+
+<TRUE>"
+True,False,False,1370,A crucial feature of a digital repository created and maintained by NLM will be providing the various access levels required by the different types of users. ,"The sentence uses ""will be"" to describe a future property of the digital repository, acting as a high-level overview or introductory statement about the system's purpose rather than a direct, testable prescriptive capability. Therefore, it serves as background or introductory context rather than a strict system requirement.
+
+<FALSE>"
+True,True,True,84,"Communication services shall [SRS048] provide ""immediate"" message passing services in the form of ""pipes"". ","The sentence uses the modal verb ""shall"" and prescribes a specific capability that the communication services system must provide. This is a direct, testable behavioral requirement for the system.
+
+<TRUE>"
+True,False,False,1281,"The following documents of the exact issue shown, or current issue if not shown, form a part of this specification to the extent specified herein. ","This sentence defines document references and scope boilerplate (""form a part of this specification"") rather than prescribing a behavior, capability, or property of the delivered system. 
+
+<FALSE>"
+True,True,True,702,The ELSS must provide Electronic Logbook data for transmission to the UK fisheries administrations’ ERS system in accordance with the frequency requirements defined below (Section 5.1).,"The sentence uses the modal verb ""must"" and explicitly prescribes a mandatory capability that the ELSS system must provide for transmitting data to the external ERS system. A tester could readily verify this behavior against the delivered software.
+
+<TRUE>"
+True,False,False,1273,Section 3.14 identifies training-related requirements.,"This sentence describes the contents and organization of a specific document section rather than specifying a behaviour, capability, or property of the system itself. Therefore, it is document scaffolding and informative text rather than a system requirement.
+
+<FALSE>"
+True,False,False,1503,IEEE - Institute of Electrical and Electronic Engineers.,"This text defines an acronym (Institute of Electrical and Electronic Engineers) and serves as glossary or reference information rather than prescribing system behavior or capabilities. Therefore, it is document scaffolding/reference material and not a system requirement.
+
+<FALSE>"
+True,True,True,939,"Develops multiple preservation strategies dependent upon, and specific to, the nature of digital material.","The text describes a function to be performed by the system (developing specific preservation strategies based on the digital material) functioning as a capability fragment. A tester could verify that the system successfully provides these distinct strategies.
+
+<TRUE>"
+True,True,True,741,"Product MUST provide data capture screens for the entry C of the logbook, transhipment and landing declaration data that is required to be transmitted to the UK fisheries administrations’ ERS system.","The text explicitly uses the modal verb ""MUST"" and defines a mandatory capability that the product must provide (data capture screens). It is a testable, prescriptive statement regarding system functionality.
+
+<TRUE>"
+True,True,True,864,Recognizes and documents relations among files.,"The text is a capability fragment describing a specific functional behavior the system is expected to perform (recognizing and documenting file relations), which is testable and directly prescribes system functionality.
+
+<TRUE>"
+True,False,False,1242,"As part of the final project report the development team will describe their efforts to minimize costs, including price comparisons between DH elements and comparable/competitive elements.","This sentence describes an obligation on the development team regarding the final project report and cost comparisons, rather than a capability or behavior of the delivered system itself. Therefore, it is project management information rather than a system requirement.
+
+<FALSE>"
+False,False,True,835,"Other problems will allow rejection of entire package or part of a package, depending on content.","The sentence describes a potential capability or behaviour of the system regarding the handling and rejection of packages, using the ambiguous modal ""will"" to specify functional processing rules. However, it functions more as a general descriptive statement of system capability (""Other problems will allow rejection..."") rather than a prescriptive requirement or a strict testable system command. 
+
+<FALSE>"
+True,True,True,494,The SEP shall (3.3.10.15) be able to increment to at least 1 day without rolling over.,"The sentence explicitly uses the mandatory modal verb ""shall"" and prescribes a specific, testable functional capability for the system (the SEP) regarding its time-incrementing behavior without rolling over. 
+
+<TRUE>"
+False,False,True,183,Redundancy Management picks up where it left off in these attempts.,"This sentence serves as background, historical context, or narrative overview rather than a prescriptive specification of a concrete system behaviour or capability. It describes an ongoing effort or previous work rather than mandating a testable system feature.
+
+<FALSE>"
+True,True,True,1000,"NLM System Administration/Programming Access: Provides an NLM Administrative/Programming Level, ultimate rights to the system, required for its management, development, and for assigning appropriate rights to users.","The text describes a specific access level and functionality that the system must provide for administration, development, and user management. It specifies a concrete system capability and property that can be tested against the delivered product.
+
+<TRUE>"
+True,True,True,686,"The ELSS Report Types to be transmitted from a vessel are: Departure (DEP), Fishing Activity (FAR), Relocation of Catch (RLC), Transhipment (TRA), Entry into Zone (COE), Exit from Zone (COX), Control Point Area (GBRCON), Discard (DIS), Prior Notification of Arrival to Port (PNO), End of Fishing (EOF), Return to Port (RTP), Landing Declaration (LAN).","The text lists and defines specific data report types that the system must handle, acting as a data/content specification for what the system processes and transmits. 
+
+<TRUE>"
+False,False,True,163,All the possible configuration changes are shown in REF _Ref504962431 Figure 3‑2.,"This sentence points to a figure within the document (""REF _Ref504962431 Figure 3-2"") rather than prescribing a behavior, capability, or property of the system itself. It is a document reference/scaffolding statement.
+
+<FALSE>"
+True,True,True,880,Keeps an audit trail of all actions.,"Reasoning: The text uses an imperative, present-tense phrasing (""Keeps an audit trail"") that specifies a concrete system capability and behavior, which is testable against the delivered system.
+<TRUE>"
+True,False,False,1481,See Sections 7.4.4 and 7.5 for more details on specific policy areas.,"This sentence is a cross-reference pointing the reader to other sections of the document for more information (""See Sections 7.4.4 and 7.5""). It is an example of document scaffolding and informative text rather than a prescriptive statement of system behavior or capability.
+
+<FALSE>"
+True,True,True,406,During start up the FCP watchdog timer shall (3.3.2.45) be active.,"The text explicitly uses the mandatory modal ""shall"" to prescribe a specific, testable behavior and operational state for the system (the FCP watchdog timer during startup). This fits the definition of a functional system requirement.
+
+<TRUE>"
+True,True,True,855,Keeps an audit trail of all actions.,"The text specifies concrete system behaviour and functionality using an implied imperative form (""Keeps an audit trail...""), acting as a capability requirement that can be directly tested against the system.
+
+<TRUE>"
+True,True,True,389,"On each ICP/PMC1553, the FTPP system shall (3.3.2.34) configure the Radstone firmware to perform the IBIT tests shown in Table 3.3.2.3, ICP/PMC1553 IBIT Table.","The sentence uses the modal verb ""shall"" to prescribe a specific, testable behavior that the FTPP system must perform on the Radstone firmware. It directly defines a mandatory system capability rather than functioning as document scaffolding or an environmental constraint.
+
+<TRUE>"
+True,True,True,141,"The presence test shall [SRS184] also ascertain that all processors are executing the same 50 Hz, 10 Hz and 1 Hz frames.","The sentence uses the modal verb ""shall"" to prescribe a specific, testable functional behavior that the system (specifically via the presence test) must perform to ascertain processor synchronization. Therefore, it is a firm system requirement.
+
+<TRUE>"
+True,False,False,1398,"Lack of standards for file types (e.g., e-books).","Reasoning: This sentence describes a general industry background problem or domain context (lack of standards) rather than prescribing a specific behavior, capability, or property of the system to be built. It is a statement of context or motivation, not a testable system requirement.
+<FALSE>"
+True,True,True,195,"During alignment, Redundancy Management shall [SRS126] update MET (and, by extension, SEP).","The sentence explicitly prescribes a mandatory system action (""shall update"") to be performed by a system component (Redundancy Management) during a specific state, making it a testable behavioral requirement.
+
+<TRUE>"
+True,True,True,524,Each interrupt shall (3.4.1.2.7) be preceded by the FCP writing the information listed in 3.4.1.1.1-6 to a shared memory block over the VME backplane bus to its counterpart ICP.,"The sentence explicitly mandates a specific system behavior and data transfer mechanism using the modal verb ""shall"" directed at the system components. It is a concrete, testable requirement for system operation.
+
+<TRUE>"
+True,True,True,471,"The Memory Management software shall (3.3.8.2) periodically ""scrub"" volatile and read/write memory in the FCP.","The sentence explicitly uses the modal verb ""shall"" to prescribe a mandatory, testable behavior for the Memory Management software system. 
+
+<TRUE>"
+True,True,True,722,All deletions must be easily identifiable within the ELSS user interface.,"Reasoning: The sentence uses the mandatory modal ""must"" and prescribes a concrete user interface behavior for the system regarding how deletions are displayed. A tester could easily verify this against the delivered ELSS user interface.
+
+<TRUE>"

@@ -1,0 +1,137 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1541,"NPAC SMS shall remove a Service Provider from the Failed SP List of an SV, upon successful recovery of the subscription data.","The sentence uses the modal verb ""shall"" directed at the system (NPAC SMS) to specify a concrete and testable system behavior upon a specific event. According to the document-specific conventions for `npac.doc`, ""shall"" statements represent system requirements.
+
+<TRUE>"
+False,False,True,1941,That option is set by the user in his/her website account settings.,"The sentence uses an anaphoric reference (""That option"") and is written in descriptive, explanatory prose rather than prescribing a system capability or behavior. It reads more like user manual text or background explanation than a testable system requirement.
+
+<FALSE>"
+True,True,True,1980,"The system should record changes to application entities in the form of „created user/time‟, „modified user/time‟ fields.","The sentence prescribes a concrete system behavior using the modal verb ""should,"" detailing how application entity changes must be recorded. A tester could readily write an acceptance test against this specification.
+
+<TRUE>"
+True,False,False,5042,"While this document is intended to record the requirements that apply to a particular implementation of the system, the Requirements Matrix tracks all proposed requirements for the system. ","The sentence describes the purpose and scope of the document and the Requirements Matrix, rather than specifying a behavior or capability of the system itself. This falls under document scaffolding and metadata.
+
+<FALSE>"
+True,True,True,890,NPAC SMS shall default the LSMS NPA-NXX-X Indicator to FALSE. (Previously NC-20),"The text explicitly uses the mandatory modal ""shall"" with the system (NPAC SMS) as the subject, prescribing a specific, testable default behavior for data handling. According to the conventions for npac.doc, ""shall"" statements like this are requirements.
+
+<TRUE>"
+True,True,True,1095,NPAC SMS shall require the Service Provider ID and/or Service Provider name from the user to identify the Service Provider data to be deleted.,"The sentence prescribes a mandatory system behavior for the ""NPAC SMS"" using the modal verb ""shall,"" which directly matches the document-specific convention for npac.doc where ""shall"" statements are classified as requirements. 
+
+<TRUE>"
+True,False,False,3719,"At the individual nodes, the methods for acquisition and compilation of data are conducted on basis of individual, proprietary methods not subject to this specification.","The sentence describes background and scope information regarding methods at individual nodes, explicitly stating they are out of scope (""not subject to this specification""), rather than prescribing a behavior or capability for the system itself. Therefore, it is a descriptive contextual statement rather than a requirement.
+
+<FALSE>"
+True,True,True,934,"NPAC SMS shall, after displaying the Pending-Like No-Active Subscription Version(s) and Pending-Like Port-to-Original Subscription Version(s) Report, to the screen, allow the NPAC Personnel to choose an output destination for the report. (Previously N-130.2)","The sentence explicitly uses the modal verb ""shall"" directed at the system (""NPAC SMS"") to prescribe a concrete functional capability. According to the document conventions for `npac.doc`, ""shall"" statements are requirements.
+
+<TRUE>"
+True,False,False,4848,"Clarus – The Nationwide Surface Transportation Weather Observing and Forecast System; Pisano, Pol, Stern, and Goodwin; TRB 2005.","This text is a bibliographic reference listing authors, a title, and a publication year, which falls under document scaffolding and references rather than a prescriptive system requirement.
+
+<FALSE>"
+True,False,False,4208,"Hence, the main objective of Libra is to provide Quality of Service (QoS) computational economy in cluster computing.","The sentence describes the main objective and purpose of the project rather than prescribing a specific, testable system behavior or capability. Statements concerning project objectives, purpose, and background are considered non-requirements.
+<FALSE>"
+False,True,False,2947,Generate language (natural language) and charset values.,"The text is an imperative capability fragment that specifies a concrete function the system must perform (generating language and charset values), which is a standard form for functional requirements. 
+<TRUE>"
+True,True,True,403,The authoring tool allows the user to manage a palette and its colours. Colours are organised in a palette.,"The sentence specifies a concrete system capability (""allows the user to manage a palette and its colours"") and data organization, which is testable and directly describes the system's expected behavior. 
+
+<TRUE>"
+False,False,True,2378,"For PeaZip’s installation and use, requirements are almost zero. ","This sentence is a general descriptive statement about the software's low installation prerequisites and resource footprint rather than a prescriptive requirement specifying what the delivered system must do. Therefore, it is informative background information rather than a requirement.
+<FALSE>"
+True,False,False,5221,"MB - Megabyte = 1,000,000 bytes.","This text is a definition/glossary entry explaining the meaning and value of an acronym (MB - Megabyte), which falls under the explicit exclusions for non-requirements. It does not prescribe any system behavior.
+
+<FALSE>"
+False,False,True,355,The monolithic implementation which is used at the moment does not support modelling of upcoming functionality requests and it is very difficult to maintain and extend. ,"This sentence describes the current state, problems, and background motivation of the existing system rather than prescribing a capability or behaviour for the delivered system. Therefore, it is part of the background and motivation context rather than a requirement.
+
+<FALSE>"
+True,True,True,1042,"NPAC SMS shall allow NPAC Personnel to re-send Block Information, one Block at a time, via the NPAC Administrative Interface. (B-575.1)","The sentence uses the modal verb ""shall"" and specifies a mandatory system capability for the NPAC SMS. According to the document-specific conventions for npac.doc, ""shall"" statements are requirements.
+<TRUE>"
+True,False,False,4508,"The NPAC will execute a background process, once a day, to check for Block completeness. ","The sentence uses the word ""will"" instead of ""shall"". According to the document-specific conventions for npac.doc, statements using ""will"" are informative rather than prescriptive requirements.
+
+<FALSE>"
+True,True,True,1556,"NPAC SMS shall, for a resync of a disconnect Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block, allow the non-EDR Local SMS to recover the Create request of the Subscription Version that was created to restore default routing, regardless of it’s status, and regardless of the status of the Subscription Version that was active prior to the disconnect broadcast, to a non-EDR Local SMS. (Previously SV-550)","The sentence uses the strong modal verb ""shall"" with the system (""NPAC SMS"") as the subject, prescribing a specific and testable system capability. According to the document-specific conventions for npac.doc, ""shall"" statements are requirements.
+
+<TRUE>"
+True,False,False,3635,A specific application service element for telecontrol purpose. [2],"The text is a descriptive statement, definition, or reference note (indicated by the citation ""[2]"") rather than a prescriptive requirement specifying system behavior or capabilities. 
+
+<FALSE>"
+False,False,True,1965,This eliminates the need for designing a second set of screens to be used on mobile units with limited display capabilities.,"The sentence explains the rationale, motivation, and benefit of a design decision rather than prescribing a mandatory system behavior or capability. It is background information about the design approach rather than a testable requirement.
+
+<FALSE>"
+False,True,False,4649,Parameter tunable to the value specified by the contracting region for long business days.,"The text is a capability/property fragment that specifies a concrete system configuration requirement regarding parameter tunability, which is testable against the delivered system. 
+
+<TRUE>"
+True,True,True,766,"NPAC SMS shall allow Service Providers to delete their LRN data via the NPAC SMS to Local SMS interface or the SOA to NPAC SMS interface provided the changes do not cause any updates to the Subscription Versions, or Number Pooling Block Information.","The sentence explicitly prescribes a concrete system capability for the NPAC SMS using the modal verb ""shall."" Under the conventions for `npac.doc`, ""shall"" statements represent functional requirements.
+
+<TRUE>"
+True,False,False,4237,The rest of the SRS examines the specifications of the Libra Scheduler in detail. ,"The sentence describes the structure and contents of the document itself (document scaffolding/meta-text) rather than prescribing a capability, behavior, or property of the system. 
+
+<FALSE>"
+False,False,True,53,Horizontal scrolling should be avoided wherever possible.,"The sentence provides general UI design guidance and recommendations rather than a firm, testable system requirement or capability, as indicated by the phrasing ""should be avoided wherever possible."" 
+
+<FALSE>"
+False,False,True,347,"The most important requirement is the stability of the system on a high-level user application level, which is a consequence of the availability of basic network and terminal functionality.","The sentence is a meta-statement discussing what the most important requirement is and providing background context, rather than prescribing a direct, testable system capability or behavior. 
+
+<FALSE>"
+False,False,True,328,The user of the MultiMahjongServer will most likely have general knowledge of a Web Server environment.,"The sentence describes the expected knowledge and background of the user rather than prescribing a system capability, behavior, or property. Therefore, it is background information or an assumption rather than a system requirement.
+<FALSE>"
+True,False,False,3149,"A dialogue box (6.3.6) appears on the Bob's computer displaying the options to begin the game (4.2.1, 4.2.2). Bob enters his name (4.2.2.1), chooses an icon (4.2.2.2), sets the score limit (4.2.2.4) and decides to select one human opponent and two CO opponents (4.2.2.3). ","The text narrates a specific usage scenario involving an actor (""Bob"") performing a sequence of actions to set up a game, which represents use-case narration rather than a prescriptive system requirement. Under the classification rules, scenario steps and use-case narratives are not requirements.
+
+<FALSE>"
+True,False,False,2837,"Citizens can register their complaints with police and then based on the evidence, facts and following investigation, police shall take the complaint forward. ","The sentence outlines a business process and places an operational obligation on the police (""police shall take the complaint forward"") rather than prescribing a capability or behavior of the software system itself. 
+<FALSE>"
+True,False,False,5073,"It focuses on the company, the stakeholders and applications, which allow for online sales, distribution and marketing of electronics.","The sentence provides introductory context and describes the focus of the document or project rather than prescribing a specific system behaviour or capability. Therefore, it is background information rather than a testable requirement.
+<FALSE>"
+True,True,True,1147,"NPAC SMS shall accept the following optional fields from NPAC personnel or the new Service Provider upon Subscription Version creation for an Inter-Service Provider port: Billing Service Provider ID, End‑User Location ‑ Value,  End‑User Location ‑ Type.","The sentence uses the strong modal verb ""shall"" with the system (""NPAC SMS"") as the subject to prescribe a concrete, testable data acceptance behavior upon Subscription Version creation. According to the document-specific conventions for npac.doc, ""shall"" statements are requirements.
+
+<TRUE>"
+True,False,False,4268,"A basic module of job accounting and payment considerations will be provided, as they are not the focus of the scheduler.","The sentence describes design scope and rationale (""as they are not the focus of the scheduler"") rather than prescribing a concrete, testable system capability or behavior. 
+
+<FALSE>"
+True,False,False,4904,These basic processes are shown in Figure 2 in terms of Clarus system objects and their interactions. ,"The sentence merely describes what is depicted in a figure within the document, acting as document scaffolding rather than prescribing a system capability or behaviour. 
+<FALSE>"
+True,True,True,2621,The system’s back-end servers shall never display a customer’s password. The customer’s password may be reset but never shown.,"The text prescribes mandatory system behavior and security rules regarding password handling, using the strong modal ""shall"" for a negative requirement (""shall never display""). It specifies concrete system rules that can be directly tested by an acceptance tester.
+
+<TRUE>"
+True,True,True,2290,The Clarus program shall maintain information about service provider communications.,"The sentence explicitly prescribes a system capability using the modal verb ""shall"" applied to the software (""The Clarus program""), which directly aligns with the document-specific convention that ""shall"" statements in ""clarus high.doc"" are requirements.
+<TRUE>"
+True,False,False,3690,The wind farm will typically have its own high voltage feeder network with a number of small substations. ,"The sentence describes the physical environment and infrastructure of the wind farm rather than prescribing a capability or behaviour of the software system itself. It is background information rather than a requirement.
+
+<FALSE>"
+True,True,True,1575,"The identity of all NPAC SMS system users, both individuals and remote machines, must be verified or authenticated to enter the system, and to access restricted data or transactions over the NPAC Administrative and NPAC SOA Low-Tech Interfaces.","The sentence uses the modal verb ""must"" to mandate a mandatory security function (user and remote machine authentication) that the system must enforce, making it a testable system requirement.
+<TRUE>"
+True,False,False,2957,API Application Programming Interface,"This text is a definition or acronym expansion rather than a prescriptive system capability. It serves as glossary content rather than a testable requirement.
+
+<FALSE>"
+True,False,False,4140,− Developers who can review project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it (design and code the application – it sets the guidelines for future development).,"The sentence describes the benefits and goals for a specific stakeholder group (developers) rather than prescribing a behavior, capability, or property of the system itself. Therefore, it falls under background, motivation, or stakeholder descriptions rather than a system requirement.
+<FALSE>"
+True,False,False,4297,Appendix E Download File Examples – This section provides descriptions of the NPAC SMS data download files.,"This sentence is document scaffolding (""This section provides descriptions..."") which describes the contents of the document rather than prescribing a system capability or behaviour. 
+
+<FALSE>"
+True,False,False,4362,Alternate courses of events (variants of the basic course or error paths) are described in the detailed sections later in this document and in the NPAC SMS Interoperable Interface Specification.,"This sentence merely refers to where information can be found within the document and its companion specifications, acting as document scaffolding and cross-referencing rather than prescribing system behavior. 
+<FALSE>"
+True,False,False,3400,The use case describes the edit operation that the Inventory Admin can do.,"The sentence describes the content and purpose of a use case (""The use case describes..."") rather than prescribing a concrete system behaviour, capability, or rule. This is a form of use-case narration and artifact description rather than a system requirement.
+<FALSE>"
+True,False,False,2986,JOBES- Joint Operation Planning and Execution System.,"The text defines an acronym and provides background terminology rather than prescribing a concrete system behaviour, capability, or requirement. Under the exclusions list, definitions, glossary entries, and acronym expansions are classified as NOT a requirement.
+
+<FALSE>"
+False,False,True,225,Any DA group member or authorised inventory group member asset is owned by the department.,"The sentence states a business rule or domain fact regarding asset ownership rather than prescribing a capability, behavior, property, or rule of the software system itself. Therefore, it is not a requirement.
+
+<FALSE>"
+False,False,True,2791,"The system produces useful demographic statistics, including transactions by geographical regions, age ranges, etc. ","The sentence uses subjective language (""useful"") and an open-ended qualifier (""etc.""), making it a high-level summary statement rather than a precise, testable system requirement. 
+<FALSE>"
+True,False,False,3972,"As far as hardware is concerned, PeaZip requires an x-86 compatible CPU, due to some performance critical sections written in ASM. ","The sentence specifies a hardware constraint and provides background/rationale (""due to some performance critical sections written in ASM"") rather than prescribing a system capability, behavior, or functional property. Operating environment constraints and background/rationale statements are not considered system requirements.
+
+<FALSE>"
+True,True,True,1337,NPAC SMS shall broadcast the disconnect Subscription Version message to the Local SMSs that are accepting Subscription Version data downloads for the given NPA-NXX via the NPAC SMS to Local SMS Interface.,"The sentence explicitly prescribes a mandatory system behavior for the NPAC SMS using the modal verb ""shall"", which fits the document-specific convention for `npac.doc` where ""shall"" statements are requirements. 
+
+<TRUE>"
+True,True,True,2090,"For unique and stock items, the system makes pricing recommendations to the user on the item entry screen (see Suggest Item Price)","The sentence specifies concrete system behavior in the present tense (""the system makes pricing recommendations..."") on a specific screen, which describes a testable system capability.
+
+<TRUE>"
+True,False,False,3294,"Finally, the tech writer will use this to assist with user documentation. ","The sentence describes an action and workflow carried out by a person (the tech writer) rather than prescribing a capability, behavior, or property of the system itself. 
+
+<FALSE>"
+True,False,False,2956,ANSI American National Standards Institute,"This text simply defines an acronym (ANSI stands for American National Standards Institute) and serves as a reference or glossary entry rather than prescribing a system capability or behavior. 
+
+<FALSE>"
+True,True,True,946,"NPAC SMS shall, upon modifying the effective date for an NPA-NXX-X, and where the Block Creation was a scheduled event within the NPAC SMS, also modify the corresponding date for that Block Create scheduled event. (Previously N-210)","The sentence explicitly uses the modal verb ""shall"" and prescribes mandatory system behavior for the NPAC SMS when modifying effective dates, which matches the convention for `npac.doc` where ""shall"" statements are treated as requirements.
+
+<TRUE>"

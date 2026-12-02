@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.",<TRUE>
+True,False,False,1508,MADIS - Meteorological Assimilation Data Ingest System.,<FALSE>
+True,False,False,1233,"A DH Technician is specially trained by DigitalHomeOwner to be familiar with the functionality, architecture, and operation of the DH system product.",<FALSE>
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,<TRUE>
+True,False,False,1264,Section 3.5 identifies internal data requirements.,"To determine if the text is a requirement, let's analyze its meaning:
+
+""Section 3.5 identifies internal data requirements.""
+
+This sentence is a descriptive statement about what Section 3.5 does (it identifies or lists requirements). It does not impose an obligation, mandate a function, or state a technical specification that must be fulfilled by the system or product itself. Therefore, it is a descriptive statement, not a requirement.
+
+<FALSE>"
+True,True,True,791,"The month report shall provide the day and time for which any security breaches occurred, that is, when the security alarms were activated.",<TRUE>
+True,True,True,480,The re-align function shall (3.3.8.13) be allowed only when permitted by the Vehicle/Mission Manager.,<TRUE>
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.",<TRUE>
+True,True,True,376,"After successfully completing IBIT, the software shall (3.3.2.3) continue with the initialization of VxWorks and FTSS software.",<TRUE>
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,<TRUE>
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,<TRUE>
+True,True,True,587,Yellow - speeds between TBD and TBD MPH. Red – speeds below TBD MPH.,<TRUE>
+True,False,False,1319,"Activities occurring during this time include but are not limited to IBIT, ISYNC, TNR, processors synchronization, task create and initialization, definition and initialization of Communications Services sockets, etc.",<FALSE>
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.",<TRUE>
+False,False,True,154,The virtual group configuration defines the mapping of physical hardware to virtual group(s). ,"To determine if the text is a requirement, let's analyze its grammatical mood and intent. 
+
+The sentence: *""The virtual group configuration defines the mapping of physical hardware to virtual group(s).""* is a descriptive statement. It explains what a virtual group configuration does (its function or definition) rather than mandating a specific action, behavior, or constraint that a system or user must fulfill (which typically uses modal verbs like ""shall,"" ""should,"" ""must,"" or ""will"").
+
+Therefore, it is descriptive, not prescriptive.
+
+<FALSE>"
+True,True,True,182,"Redundancy Management shall [SRS117] reintegrate a processor that is temporarily disabled during a time when alignment was not permitted, when alignment is subsequently permitted. ",<TRUE>
+True,True,True,21,"System Initialization, from hardware reset to starting of the 50 Hz timer, shall [SRS015] take no longer than 1.5 minutes.",<TRUE>
+True,True,True,245,The FTSS shall [SRS231] provide an API call to retrieve the current minor frame number sent from the FCP over the VME interface. Note that the NEFU ICP will not have this information since it does not have an FCP processor.,<TRUE>
+True,True,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,<TRUE>
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,<TRUE>
+True,True,True,561,"To support School Zone control in other centers, the Center shall be able to support the following device control command for a School Zone: network identifier (owner of school zone), School Zone Identifier, Username, Password, Plan",<TRUE>
+True,True,True,138,Continuous BIT shall [SRS093] execute on the FCP virtual group.,<TRUE>
+True,False,False,1416,Association of Research Libraries. SPEC Kit 292: Institutional Repositories (2006),<FALSE>
+True,False,False,1483,"The requirements in this section specify static and dynamic capacity for the number of users, connections, and other performance related factors. ","To determine if the text is a requirement, let's analyze its purpose:
+
+""The requirements in this section specify static and dynamic capacity for the number of users, connections, and other performance related factors.""
+
+This sentence is an *introductory statement* or a *descriptive meta-statement* about what the requirements in that section will cover. It does not actually impose a specific obligation, constraint, or function on the system itself (e.g., ""The system shall support X users""). Instead, it describes the category of requirements that follow.
+
+Therefore, it is not a requirement itself.
+
+<FALSE>"
+True,True,True,372,"The FTSS software and the VxWorks operating system, together, shall (3.3.1.3) take up no more than 3 Megabytes of ROM, when loaded into FCP or ICP memory.",<TRUE>
+True,True,True,709,"Each file should have the suffix of .xml, e.g. A1234520090623000001.xml.",<TRUE>
+True,False,False,1065,"Major new additions included: Ramp Meters Highway Advisory Radio (HAR), Traffic Signals Environmental Sensor Stations (ESS), High Occupancy Vehicle (HOV) Lanes, Parking Lots, School Zones, Railroad Crossings, Reversible Lanes, Dynamic Lanes, Transit.",<FALSE>
+False,True,False,1221,"The DH web server communicates, through a home wireless gateway device, with the sensor and controller devices in the home.",<TRUE>
+True,True,True,10,The FCP shall [SRS296] configure ICP simplex virtual groups for each channel in the FCP virtual group.,<TRUE>
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.",<TRUE>

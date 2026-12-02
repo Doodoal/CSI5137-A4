@@ -1,0 +1,51 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,1541,"NPAC SMS shall remove a Service Provider from the Failed SP List of an SV, upon successful recovery of the subscription data.",<TRUE>
+False,False,True,1941,That option is set by the user in his/her website account settings.,<FALSE>
+True,True,True,1980,"The system should record changes to application entities in the form of „created user/time‟, „modified user/time‟ fields.",<TRUE>
+True,False,False,5042,"While this document is intended to record the requirements that apply to a particular implementation of the system, the Requirements Matrix tracks all proposed requirements for the system. ",<FALSE>
+True,True,True,890,NPAC SMS shall default the LSMS NPA-NXX-X Indicator to FALSE. (Previously NC-20),<TRUE>
+True,True,True,1095,NPAC SMS shall require the Service Provider ID and/or Service Provider name from the user to identify the Service Provider data to be deleted.,<TRUE>
+True,False,False,3719,"At the individual nodes, the methods for acquisition and compilation of data are conducted on basis of individual, proprietary methods not subject to this specification.",<FALSE>
+True,True,True,934,"NPAC SMS shall, after displaying the Pending-Like No-Active Subscription Version(s) and Pending-Like Port-to-Original Subscription Version(s) Report, to the screen, allow the NPAC Personnel to choose an output destination for the report. (Previously N-130.2)",<TRUE>
+True,False,False,4848,"Clarus – The Nationwide Surface Transportation Weather Observing and Forecast System; Pisano, Pol, Stern, and Goodwin; TRB 2005.",<FALSE>
+True,False,False,4208,"Hence, the main objective of Libra is to provide Quality of Service (QoS) computational economy in cluster computing.",<FALSE>
+False,True,False,2947,Generate language (natural language) and charset values.,<TRUE>
+True,True,True,403,The authoring tool allows the user to manage a palette and its colours. Colours are organised in a palette.,<TRUE>
+False,False,True,2378,"For PeaZip’s installation and use, requirements are almost zero. ",<FALSE>
+True,False,False,5221,"MB - Megabyte = 1,000,000 bytes.",<FALSE>
+False,False,True,355,The monolithic implementation which is used at the moment does not support modelling of upcoming functionality requests and it is very difficult to maintain and extend. ,<FALSE>
+True,True,True,1042,"NPAC SMS shall allow NPAC Personnel to re-send Block Information, one Block at a time, via the NPAC Administrative Interface. (B-575.1)",<TRUE>
+False,True,False,4508,"The NPAC will execute a background process, once a day, to check for Block completeness. ",<TRUE>
+True,True,True,1556,"NPAC SMS shall, for a resync of a disconnect Subscription Version of a ported pooled TN, where the TN is contained within a Pooled 1K Block, allow the non-EDR Local SMS to recover the Create request of the Subscription Version that was created to restore default routing, regardless of it’s status, and regardless of the status of the Subscription Version that was active prior to the disconnect broadcast, to a non-EDR Local SMS. (Previously SV-550)",<TRUE>
+True,False,False,3635,A specific application service element for telecontrol purpose. [2],<FALSE>
+False,False,True,1965,This eliminates the need for designing a second set of screens to be used on mobile units with limited display capabilities.,<FALSE>
+False,True,False,4649,Parameter tunable to the value specified by the contracting region for long business days.,<TRUE>
+True,True,True,766,"NPAC SMS shall allow Service Providers to delete their LRN data via the NPAC SMS to Local SMS interface or the SOA to NPAC SMS interface provided the changes do not cause any updates to the Subscription Versions, or Number Pooling Block Information.",<TRUE>
+True,False,False,4237,The rest of the SRS examines the specifications of the Libra Scheduler in detail. ,<FALSE>
+True,True,True,53,Horizontal scrolling should be avoided wherever possible.,Answer: <TRUE>
+True,True,True,347,"The most important requirement is the stability of the system on a high-level user application level, which is a consequence of the availability of basic network and terminal functionality.",Answer: <TRUE>
+False,False,True,328,The user of the MultiMahjongServer will most likely have general knowledge of a Web Server environment.,<FALSE>
+False,True,False,3149,"A dialogue box (6.3.6) appears on the Bob's computer displaying the options to begin the game (4.2.1, 4.2.2). Bob enters his name (4.2.2.1), chooses an icon (4.2.2.2), sets the score limit (4.2.2.4) and decides to select one human opponent and two CO opponents (4.2.2.3). ",<TRUE>
+False,True,False,2837,"Citizens can register their complaints with police and then based on the evidence, facts and following investigation, police shall take the complaint forward. ",<TRUE>
+True,False,False,5073,"It focuses on the company, the stakeholders and applications, which allow for online sales, distribution and marketing of electronics.",<FALSE>
+True,True,True,1147,"NPAC SMS shall accept the following optional fields from NPAC personnel or the new Service Provider upon Subscription Version creation for an Inter-Service Provider port: Billing Service Provider ID, End‑User Location ‑ Value,  End‑User Location ‑ Type.",<TRUE>
+False,True,False,4268,"A basic module of job accounting and payment considerations will be provided, as they are not the focus of the scheduler.",<TRUE>
+True,False,False,4904,These basic processes are shown in Figure 2 in terms of Clarus system objects and their interactions. ,<FALSE>
+True,True,True,2621,The system’s back-end servers shall never display a customer’s password. The customer’s password may be reset but never shown.,<TRUE>
+True,True,True,2290,The Clarus program shall maintain information about service provider communications.,<TRUE>
+True,False,False,3690,The wind farm will typically have its own high voltage feeder network with a number of small substations. ,<FALSE>
+True,True,True,1575,"The identity of all NPAC SMS system users, both individuals and remote machines, must be verified or authenticated to enter the system, and to access restricted data or transactions over the NPAC Administrative and NPAC SOA Low-Tech Interfaces.",<TRUE>
+True,False,False,2957,API Application Programming Interface,Answer: <FALSE>
+True,False,False,4140,− Developers who can review project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it (design and code the application – it sets the guidelines for future development).,<FALSE>
+True,False,False,4297,Appendix E Download File Examples – This section provides descriptions of the NPAC SMS data download files.,<FALSE>
+True,False,False,4362,Alternate courses of events (variants of the basic course or error paths) are described in the detailed sections later in this document and in the NPAC SMS Interoperable Interface Specification.,<FALSE>
+True,False,False,3400,The use case describes the edit operation that the Inventory Admin can do.,<FALSE>
+True,False,False,2986,JOBES- Joint Operation Planning and Execution System.,Answer: <FALSE>
+True,True,True,225,Any DA group member or authorised inventory group member asset is owned by the department.,<TRUE>
+True,True,True,2791,"The system produces useful demographic statistics, including transactions by geographical regions, age ranges, etc. ",<TRUE>
+False,True,False,3972,"As far as hardware is concerned, PeaZip requires an x-86 compatible CPU, due to some performance critical sections written in ASM. ",<TRUE>
+True,True,True,1337,NPAC SMS shall broadcast the disconnect Subscription Version message to the Local SMSs that are accepting Subscription Version data downloads for the given NPA-NXX via the NPAC SMS to Local SMS Interface.,<TRUE>
+True,True,True,2090,"For unique and stock items, the system makes pricing recommendations to the user on the item entry screen (see Suggest Item Price)",<TRUE>
+True,False,False,3294,"Finally, the tech writer will use this to assist with user documentation. ",<FALSE>
+True,False,False,2956,ANSI American National Standards Institute,<FALSE>
+True,True,True,946,"NPAC SMS shall, upon modifying the effective date for an NPA-NXX-X, and where the Block Creation was a scheduled event within the NPAC SMS, also modify the corresponding date for that Block Create scheduled event. (Previously N-210)",<TRUE>

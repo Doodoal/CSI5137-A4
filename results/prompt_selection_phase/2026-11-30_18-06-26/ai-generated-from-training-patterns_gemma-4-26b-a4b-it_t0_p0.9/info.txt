@@ -1,0 +1,7 @@
+Name: ai-generated-from-training-patterns_gemma-4-26b-a4b-it_t0_p0.9
+Prompt: ../prompts/ai-generated-from-training-patterns.txt
+Model: gemini/gemma-4-26b-a4b-it
+Temperature: 0
+Top-p: 0.9
+Evaluated: 45
+Skipped rows: [453, 1234, 1441, 227, 793]

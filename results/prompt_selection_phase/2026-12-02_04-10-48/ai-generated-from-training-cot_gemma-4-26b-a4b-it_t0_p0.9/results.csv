@@ -1,0 +1,98 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,600,"Once an Center is selected, the user shall be able to select a CCTV from a list and provide the following information: Target CCTV, Device control including, Pan, Tilt, Zoom.","The text describes a specific capability and system behavior: once a center is selected, the system must allow the user to select a CCTV and provide specific information (Target CCTV, Pan, Tilt, Zoom). This is an obligation expressed through the phrase ""the user shall be able to,"" which fits the definition of a requirement.
+
+<TRUE>"
+True,True,True,63,Tasks in a rate group must suspend on a scheduler API call at the top of their execution loop.,"The text states that ""Tasks in a rate group must suspend on a scheduler API call at the top of their execution loop."" This is a binding rule regarding the operation and behavior of specific software components (tasks) within the system. It uses the word ""must,"" which indicates an obligation, and it describes a specific, verifiable behavior that the system's execution model must follow.
+
+<TRUE>"
+True,True,True,1017,Provides full text searching.,"The text ""Provides full text searching"" describes a specific capability or feature of the system. According to the provided definition, a requirement can be a feature fragment or a statement of what the system provides. It is a specific functional capability rather than a high-level overview of the entire product's purpose, a definition, or a description of a user.
+
+<TRUE>"
+False,True,False,1173,"status codes - a frequency table of status codes, with options to show breakdown by host, domain, crawl, etc.","The text ""status codes - a frequency table of status codes, with options to show breakdown by host, domain, crawl, etc."" describes a specific feature or output that the system must provide. It functions as a feature fragment or an item in a requirements list, specifying both the content (a frequency table of status codes) and the capabilities (options to show breakdown by host, domain, crawl, etc.). According to the provided definition, feature fragments and lists of data or outputs the system must show are considered requirements.
+
+<TRUE>"
+False,True,False,1442,"Other intermediary versions may be discarded, and in some cases all versions may need to be retained.","The text ""Other intermediary versions may be discarded, and in some cases all versions may need to be retained"" describes rules regarding the management and retention of data (versions). According to the definition provided, a requirement can be a ""binding rule or obligation about its use or operation"" or a ""concrete description of system or UI behavior, layout, or data."" This statement establishes the rules for how the system handles versioning, which is a specific functional or data management rule.
+
+<TRUE>"
+True,True,True,629,The workflow system shall have a configurable management strategy for migration from ARCs to WARCs.,"The text states that ""The workflow system shall have a configurable management strategy for migration from ARCs to WARCs."" This uses the word ""shall,"" which indicates a binding obligation. It specifies a specific capability (a configurable management strategy) that the system must provide. It is not a high-level overview, a description of a user, or a piece of background information; rather, it is a functional requirement regarding the system's configuration capabilities.
+
+<TRUE>"
+True,True,True,658,It shall be possible to repackage WARC files by filtering records based on MIME-Types.,"The text states that ""It shall be possible to repackage WARC files by filtering records based on MIME-Types."" This expresses a specific capability that the system must provide. According to the definition, a requirement can be a capability (""the system provides / supports / allows..."") or an obligation (""shall""). This statement describes a specific functional capability of the software.
+
+<TRUE>"
+True,True,True,724,"The ELSS must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report.","The text states that ""The ELSS must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report."" This uses the word ""must,"" which indicates a binding obligation. It describes a specific functional behavior that the system (ELSS) is required to perform. It is not a high-level overview, a description of a user, or a piece of background information; rather, it is a specific statement of what the system must do.
+
+<TRUE>"
+True,True,True,11,"The FCP shall [SRS297] wait up to 15 seconds, after configuring the ICP virtual groups, for communication to start from the ICP. ","The text states that the FCP ""shall"" wait for a specific duration (up to 15 seconds) under a specific condition (after configuring the ICP virtual groups). This is a specific, binding statement of system behavior and a timing constraint. The presence of the ID ""[SRS297]"" is an artifact to be ignored according to the guidelines.
+
+<TRUE>"
+True,True,True,631,Migration configurations can be built with a Web User Interface.,"The text ""Migration configurations can be built with a Web User Interface"" describes a specific capability of the system. According to the provided definition, a requirement can be a capability expressed using ""can"" (e.g., ""users can / may / will be able to...""). This statement specifies that the system must provide a Web UI for the purpose of building migration configurations, which is a specific functional capability rather than a high-level overview, a definition, or a description of the document.
+
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"The text states that ""The ELSS data must be transmitted at the required times set out below in Section 2.5.1."" This uses the word ""must,"" which indicates a binding obligation. It specifies a rule regarding the timing of a system operation (data transmission). According to the provided definition, a requirement is a specific statement of what the system must do or a binding rule about its operation, including rules about timing.
+
+<TRUE>"
+True,True,True,414,The Scheduler shall (3.3.4.5) place processing time bounds on all rate groups to ensure that no rate group monopolizes the FCC's processor.,"The text states that ""The Scheduler shall... place processing time bounds on all rate groups"". This is a specific obligation (""shall"") describing a functional behavior/constraint that the system component (the Scheduler) must perform to ensure proper operation. It is a binding rule about the system's operation.
+
+<TRUE>"
+True,True,True,222,FTSS shall [SRS304] provide status data to the application about each FCC-MPCC RS-422 link to the CTC used for command data.,"The text ""FTSS shall [SRS304] provide status data to the application about each FCC-MPCC RS-422 link to the CTC used for command data"" uses the word ""shall,"" which indicates a binding obligation. It specifies a particular function that the system (FTSS) must perform: providing specific status data to an application regarding specific communication links. This is a specific, verifiable statement of system behavior rather than a high-level overview, a definition, or a description of a user or environment.
+
+<TRUE>"
+True,False,False,1247,"Although the system to be developed is a “proof of concept” system intended to help Homeowner Inc. to make marketing and development decisions, the following sections describe operational environment concerns and constraints; some of them are related to issues of long-term production and marketing of a DigitalHome product.","The text provided is an introductory statement that describes the purpose of the system (a ""proof of concept"" to help with marketing and development decisions) and provides a roadmap for the document (stating that the following sections describe operational environment concerns and constraints). 
+
+According to the provided definitions:
+- It is a high-level overview of the product's purpose and goals.
+- It is text about the document itself (a section summary/roadmap).
+- It provides background/rationale for the project.
+
+None of these categories constitute a requirement. The text does not state a specific capability, obligation, or behavior of the system to be built.
+
+<FALSE>"
+True,True,True,728,Once operational the UK XML/XSD allows for a test message to be sent to the UK fisheries administrations’ ERS system.,"The text ""Once operational the UK XML/XSD allows for a test message to be sent to the UK fisheries administrations’ ERS system"" describes a specific capability provided by a component (the UK XML/XSD). According to the provided definition, a requirement can be a statement of what the system ""provides / supports / allows"". This statement is not a high-level overview of the entire product's purpose, nor is it a use-case narrative or a definition; rather, it specifies a functional capability (the ability to send a test message) that the XML/XSD must enable.
+
+<TRUE>"
+False,True,False,1447,NLM will assign permanence ratings to objects stored in the NLM Digital Repository.,"The text ""NLM will assign permanence ratings to objects stored in the NLM Digital Repository"" describes a specific capability or function that the system (NLM) performs. It specifies an action (assigning permanence ratings) applied to a specific set of data (objects in the repository). Unlike a high-level overview that summarizes the entire purpose of a system, this statement identifies a discrete functional requirement.
+
+<TRUE>"
+True,True,True,1008,Access conditions may be specific to a digital object.,"The text ""Access conditions may be specific to a digital object"" describes a capability or a rule regarding how the system handles access control. According to the provided definition, a requirement can be a capability (""the system... allows..."") or a rule about access. While the statement is concise, it specifies a functional property of the system (the granularity of access conditions) rather than providing a high-level overview of the entire product, a definition, or background domain information.
+
+<TRUE>"
+True,False,False,1379,"General public, including both United States users and international users. ","The text ""General public, including both United States users and international users"" describes a group of people, which falls under the category of describing users, user classes, or stakeholders. According to the provided definitions and guidelines, descriptions of users or stakeholders are not requirements.
+
+<FALSE>"
+True,True,True,922,"Audits system operations, performance and usage.","The text ""Audits system operations, performance and usage"" is a feature fragment that describes a specific functional capability of the system. According to the provided definition, a requirement can be a feature fragment or a concrete description of system behavior, even if it lacks a formal subject or the word ""shall."" This statement specifies what the system must do (perform auditing on operations, performance, and usage).
+
+<TRUE>"
+True,False,False,1257,"Section 1 - Scope: identifies the CSCI that this specification pertains to, provides an overview of FTSS, and provides an overview of this specification.","The text describes the content and purpose of ""Section 1 - Scope"" within the document. According to the provided guidelines, text about the document itself, such as section summaries or descriptions of the document's scope, is not a requirement.
+
+<FALSE>"
+True,True,True,626,"The tools shall provide logging facilities, for example, to follow command progression, i.e. process duration, output levels, etc.","The text states that ""The tools shall provide logging facilities,"" which is a specific obligation using the word ""shall."" It describes a capability (logging) that the system must possess, including specific examples of what that logging should cover (command progression, process duration, output levels). This fits the definition of a requirement as a specific statement of what the system must provide.
+
+<TRUE>"
+True,True,True,449,It shall (3.3.5.22) be possible to perform voted VMEbus resets via the NEs.,"The text ""It shall (3.3.5.22) be possible to perform voted VMEbus resets via the NEs"" expresses a specific capability that the system must provide. The use of ""shall"" combined with ""be possible to"" indicates a binding obligation for the system to support a particular function (performing voted VMEbus resets via the Network Elements). This is a specific, verifiable functional requirement.
+
+<TRUE>"
+True,True,True,145,RAM scrub shall [SRS043] actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM.,"The text states that ""RAM scrub shall... actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM."" This uses the word ""shall,"" which indicates a binding obligation, and it describes a specific, verifiable behavior of a system function (the RAM scrub process). It is not a high-level overview, a definition, or a description of a user or environment.
+
+<TRUE>"
+True,True,True,607,"Once an Center is selected, the user shall be able to select a Dynamic Lane from a list and provide the following information: Target Dynamic Lane, Plan.","The text describes a specific capability of the system: once a center is selected, the system must allow the user to select a Dynamic Lane and provide specific pieces of information (Target Dynamic Lane and Plan). This is a concrete description of system behavior and user capability, which fits the definition of a requirement.
+
+<TRUE>"
+True,True,True,504,Load modules of the four FCPs shall (3.3.11.1) be identical.,"The text ""Load modules of the four FCPs shall (3.3.11.1) be identical"" expresses a specific, binding obligation regarding the state of the system's components (the load modules). The use of the word ""shall"" indicates a requirement, and the statement describes a concrete constraint that is verifiable. It does not fall into any of the ""not requirements"" categories such as high-level overviews, document descriptions, or user roles.
+
+<TRUE>"
+True,False,False,1117,Will facilitate circulation and sharing of all useful information between this project and other ongoing relevant work on WARC usage run by the IIPC Preservation WG and the IIPC Technical Committee.,"The text ""Will facilitate circulation and sharing of all useful information between this project and other ongoing relevant work on WARC usage run by the IIPC Preservation WG and the IIPC Technical Committee"" describes a high-level goal or purpose of the project rather than a specific, binding functional or non-functional requirement of a system. It lacks the specificity required to be a verifiable requirement and falls under the category of a high-level overview or goal, which is explicitly listed as a non-requirement in the provided guidelines.
+
+<FALSE>"
+True,True,True,466,Communications services shall (3.3.6.13) provide a version of Immediate Message Services between rate groups within the FCP that bypasses the NE and that can be used to control and monitor inter-rate group communications.,"The text states that ""Communications services shall... provide a version of Immediate Message Services..."", which is a clear expression of an obligation using the word ""shall"". It specifies a particular capability (Immediate Message Services between rate groups) and defines specific functional behaviors (bypassing the NE and being used to control and monitor communications). This is a specific, binding statement about what the system must do.
+
+<TRUE>"
+True,True,True,57,The scheduler shall [SRS037] provide a method to schedule tasks at a set rate and in a set order within the rate group.,"The text states that ""The scheduler shall... provide a method to schedule tasks at a set rate and in a set order within the rate group."" This is a specific statement of an obligation (""shall"") regarding a capability the system (the scheduler) must provide. It is a functional requirement that is verifiable.
+
+<TRUE>"
+True,True,True,888,Maintains the integrity of the Data Management database which contains both metadata and system information.,"The text ""Maintains the integrity of the Data Management database which contains both metadata and system information"" describes a specific functional responsibility or capability of the system. Although it is a fragment (starting with a verb), it fits the definition of a feature fragment or a description of system behavior/duty. It is not a high-level overview of the entire product's purpose, nor is it a definition or a description of a user.
+
+<TRUE>"
+True,True,True,812,The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read. ,"The text ""The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read"" expresses a specific, binding obligation regarding the content of a project deliverable (the user documentation). It is a concrete description of what must be provided, making it a verifiable requirement. It does not fall into the ""not_requirements"" categories such as being a high-level overview, a definition, or a description of a user class.
+
+<TRUE>"

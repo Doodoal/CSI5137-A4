@@ -1,0 +1,121 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,600,"Once an Center is selected, the user shall be able to select a CCTV from a list and provide the following information: Target CCTV, Device control including, Pan, Tilt, Zoom.","The text describes a specific functional capability of the system (""the user shall be able to select a CCTV from a list and provide the following information: Target CCTV, Device control including, Pan, Tilt, Zoom""). It expresses an explicit requirement regarding user interaction and functionality.
+
+<TRUE>"
+True,True,True,63,Tasks in a rate group must suspend on a scheduler API call at the top of their execution loop.,"The text states a mandatory obligation (""must suspend"") regarding the execution behavior of software tasks within a rate group. It specifies a binding rule for how tasks interact with the scheduler API at the beginning of their execution loop, which represents a functional/architectural system requirement.
+
+<TRUE>"
+True,True,True,1017,Provides full text searching.,"The text ""Provides full text searching."" expresses a specific functional capability/feature of the system being built. Feature descriptions or fragments stating what the system provides, supports, or allows fall under system requirements.
+
+<TRUE>"
+False,True,False,1173,"status codes - a frequency table of status codes, with options to show breakdown by host, domain, crawl, etc.","The text describes a specific feature and data output that the system must provide (a frequency table of status codes with options to break it down by host, domain, crawl, etc.). In software requirements specifications, feature fragments and lists of outputs or reports that the system must produce are considered requirements.
+
+<TRUE>"
+False,True,False,1442,"Other intermediary versions may be discarded, and in some cases all versions may need to be retained.","Step-by-step evaluation:
+
+1. **Analysis of content:** The statement describes data retention behavior for document/object versions (""Other intermediary versions may be discarded, and in some cases all versions may need to be retained"").
+2. **Requirement vs. Non-requirement:** This statement specifies allowable actions and operational rules regarding data retention and version management within the system. Under the definition, statements describing what the system allows, provides, or must support regarding data management and rules constitute valid requirements.
+3. **Verdict:** The text contains a specific rule/capability regarding version retention in the system.
+
+<TRUE>"
+True,True,True,629,The workflow system shall have a configurable management strategy for migration from ARCs to WARCs.,"The text specifies a clear binding obligation on the system being built using the imperative word ""shall"" (""The workflow system shall have...""). It describes a required system capability (a configurable management strategy for ARC to WARC migration) rather than a general high-level overview, user description, or document artifact.
+
+<TRUE>"
+True,True,True,658,It shall be possible to repackage WARC files by filtering records based on MIME-Types.,"Step-by-step evaluation:
+
+1. **Analyze the statement**: The text states, ""It shall be possible to repackage WARC files by filtering records based on MIME-Types.""
+2. **Check for obligation/capability**: It uses the modal verb ""shall"" and explicitly describes a functional capability that the system being built must provide (filtering WARC file records by MIME-Type to repackage them).
+3. **Check against non-requirement criteria**: It is not a high-level overview, document metadata, glossary item, scenario narrative, design constraint (CO-), or operating environment description (OE-). It is a specific, testable, and functional feature request.
+
+Conclusion: The text is a requirement.
+
+<TRUE>"
+True,True,True,724,"The ELSS must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report.","The text states a specific mandatory function (""must match each acknowledgement message with the appropriate transmitted data operation, deletion or correction report"") that the system (ELSS) is required to perform. This represents a functional requirement describing system behavior.
+
+<TRUE>"
+True,True,True,11,"The FCP shall [SRS297] wait up to 15 seconds, after configuring the ICP virtual groups, for communication to start from the ICP. ","The text specifies a precise, binding behavior required of a system component (""The FCP"") using the imperative verb ""shall"", defining a specific timing rule (wait up to 15 seconds) after a trigger event (configuring the ICP virtual groups). This is a specific functional requirement.
+
+<TRUE>"
+True,True,True,631,Migration configurations can be built with a Web User Interface.,"The text states a specific capability of the system—namely, that it allows users to build migration configurations using a Web User Interface. This falls under the definition of a functional capability statement (system allows/provides a Web UI for this purpose).
+
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"The text specifies a mandatory system obligation (""must be transmitted"") regarding the transmission of ELSS data at specific times. This represents a binding operational requirement for the system.
+
+<TRUE>"
+True,True,True,414,The Scheduler shall (3.3.4.5) place processing time bounds on all rate groups to ensure that no rate group monopolizes the FCC's processor.,"The text specifies a clear, binding requirement for a specific component (""The Scheduler"") using the explicit modal verb ""shall"". It dictates a concrete system obligation to place processing time bounds on rate groups to prevent processor monopolization.
+
+<TRUE>"
+True,True,True,222,FTSS shall [SRS304] provide status data to the application about each FCC-MPCC RS-422 link to the CTC used for command data.,"Step-by-step evaluation:
+
+1. **Analyze content and phrasing**: The statement uses mandatory normative phrasing (""FTSS shall [SRS304] provide status data..."").
+2. **Determine system behavior vs. descriptive text**: It specifies a concrete functional behavior that the FTSS system must perform—namely, supplying status data regarding each FCC-MPCC RS-422 link to the CTC to the application.
+3. **Check against exclusions**: It is not a high-level summary, glossary entry, use-case narrative, operating environment constraint (OE-), or background information.
+
+Therefore, this text represents a specific, binding functional requirement.
+
+<TRUE>"
+True,False,False,1247,"Although the system to be developed is a “proof of concept” system intended to help Homeowner Inc. to make marketing and development decisions, the following sections describe operational environment concerns and constraints; some of them are related to issues of long-term production and marketing of a DigitalHome product.","The text is an introductory statement (meta-text) describing the background, purpose of the document/system (""proof of concept""), and summarizing what subsequent sections will cover (""the following sections describe operational environment concerns and constraints""). It does not state a specific, binding capability, behavior, feature, or constraint for the system itself.
+
+<FALSE>"
+True,True,True,728,Once operational the UK XML/XSD allows for a test message to be sent to the UK fisheries administrations’ ERS system.,"The text specifies a capability supported by the system's interface—specifically, allowing a test message to be sent to the UK fisheries administrations’ ERS system. Stating that the system/interface allows for this functionality makes it a concrete capability/requirement.
+
+<TRUE>"
+False,True,False,1447,NLM will assign permanence ratings to objects stored in the NLM Digital Repository.,"The text states a specific capability/obligation of the system/organization system (NLM) to assign permanence ratings to objects stored within the NLM Digital Repository. This represents a functional behavior of the system regarding data stored in its repository.
+
+<TRUE>"
+True,True,True,1008,Access conditions may be specific to a digital object.,"The statement ""Access conditions may be specific to a digital object"" defines an access rule and functional capability of the system (specifically, supporting object-level access control permissions/conditions). Because it specifies how access rules apply to data entities within the system being built, it acts as a binding rule regarding system capability and access management.
+
+<TRUE>"
+True,False,False,1379,"General public, including both United States users and international users. ","Step-by-step evaluation:
+
+1. **Analyze the content**: The text reads ""General public, including both United States users and international users.""
+2. **Evaluate against definitions**: This text describes a user class or target demographic for the system. It does not describe any specific system behavior, functional capability, data requirement, or system rule/obligation.
+3. **Compare with non-requirement rules**: Under `<not_requirements>`, items explicitly classified as NOT requirements include: ""Descriptions of users, user classes, roles, or stakeholders.""
+
+Therefore, this text is not a requirement.
+
+<FALSE>"
+True,True,True,922,"Audits system operations, performance and usage.","The text ""Audits system operations, performance and usage."" describes a specific capability/functionality that the system must perform (monitoring/logging system operations, performance, and usage). It acts as a concise functional requirement or feature item specifying system behavior.
+
+<TRUE>"
+True,False,False,1257,"Section 1 - Scope: identifies the CSCI that this specification pertains to, provides an overview of FTSS, and provides an overview of this specification.","Step-by-step analysis:
+
+1. **Analyze the content**: The text describes the content and structure of ""Section 1 - Scope"" of the document itself (""identifies the CSCI that this specification pertains to, provides an overview..."").
+2. **Compare against definition and exceptions**: The guidelines explicitly state that text about the document itself—such as section summaries, scope descriptions, and document overviews—is **NOT** a requirement.
+3. **Conclusion**: This text is an informative summary of a document section, not a specific functional or non-functional requirement for the software system.
+
+<FALSE>"
+True,True,True,626,"The tools shall provide logging facilities, for example, to follow command progression, i.e. process duration, output levels, etc.","The text states a specific obligation using the normative keyword ""shall"" (""The tools shall provide logging facilities...""). It describes a required functional capability of the software tools being built (providing logging facilities for command progression, process duration, output levels, etc.), rather than being a high-level overview, constraint prefix, domain background, or scenario narrative. Therefore, it is a requirement.
+
+<TRUE>"
+True,True,True,449,It shall (3.3.5.22) be possible to perform voted VMEbus resets via the NEs.,"The text states a specific, binding capability of the system (""It shall ... be possible to perform voted VMEbus resets via the NEs"") using the modal verb ""shall"". It describes a functional behavior/capability of the system being built rather than a high-level overview, assumption, constraint, or scenario narrative.
+
+<TRUE>"
+True,True,True,145,RAM scrub shall [SRS043] actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM.,"The text contains an explicit obligation (""shall"") detailing specific functionality for the system (""RAM scrub shall [SRS043] actively trigger the EDAC function by cyclically reading (and writing back if an error is found) all used RAM""). This is a binding statement of concrete system behavior and error handling.
+
+<TRUE>"
+True,True,True,607,"Once an Center is selected, the user shall be able to select a Dynamic Lane from a list and provide the following information: Target Dynamic Lane, Plan.","The text specifies a specific functional capability provided by the system: allowing a user, upon selecting a Center, to select a Dynamic Lane from a list and enter specific information (Target Dynamic Lane, Plan). It uses ""shall be able to"" to express an explicit system capability/requirement.
+
+<TRUE>"
+True,True,True,504,Load modules of the four FCPs shall (3.3.11.1) be identical.,"The text expresses a clear, binding obligation (""shall"") regarding the system components, stating that the load modules of the four Flight Control Processors (FCPs) must be identical. This is a specific design and operational requirement for the system.
+
+<TRUE>"
+True,False,False,1117,Will facilitate circulation and sharing of all useful information between this project and other ongoing relevant work on WARC usage run by the IIPC Preservation WG and the IIPC Technical Committee.,"The text describes a high-level project goal or organizational objective (""between this project and other ongoing relevant work..."") rather than a specific, binding requirement or technical capability of the system being built. 
+
+<FALSE>"
+True,True,True,466,Communications services shall (3.3.6.13) provide a version of Immediate Message Services between rate groups within the FCP that bypasses the NE and that can be used to control and monitor inter-rate group communications.,"The text contains a binding obligation (""shall provide"") specifying a functional capability that the system's communications services must deliver (providing a specific version of Immediate Message Services with defined capabilities). This is a specific, verifiable requirement statement.
+
+<TRUE>"
+True,True,True,57,The scheduler shall [SRS037] provide a method to schedule tasks at a set rate and in a set order within the rate group.,"The provided text states a specific functional obligation of the system (""The scheduler shall ... provide a method to schedule tasks at a set rate and in a set order within the rate group""). It defines mandatory functionality for a system component, making it a functional requirement.
+
+<TRUE>"
+True,True,True,888,Maintains the integrity of the Data Management database which contains both metadata and system information.,"The text ""Maintains the integrity of the Data Management database which contains both metadata and system information"" describes a functional duty and data integrity capability of the system being built. It specifies an obligation for the system to ensure that database integrity is preserved for both metadata and system information.
+
+Answer: <TRUE>"
+False,False,True,812,The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read. ,"Step-by-step analysis:
+
+1. **Analyze the content**: The text specifies what must be included in the user documentation (""The user documentation shall include the following: A section that explains how DH parameters are set and sensor values are read."").
+2. **Evaluate against `<not_requirements>`**: The guidelines explicitly state that items from the Overall Description part of an SRS—including user documentation (UD-), operating environment (OE-), design constraints (CO-), assumptions (AS-), and dependencies (DE-)—are **not** considered requirements, even if they contain obligation keywords like ""shall"".
+3. **Conclusion**: Since this text defines requirements for the user documentation itself rather than a specific software functionality, behavior, capability, or binding system constraint, it falls under the user documentation category listed in `<not_requirements>`.
+
+<FALSE>"

@@ -1,0 +1,35 @@
+passed,predicted,actual,index,requirement,raw_response
+True,False,False,1494,DOT - Department of Transportation.,"This text is an acronym definition/glossary entry, not a statement prescribing system behaviour, capabilities, or properties.
+<FALSE>"
+True,True,True,493,"The SEP shall (3.3.10.14) have a resolution of 20 msec. for 50 Hz tasks, 100 msec for 10 Hz tasks, and 1 second for 1 Hz tasks.","The sentence uses the mandatory modal verb ""shall"" along with a requirement identifier to prescribe a concrete, testable timing resolution property of the system component (the SEP). It does not fall under any exclusion category.
+<TRUE>"
+True,True,True,280,"The ISYNC procedure shall (3.2.2.3.4) terminate when all 5 NEs are synchronized, four NEs are synchronized (when only four NEs are powered), or after the time-out period.","This sentence uses the mandatory modal verb ""shall"" to prescribe concrete, testable termination conditions for a system procedure (the ISYNC procedure). It directly specifies required system behaviour and does not fall under any exclusion category.
+<TRUE>"
+True,True,True,670,"Provide a ‘‘diff‘‘ tool to compare WARC sets based on defined criteria (e.g., timestamp, hostname, etc.).","This imperative capability statement prescribes a specific functionality (a diff tool to compare WARC sets by criteria) that the system must provide, which is concrete and testable.
+<TRUE>"
+True,False,False,1224,The prototype DH software system will be situated in a simulated environment. ,"This sentence uses ""will"" to describe the project context and deployment setting of the prototype rather than prescribing a concrete, testable capability or behaviour of the system itself. It is an informative background/scope statement about the operating environment, not a requirement.
+<FALSE>"
+True,True,True,662,"Repackaging will allow pre and post record, file and job operations","This sentence uses ""will allow"" to prescribe a specific functional capability of the repackaging component—supporting pre- and post-operations at the record, file, and job levels. Because it describes testable system behaviour rather than background or narration, it is a requirement.
+<TRUE>"
+True,True,True,792,The month report shall provide a section that indicates the periods of time when the DH System was not in operation..,"The sentence uses the modal verb ""shall"" to prescribe a specific, testable content requirement for the system's monthly report output. It directly specifies what the delivered system must provide rather than describing context, documentation, or human obligations.
+<TRUE>"
+True,False,False,1099,"In parallel, Hanzo have developed an extension to WARC Tools that provides full-text and metadata search of WARC files, known as “Search Tools”, which is also available as free software, here: http://code.google.com/p/search-tools/  .","This sentence provides informative background context about an existing free software extension already developed by a third party (Hanzo), rather than prescribing a capability or behaviour for the system being specified.
+<FALSE>"
+True,True,True,211,Support Services shall [SRS242] continue to close and reopen a faulty MPCC device until status shows that the device has recovered.,"The sentence uses ""shall"" along with an explicit requirement identifier ([SRS242]) to prescribe concrete, testable recovery behaviour for the Support Services subsystem.
+<TRUE>"
+True,False,False,1222,"The product is based on the Digital Home High Level Requirements Definition [HLRD 2010] is intended as a prototype, which will allow business decisions to be made about future development of a commercial product. ","This sentence describes the background, purpose, and business context of the product (being a prototype to inform future commercial development) rather than prescribing a concrete, testable system capability or behaviour.
+<FALSE>"
+False,False,True,12,The application can use this time on the ICP to initialize I/O boards.,"The sentence uses ""can"" with an anaphoric reference (""this time"") to offer an informative remark about how an application might take advantage of an available time window, rather than prescribing a mandatory, testable system capability or behavior. It serves as explanatory context rather than a system requirement.
+<FALSE>"
+True,False,False,1296,"Fault Containment Region (FCR) – A set of hardware that meets the following criteria: Electrical Isolation, Independent Power, Independent Clocking and, if necessary, physical separation. ","This sentence is a glossary entry defining the term ""Fault Containment Region (FCR)"" rather than prescribing a capability, behavior, or property that the system must implement. Definitions and glossary entries are informative and not requirements.
+<FALSE>"
+True,True,True,676,The ELSS must capture all data necessary for recording the fishing activities undertaken by a UK fishing vessel.,"The sentence prescribes a mandatory functional capability of the system (""The ELSS"") using the strong modal verb ""must"" to specify what data it needs to capture. It is a clear, prescriptive statement about what the delivered system is expected to do.
+<TRUE>"
+True,True,True,618,The C2C shall be able to operate in test mode. ,"The sentence uses the mandatory modal ""shall"" to prescribe a specific, testable operational capability of the system (the C2C). It describes what the system must be able to do and does not fall under any exclusion categories.
+<TRUE>"
+True,True,True,477,"Even though memory scrubbing is performed locally and the errors would not be congruent, the recording of errors shall (3.3.8.10) be congruent.","The sentence uses the mandatory modal ""shall"" (with an explicit requirement identifier 3.3.8.10) to prescribe a concrete, testable property of the system's error-recording behaviour.
+<TRUE>"
+True,True,True,936,Keeps an audit trail of all actions.,"This is a capability bullet written in the present tense that specifies a concrete, testable system behaviour—maintaining an audit trail of all actions. Despite lacking a modal verb, it prescribes a functionality the delivered system must provide.
+<TRUE>"
+True,True,True,287,"If no new NE is observed, the functioning NEs shall (3.2.2.4.6) return to the operational mode within 500 microseconds.","This sentence uses the mandatory modal verb ""shall"" (along with an inline requirement identifier) to specify a concrete, testable timing behaviour for system components (""functioning NEs"") under a defined condition.
+<TRUE>"

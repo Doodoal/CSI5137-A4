@@ -1,0 +1,7 @@
+name,error
+ai-generated-from-training-cot_gemma-4-26b-a4b-it_t0_p0.9_re-low,BadRequestError: Thinking budget is not supported for this model.
+ai-generated-from-training-cot_gemma-4-26b-a4b-it_t0_p0.9_re-high,BadRequestError: Thinking budget is not supported for this model.
+ai-generated-from-training-patterns_gemma-4-26b-a4b-it_t0_p0.9_re-low,BadRequestError: Thinking budget is not supported for this model.
+ai-generated-from-training-patterns_gemma-4-26b-a4b-it_t0_p0.9_re-high,BadRequestError: Thinking budget is not supported for this model.
+naive-zero-shot_gemma-4-26b-a4b-it_t0_p0.9_re-low,BadRequestError: Thinking budget is not supported for this model.
+naive-zero-shot_gemma-4-26b-a4b-it_t0_p0.9_re-high,BadRequestError: Thinking budget is not supported for this model.

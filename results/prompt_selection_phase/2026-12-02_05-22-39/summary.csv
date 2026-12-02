@@ -1,0 +1,6 @@
+name,prompt,model,temperature,top_p,reasoning_effort,params,accuracy,precision,recall,f1_score,tp,fp,fn,tn,total,skipped,unavailable
+ai-generated-from-training-patterns_gemini-4-neon_t0_p1_re-low,../prompts/ai-generated-from-training-patterns.txt,gemini/gemini-4-neon,0,1,low,"{""reasoning_effort"": ""low""}",0.92,1.0,0.8947368421052632,0.9444444444444444,34,0,4,12,50,0,0
+ai-generated-from-training-patterns_gemini-4-neon_t0_p1_re-high,../prompts/ai-generated-from-training-patterns.txt,gemini/gemini-4-neon,0,1,high,"{""reasoning_effort"": ""high""}",0.9,1.0,0.868421052631579,0.9295774647887324,33,0,5,12,50,0,0
+ai-generated-from-training-patterns_gemini-3.5-flash-lite_t0_p1_re-low,../prompts/ai-generated-from-training-patterns.txt,gemini/gemini-3.5-flash-lite,0,1,low,"{""reasoning_effort"": ""low""}",0.9,1.0,0.868421052631579,0.9295774647887324,33,0,5,12,50,0,0
+naive-zero-shot_gemini-4-neon_t0_p1_re-low,../prompts/naive-zero-shot.txt,gemini/gemini-4-neon,0,1,low,"{""reasoning_effort"": ""low""}",0.94,1.0,0.9210526315789473,0.958904109589041,35,0,3,12,50,0,0
+naive-zero-shot_gemini-3.5-flash-lite_t0_p1_re-low,../prompts/naive-zero-shot.txt,gemini/gemini-3.5-flash-lite,0,1,low,"{""reasoning_effort"": ""low""}",0.92,1.0,0.8947368421052632,0.9444444444444444,34,0,4,12,50,0,0

@@ -1,0 +1,31 @@
+document,experiment,short,n,req_share,accuracy,accuracy_lo,accuracy_hi
+nasa x38.doc,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,620,0.867741935483871,0.8983870967741936,0.8720981397232941,0.9197697187128131
+nasa x38.doc,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,620,0.867741935483871,0.8870967741935484,0.8597648278450146,0.9096614313641583
+nasa x38.doc,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,620,0.867741935483871,0.8919354838709678,0.8650404385450803,0.9140036489042074
+nasa x38.doc,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,620,0.867741935483871,0.9048387096774193,0.8791848286723595,0.925506800750567
+nasa x38.doc,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,620,0.867741935483871,0.896774193548387,0.8703310900305572,0.9183308256588449
+ctc-network.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,118,0.6949152542372882,0.9576271186440678,0.9046306149442866,0.9817671764588543
+ctc-network.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,118,0.6949152542372882,0.9576271186440678,0.9046306149442866,0.9817671764588543
+ctc-network.pdf,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,118,0.6949152542372882,0.9745762711864406,0.9279108536369698,0.9913164855959169
+ctc-network.pdf,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,118,0.6949152542372882,0.8813559322033898,0.8106688858660447,0.9279959403032394
+ctc-network.pdf,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,118,0.6949152542372882,0.9322033898305084,0.8719046446836871,0.9652488249748348
+warc III.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,149,0.37583892617449666,0.7718120805369127,0.6980987849172138,0.8318621342272776
+warc III.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,149,0.37583892617449666,0.7919463087248322,0.7198395052877161,0.8493777782378488
+warc III.pdf,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,149,0.37583892617449666,0.7449664429530202,0.6694331878110517,0.8081859121586753
+warc III.pdf,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,149,0.37583892617449666,0.6912751677852349,0.6130717322561163,0.7598637293640813
+warc III.pdf,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,149,0.37583892617449666,0.697986577181208,0.6200518297646039,0.7659690866492849
+fishing.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,97,0.7628865979381443,0.8144329896907216,0.7256389658130932,0.8792709662066717
+fishing.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,97,0.7628865979381443,0.8247422680412371,0.737143589002599,0.8875994555424038
+fishing.pdf,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,97,0.7628865979381443,0.8041237113402062,0.7142162230627421,0.8708605964317845
+fishing.pdf,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,97,0.7628865979381443,0.8350515463917526,0.7487353960515549,0.8958407610186864
+fishing.pdf,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,97,0.7628865979381443,0.8762886597938144,0.7961126092514313,0.9277959979197626
+home 1.3.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,103,0.6310679611650486,0.9223300970873787,0.8541709980201915,0.9601196430876495
+home 1.3.pdf,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,103,0.6310679611650486,0.912621359223301,0.8422225372494128,0.9533487787754893
+home 1.3.pdf,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,103,0.6310679611650486,0.8543689320388349,0.7735400473827414,0.9097153181445274
+home 1.3.pdf,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,103,0.6310679611650486,0.7572815533980582,0.6662124821896459,0.8298496325082342
+home 1.3.pdf,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,103,0.6310679611650486,0.8640776699029126,0.7846989505636784,0.9172757400465291
+nlm.doc,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,447,0.5436241610738255,0.8478747203579419,0.8116268917683218,0.8781943168079929
+nlm.doc,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,447,0.5436241610738255,0.8210290827740492,0.7828041574931541,0.853783260067625
+nlm.doc,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,447,0.5436241610738255,0.8299776286353467,0.7923767323255027,0.861955282240455
+nlm.doc,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,447,0.5436241610738255,0.8165548098434005,0.7780300814874346,0.8496850375707552
+nlm.doc,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,447,0.5436241610738255,0.7762863534675615,0.7353928005572039,0.8124716319776826

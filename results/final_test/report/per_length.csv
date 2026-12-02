@@ -1,0 +1,26 @@
+length_bin,experiment,short,n,req_share,accuracy,accuracy_lo,accuracy_hi
+30–139,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,305,0.6721311475409836,0.8786885245901639,0.8372625475338719,0.9106940282512236
+30–139,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,305,0.6721311475409836,0.8852459016393442,0.8445861199114082,0.9163220848916112
+30–139,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,305,0.6721311475409836,0.8590163934426229,0.8154828568306471,0.8936188319006773
+30–139,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,305,0.6721311475409836,0.8524590163934426,0.8082803618575715,0.887869697855829
+30–139,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,305,0.6721311475409836,0.8688524590163934,0.8263387828966666,0.9021903493615433
+12–16,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,309,0.6990291262135923,0.8478964401294499,0.8036010334082521,0.883648031375159
+12–16,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,309,0.6990291262135923,0.8414239482200647,0.7965376226214104,0.877925413049751
+12–16,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,309,0.6990291262135923,0.8381877022653722,0.7930146698567594,0.8750553512582774
+12–16,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,309,0.6990291262135923,0.8187702265372169,0.7719912405569685,0.8577206932213198
+12–16,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,309,0.6990291262135923,0.8090614886731392,0.7615478758248182,0.8489850142850959
+3–11,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,327,0.6085626911314985,0.8593272171253823,0.817458687849786,0.8928513223819208
+3–11,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,327,0.6085626911314985,0.8287461773700305,0.7841553074660934,0.8657027870012126
+3–11,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,327,0.6085626911314985,0.8532110091743119,0.8107558480387697,0.8874637790400569
+3–11,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,327,0.6085626911314985,0.8501529051987767,0.8074127836114083,0.8847616518909781
+3–11,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,327,0.6085626911314985,0.8379204892966361,0.7940931246991569,0.8739005444974695
+23–29,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,266,0.706766917293233,0.9172932330827067,0.8779562044697209,0.944749101713477
+23–29,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,266,0.706766917293233,0.8984962406015038,0.8563470266797831,0.9292994819275954
+23–29,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,266,0.706766917293233,0.8984962406015038,0.8563470266797831,0.9292994819275954
+23–29,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,266,0.706766917293233,0.8458646616541353,0.797578545488695,0.884303329906388
+23–29,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,266,0.706766917293233,0.8571428571428571,0.8099987186927605,0.8941184352478143
+17–22,ai-generated-from-training-patterns | gemini-4-neon | re=low,AI-patterns | 4-neon | re=low,327,0.764525993883792,0.8654434250764526,0.824184802785919,0.8982155905986676
+17–22,ai-generated-from-training-patterns | gemini-4-neon | re=high,AI-patterns | 4-neon | re=high,327,0.764525993883792,0.8623853211009175,0.8208187574044218,0.8955364444037249
+17–22,ai-generated-from-training-patterns | gemini-3.5-flash-lite | re=low,AI-patterns | 3.5-flash-lite | re=low,327,0.764525993883792,0.8470948012232415,0.8040751055688743,0.882054138357072
+17–22,naive-zero-shot | gemini-3.5-flash-lite | re=low,naive | 3.5-flash-lite | re=low,327,0.764525993883792,0.8440366972477065,0.800742684355023,0.8793413679944834
+17–22,naive-zero-shot | gemini-4-neon | re=low,naive | 4-neon | re=low,327,0.764525993883792,0.8379204892966361,0.7940931246991569,0.8739005444974695

@@ -1,0 +1,61 @@
+passed,predicted,actual,index,requirement,raw_response
+True,True,True,900,"Has capability to generate reports in an ad-hoc manner, automatically, or to be triggered by a reporting calendar or by a specific system event.","This sentence is a capability fragment specifying concrete, testable system functionality for generating reports (ad-hoc, automatic, calendar-triggered, or event-triggered). Even without a modal verb, it directly prescribes a capability the delivered system must provide.
+<TRUE>"
+True,False,False,1508,MADIS - Meteorological Assimilation Data Ingest System.,"This is an acronym definition/glossary entry explaining what ""MADIS"" stands for, rather than a statement prescribing system behaviour or capability.
+<FALSE>"
+True,False,False,1233,"A DH Technician is specially trained by DigitalHomeOwner to be familiar with the functionality, architecture, and operation of the DH system product.","This sentence is an actor/user description describing the training and background of a person (a DH Technician) rather than prescribing a capability, behaviour, or property of the system itself. Because it describes a role rather than a testable system requirement, it is not a requirement.
+<FALSE>"
+True,True,True,205,FTSS shall [SRS200] initialize congruent initialized memory locations from non-volatile memory.,"The sentence uses the mandatory modal verb ""shall"" along with an explicit requirement identifier (""[SRS200]"") to prescribe a concrete, testable behavior of the FTSS system regarding memory initialization.
+<TRUE>"
+True,False,False,1264,Section 3.5 identifies internal data requirements.,"This sentence is document scaffolding that describes what another section of the document contains rather than specifying a system capability or behavior. Because it talks about the document structure rather than the system itself, it is not a requirement.
+<FALSE>"
+True,True,True,791,"The month report shall provide the day and time for which any security breaches occurred, that is, when the security alarms were activated.","The sentence uses the mandatory modal verb ""shall"" to prescribe a specific, testable content requirement for the system's monthly report regarding security breach timestamps. It does not fall under any exclusion category.
+<TRUE>"
+True,True,True,480,The re-align function shall (3.3.8.13) be allowed only when permitted by the Vehicle/Mission Manager.,"This sentence uses the mandatory modal verb ""shall"" (along with an inline requirement identifier) to prescribe a concrete, testable behavioral rule for the system's re-align function. It directly specifies system behavior rather than describing the document, people, or background context.
+<TRUE>"
+True,True,True,232,"Of the 9 Megabytes of DRAM allocation, only 4 Megabytes of FTSS/VxWork’s DRAM shall [SRS259] be re-aligned during any re-alignment attempts.","This sentence uses the mandatory modal ""shall"" (along with an explicit requirement identifier `[SRS259]`) to prescribe a concrete, testable technical behaviour for the system's DRAM re-alignment. It specifies a firm system property and does not fall under any of the exclusion categories.
+<TRUE>"
+True,True,True,376,"After successfully completing IBIT, the software shall (3.3.2.3) continue with the initialization of VxWorks and FTSS software.","The sentence uses the mandatory modal ""shall"" with an inline requirement identifier to prescribe concrete, testable startup behavior of the software after completing IBIT. It clearly specifies what the system must do rather than providing background or document commentary.
+<TRUE>"
+True,True,True,50,The scheduler shall [SRS191] issue the 50 Hz interrupt to all the ICPs with a skew no greater than 330 microseconds.,"The sentence uses the mandatory modal ""shall"" along with an explicit requirement identifier ([SRS191]) to prescribe a concrete, testable timing behaviour for the scheduler component.
+<TRUE>"
+True,True,True,679,The ELSS data must be transmitted at the required times set out below in Section 2.5.1.,"The sentence uses the mandatory modal verb ""must"" to prescribe a specific, testable system behaviour regarding when ELSS data has to be transmitted, referencing the concrete schedule in Section 2.5.1.
+<TRUE>"
+True,True,True,587,Yellow - speeds between TBD and TBD MPH. Red – speeds below TBD MPH.,"This text specifies concrete UI display rules mapping speed threshold ranges (with TBD parameters) to specific indicator colors in the system. Even without a modal verb, it defines testable system behaviour regarding how speed data must be represented.
+<TRUE>"
+True,False,False,1319,"Activities occurring during this time include but are not limited to IBIT, ISYNC, TNR, processors synchronization, task create and initialization, definition and initialization of Communications Services sockets, etc.","This is an informative, descriptive sentence explaining examples of activities that occur during a phase, using open-ended phrasing (""include but are not limited to"", ""etc."") rather than a prescriptive modal verb. It provides explanatory context rather than a testable system requirement.
+<FALSE>"
+True,True,True,401,"The FCP state shall (3.3.2.14) include all volatile memory, read/write memory, registers, timers, and counters, except that part of the memory exclusively set aside for channel-unique information.","The sentence uses the mandatory modal verb ""shall"" with an explicit requirement number (3.3.2.14) to prescribe a concrete, verifiable property of the system's FCP state. It does not fall under any exclusion category.
+<TRUE>"
+False,False,True,154,The virtual group configuration defines the mapping of physical hardware to virtual group(s). ,"This sentence is an informative definition explaining the conceptual role of the virtual group configuration rather than a prescriptive, testable system requirement. It lacks a modal verb and serves as explanatory background context.
+<FALSE>"
+True,True,True,182,"Redundancy Management shall [SRS117] reintegrate a processor that is temporarily disabled during a time when alignment was not permitted, when alignment is subsequently permitted. ","This sentence uses the mandatory modal ""shall"" along with an explicit requirement identifier (""[SRS117]"") to prescribe a concrete, testable behavior of the Redundancy Management subsystem.
+<TRUE>"
+True,True,True,21,"System Initialization, from hardware reset to starting of the 50 Hz timer, shall [SRS015] take no longer than 1.5 minutes.","The sentence uses the modal verb ""shall"" and includes a requirement identifier ([SRS015]) to specify a concrete, testable performance timing constraint on the system's initialization process.
+<TRUE>"
+True,True,True,245,The FTSS shall [SRS231] provide an API call to retrieve the current minor frame number sent from the FCP over the VME interface. Note that the NEFU ICP will not have this information since it does not have an FCP processor.,"The text uses the mandatory modal ""shall"" along with an explicit requirement identifier (`[SRS231]`) to prescribe a concrete, testable capability that the system (FTSS) must provide via an API call. The appended explanatory note merely clarifies a hardware limitation and does not change the prescriptive nature of the statement.
+<TRUE>"
+False,False,True,938,Establishes workflows and business processes for NLM Digital Repository functions.,"This sentence describes an organizational responsibility or high-level business scope (likely an actor/role description) rather than a concrete, testable capability of the software system itself. It uses third-person descriptive phrasing about establishing business processes rather than prescribing specific system behaviour.
+<FALSE>"
+True,True,True,883,Provides statistically acceptable assurance that no components of the AIP are corrupted during any internal Archival Storage data transfer.,"This capability fragment prescribes a concrete data integrity property the system must provide during internal Archival Storage data transfers. Even without a modal verb, it specifies a verifiable system capability rather than background, narration, or document scaffolding.
+<TRUE>"
+True,True,True,561,"To support School Zone control in other centers, the Center shall be able to support the following device control command for a School Zone: network identifier (owner of school zone), School Zone Identifier, Username, Password, Plan","The sentence uses the mandatory modal ""shall"" to prescribe a concrete, testable capability of the system (""the Center""), specifying the exact parameters required for a School Zone device control command. It does not fall under any exclusion categories.
+<TRUE>"
+True,True,True,138,Continuous BIT shall [SRS093] execute on the FCP virtual group.,"The sentence uses the mandatory modal verb ""shall"" along with a requirement identifier (`[SRS093]`) to prescribe a concrete, testable system behaviour (Continuous BIT executing on the FCP virtual group). It does not fall under any of the exclusion categories.
+<TRUE>"
+True,False,False,1416,Association of Research Libraries. SPEC Kit 292: Institutional Repositories (2006),"This text is a bibliographic reference citing an external publication, which falls under document scaffolding rather than prescribing any system capability or behaviour.
+<FALSE>"
+True,False,False,1483,"The requirements in this section specify static and dynamic capacity for the number of users, connections, and other performance related factors. ","This sentence is document scaffolding that describes what the requirements in a section cover, rather than prescribing a specific, testable system capability.
+<FALSE>"
+True,True,True,372,"The FTSS software and the VxWorks operating system, together, shall (3.3.1.3) take up no more than 3 Megabytes of ROM, when loaded into FCP or ICP memory.","The sentence uses the mandatory modal ""shall"" (with an inline requirement ID) to specify a concrete, measurable ROM memory limit for the delivered software system. It is a testable system quality/resource requirement and does not fall under any exclusion.
+<TRUE>"
+True,True,True,709,"Each file should have the suffix of .xml, e.g. A1234520090623000001.xml.","The sentence uses the modal ""should"" to prescribe a concrete, testable data/file naming rule for the system (requiring each file to have a `.xml` suffix). It describes an expected property of system outputs/inputs rather than background or document scaffolding.
+<TRUE>"
+True,False,False,1065,"Major new additions included: Ramp Meters Highway Advisory Radio (HAR), Traffic Signals Environmental Sensor Stations (ESS), High Occupancy Vehicle (HOV) Lanes, Parking Lots, School Zones, Railroad Crossings, Reversible Lanes, Dynamic Lanes, Transit.","This sentence uses past tense (""Major new additions included:"") to summarize historical changes or background context rather than prescribing a capability or testable behaviour for the system. It is informative overview/history, not a requirement.
+<FALSE>"
+True,False,False,1221,"The DH web server communicates, through a home wireless gateway device, with the sensor and controller devices in the home.","This is a high-level, informative overview sentence describing the general system architecture rather than prescribing a concrete, testable requirement. It lacks a modal verb and merely provides context about how components connect, which belongs to background/product perspective description rather than a requirement.
+<FALSE>"
+True,True,True,10,The FCP shall [SRS296] configure ICP simplex virtual groups for each channel in the FCP virtual group.,"The sentence uses the mandatory modal ""shall"" along with an explicit requirement identifier (""[SRS296]"") to prescribe a concrete, testable configuration behavior for the system component (the FCP).
+<TRUE>"
+True,True,True,6,"System Initialization shall [SRS010] configure the FCP virtual group to use all available synchronized processors, if at least 3 of the 5 FCRs are active.","This sentence uses the mandatory modal verb ""shall"" (along with requirement tag [SRS010]) to prescribe a concrete, testable behavior of the system during initialization. It directly specifies what the system must do under a given condition.
+<TRUE>"
